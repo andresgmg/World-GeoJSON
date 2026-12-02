@@ -1,0 +1,314 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "NPL",
+  "iso_a2": "NP",
+  "m49_region": "Southern Asia",
+  "name": {
+    "en": "Nepal",
+    "es": "Nepal"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "review",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "mixed",
+    "licenses": [
+      "CC-BY-3.0-IGO",
+      "public-domain"
+    ]
+  },
+  "notes": "The 75 districts predate the 2015 constitution's 77; the local levels (ADM3) are copyleft (CC-BY-SA).",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/NPL/NPL_ADM0.geojson",
+      "bytes": 21756,
+      "sha256": "8ba0777800933a2531d72e7b6eb0d4b964839278a568085bf75c2def1588e2dd",
+      "features": 1,
+      "bbox": [
+        80.030288,
+        26.343768,
+        88.169067,
+        30.416904
+      ],
+      "geometry_types": {
+        "Polygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/NPL/preview/NPL_ADM0.preview.geojson",
+      "preview_bytes": 1145,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    },
+    {
+      "level": "ADM1",
+      "path": "data/earth/NPL/NPL_ADM1.geojson",
+      "bytes": 342095,
+      "sha256": "1d6f7f544f6bb7bc8f00e690375ebc8a9f853cda30528ea1912a914bd56f752e",
+      "features": 7,
+      "bbox": [
+        80.058585,
+        26.347837,
+        88.201434,
+        30.447277
+      ],
+      "geometry_types": {
+        "Polygon": 7
+      },
+      "properties": [
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/NPL/preview/NPL_ADM1.preview.geojson",
+      "preview_bytes": 15158,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-3.0-IGO",
+      "src_provider": "Survey Department of Nepal, OCHA FISS",
+      "src_year": "2020"
+    },
+    {
+      "level": "ADM2",
+      "path": "data/earth/NPL/NPL_ADM2.geojson",
+      "bytes": 98972,
+      "sha256": "dcd1aceff46867193f4bdfd00f64171ef2780f16b1fd1387ca7142bc52c95a81",
+      "features": 75,
+      "bbox": [
+        80.070784,
+        26.366736,
+        88.163752,
+        30.447887
+      ],
+      "geometry_types": {
+        "Polygon": 75
+      },
+      "properties": [
+        "adm1ISO",
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/NPL/preview/NPL_ADM2.preview.geojson",
+      "preview_bytes": 24191,
+      "split_by": "ADM1",
+      "parts": [
+        {
+          "path": "data/earth/NPL/ADM2/NP-P1.geojson",
+          "bytes": 16247,
+          "sha256": "9286fa588ad5913d7cba173ab85aaf93d5fb3fee87c91d43148483c2aa81878a",
+          "features": 14,
+          "bbox": [
+            86.215186,
+            26.366736,
+            88.163752,
+            28.120218
+          ],
+          "geometry_types": {
+            "Polygon": 14
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "NP-P1"
+        },
+        {
+          "path": "data/earth/NPL/ADM2/NP-P2.geojson",
+          "bytes": 11394,
+          "sha256": "6012803a0a32fe4fc6783500f282f25925eac2ced68158ce6005ef9fb9ce5744",
+          "features": 8,
+          "bbox": [
+            84.448751,
+            26.434351,
+            87.022164,
+            27.477118
+          ],
+          "geometry_types": {
+            "Polygon": 8
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "NP-P2"
+        },
+        {
+          "path": "data/earth/NPL/ADM2/NP-P3.geojson",
+          "bytes": 20812,
+          "sha256": "1f0fd7332877bd4bc653c09d9f262b289dc643d052bcdd48cab461dbba25a6c5",
+          "features": 13,
+          "bbox": [
+            83.892066,
+            26.910181,
+            86.544964,
+            28.363496
+          ],
+          "geometry_types": {
+            "Polygon": 13
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "NP-P3"
+        },
+        {
+          "path": "data/earth/NPL/ADM2/NP-P4.geojson",
+          "bytes": 14525,
+          "sha256": "3745644c1b3d18a52b07569110d9abaab1fc902134a7b4cc6a7f51c5cffa9f4f",
+          "features": 11,
+          "bbox": [
+            82.864203,
+            27.389069,
+            85.183246,
+            29.386414
+          ],
+          "geometry_types": {
+            "Polygon": 11
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "NP-P4"
+        },
+        {
+          "path": "data/earth/NPL/ADM2/NP-P5.geojson",
+          "bytes": 10105,
+          "sha256": "b9dd9da95491d96aacddeb2edb5b027978e217d3a99b9dfb15a81b29c6fe7c85",
+          "features": 10,
+          "bbox": [
+            81.05606,
+            27.351634,
+            83.989077,
+            28.686543
+          ],
+          "geometry_types": {
+            "Polygon": 10
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "NP-P5"
+        },
+        {
+          "path": "data/earth/NPL/ADM2/NP-P6.geojson",
+          "bytes": 14305,
+          "sha256": "58e6fd9419b0c1e6cafe8c07ceccb6380450363d96a70cd24416087ca2368a89",
+          "features": 10,
+          "bbox": [
+            80.990952,
+            28.178748,
+            83.707281,
+            30.447887
+          ],
+          "geometry_types": {
+            "Polygon": 10
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "NP-P6"
+        },
+        {
+          "path": "data/earth/NPL/ADM2/NP-P7.geojson",
+          "bytes": 12129,
+          "sha256": "bcf4b6452232bef000337291fded8bfb8725f430cd0d1aac872112a29a969329",
+          "features": 9,
+          "bbox": [
+            80.070784,
+            28.410732,
+            81.824791,
+            30.232326
+          ],
+          "geometry_types": {
+            "Polygon": 9
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "NP-P7"
+        }
+      ],
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "geoBoundaries, Wikimedia Commons",
+      "src_year": "2006"
+    }
+  ]
+}

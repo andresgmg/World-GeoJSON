@@ -1,0 +1,1041 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "CHN",
+  "iso_a2": "CN",
+  "m49_region": "Eastern Asia",
+  "name": {
+    "en": "China",
+    "es": "China"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "review",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "public-domain"
+  },
+  "notes": "geoBoundaries' ADM2 has 2,391 units, fewer than the roughly 2,850 county-level divisions; its vintage is unverified. Taiwan, Hong Kong and Macao are published as territories of their own (TWN, HKG, MAC). Natural Earth's default view draws Aksai Chin and the Paracel Islands inside China's outline. See Disputed boundaries.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/CHN/CHN_ADM0.geojson",
+      "bytes": 314965,
+      "sha256": "eb959cbc79ec19762f6c92bb7402e4bacb85f51b3ebb3921d3b5d25333794555",
+      "features": 1,
+      "bbox": [
+        73.602256,
+        15.775377,
+        134.772579,
+        53.569444
+      ],
+      "geometry_types": {
+        "MultiPolygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/CHN/preview/CHN_ADM0.preview.geojson",
+      "preview_bytes": 13030,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    },
+    {
+      "level": "ADM1",
+      "path": "data/earth/CHN/CHN_ADM1.geojson",
+      "bytes": 142387,
+      "sha256": "e27fddeb9c2485026bcc8a6489cc26e261a3b4bb2969d91d5b692d60e4ac183b",
+      "features": 34,
+      "bbox": [
+        73.606083,
+        18.172076,
+        134.740416,
+        53.570963
+      ],
+      "geometry_types": {
+        "MultiPolygon": 6,
+        "Polygon": 28
+      },
+      "properties": [
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/CHN/preview/CHN_ADM1.preview.geojson",
+      "preview_bytes": 14602,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "geoBoundaries, Wikimedia Commons",
+      "src_year": "2019"
+    },
+    {
+      "level": "ADM2",
+      "path": "data/earth/CHN/CHN_ADM2.geojson",
+      "bytes": 4291236,
+      "sha256": "084117a8336221c259abbee2d340796fa94383dec6b4c39ce989715cb454f309",
+      "features": 2391,
+      "bbox": [
+        73.451005,
+        18.163247,
+        134.976798,
+        53.531943
+      ],
+      "geometry_types": {
+        "MultiPolygon": 4,
+        "Polygon": 2387
+      },
+      "properties": [
+        "adm1ISO",
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/CHN/preview/CHN_ADM2.preview.geojson",
+      "preview_bytes": 791001,
+      "split_by": "ADM1",
+      "parts": [
+        {
+          "path": "data/earth/CHN/ADM2/CN-AH.geojson",
+          "bytes": 118304,
+          "sha256": "96aa10c142a53308dce5cdda4116aac9ef98de77763817513d3d3193b4dab6a2",
+          "features": 83,
+          "bbox": [
+            115.255699,
+            29.416361,
+            119.608903,
+            34.917617
+          ],
+          "geometry_types": {
+            "Polygon": 83
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "CN-AH"
+        },
+        {
+          "path": "data/earth/CHN/ADM2/CN-BJ.geojson",
+          "bytes": 12729,
+          "sha256": "a3de26aa0d8b87dde7f42aa4ac93c95c254101049a7b3f5ac2cad69a73764f5c",
+          "features": 9,
+          "bbox": [
+            115.404785,
+            39.479123,
+            117.465502,
+            41.057333
+          ],
+          "geometry_types": {
+            "Polygon": 9
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "CN-BJ"
+        },
+        {
+          "path": "data/earth/CHN/ADM2/CN-CQ.geojson",
+          "bytes": 60185,
+          "sha256": "8802d762da96b79668234880f3db8fb4e4d9978e941dc18fd4cf67191d982ae7",
+          "features": 36,
+          "bbox": [
+            105.472309,
+            28.16964,
+            110.153508,
+            32.483663
+          ],
+          "geometry_types": {
+            "Polygon": 36
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "CN-CQ"
+        },
+        {
+          "path": "data/earth/CHN/ADM2/CN-FJ.geojson",
+          "bytes": 116962,
+          "sha256": "9518c4234a20e6e668ebe6a0551c2c78e5301572cc595d2a7919379135e31bb0",
+          "features": 70,
+          "bbox": [
+            115.82442,
+            23.584535,
+            120.429284,
+            28.302964
+          ],
+          "geometry_types": {
+            "Polygon": 70
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "CN-FJ"
+        },
+        {
+          "path": "data/earth/CHN/ADM2/CN-GD.geojson",
+          "bytes": 156678,
+          "sha256": "ab99ec3d0c12a9a5e2484799c6d29b2855af2614eee4dd75ce27be652235a30e",
+          "features": 92,
+          "bbox": [
+            109.652811,
+            20.223229,
+            117.17256,
+            25.508718
+          ],
+          "geometry_types": {
+            "Polygon": 92
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "CN-GD"
+        },
+        {
+          "path": "data/earth/CHN/ADM2/CN-GS.geojson",
+          "bytes": 152374,
+          "sha256": "ab9f4823a346eb288cdff8b34373f7940195cf19cfd3ba2198f1d9f3a09ef5fd",
+          "features": 82,
+          "bbox": [
+            92.788568,
+            32.587146,
+            108.679916,
+            42.796235
+          ],
+          "geometry_types": {
+            "Polygon": 82
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "CN-GS"
+        },
+        {
+          "path": "data/earth/CHN/ADM2/CN-GX.geojson",
+          "bytes": 161376,
+          "sha256": "23433c06fab689e638d52a125e98c3cd31ccdac585e1b728d9f93a74c52fef17",
+          "features": 88,
+          "bbox": [
+            104.505171,
+            21.39189,
+            112.03113,
+            26.391021
+          ],
+          "geometry_types": {
+            "Polygon": 88
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "CN-GX"
+        },
+        {
+          "path": "data/earth/CHN/ADM2/CN-GZ.geojson",
+          "bytes": 135465,
+          "sha256": "527c3c040e971a80668f08904fcd3010880a48b00de18199f630339e338472e5",
+          "features": 83,
+          "bbox": [
+            103.612639,
+            24.605311,
+            109.628271,
+            29.205924
+          ],
+          "geometry_types": {
+            "Polygon": 83
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "CN-GZ"
+        },
+        {
+          "path": "data/earth/CHN/ADM2/CN-HA.geojson",
+          "bytes": 159281,
+          "sha256": "b84de0ac8e0ff830e534f77e24ce969e0866d31532c1b8ad6ee2c896336e6985",
+          "features": 135,
+          "bbox": [
+            110.23711,
+            31.377428,
+            116.61924,
+            36.562759
+          ],
+          "geometry_types": {
+            "Polygon": 135
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "CN-HA"
+        },
+        {
+          "path": "data/earth/CHN/ADM2/CN-HB.geojson",
+          "bytes": 127921,
+          "sha256": "a77801976189b3decea68a086e07d7420cd5c1ca2e0cd03fe7e310f6bc264b4c",
+          "features": 77,
+          "bbox": [
+            108.345307,
+            29.123416,
+            116.609552,
+            33.342597
+          ],
+          "geometry_types": {
+            "Polygon": 77
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "CN-HB"
+        },
+        {
+          "path": "data/earth/CHN/ADM2/CN-HE.geojson",
+          "bytes": 167231,
+          "sha256": "b24a253f4626752908aafa65acca951bc774cbd451dc065ac09ec90aa8fcd13a",
+          "features": 142,
+          "bbox": [
+            113.503897,
+            36.084483,
+            119.807391,
+            42.562796
+          ],
+          "geometry_types": {
+            "MultiPolygon": 1,
+            "Polygon": 141
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "CN-HE"
+        },
+        {
+          "path": "data/earth/CHN/ADM2/CN-HI.geojson",
+          "bytes": 34051,
+          "sha256": "a77bea815445821f723566d114216318699bc4dfc2829f2c33d9b0007db783b2",
+          "features": 18,
+          "bbox": [
+            108.617214,
+            18.163247,
+            111.033916,
+            20.133497
+          ],
+          "geometry_types": {
+            "Polygon": 18
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "CN-HI"
+        },
+        {
+          "path": "data/earth/CHN/ADM2/CN-HK.geojson",
+          "bytes": 4080,
+          "sha256": "e3bd446428d1540b5eabdc46d035fc8d57cfff57774dc64f8a626773214d8f6a",
+          "features": 1,
+          "bbox": [
+            113.831502,
+            22.160606,
+            114.386964,
+            22.565326
+          ],
+          "geometry_types": {
+            "MultiPolygon": 1
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "CN-HK"
+        },
+        {
+          "path": "data/earth/CHN/ADM2/CN-HL.geojson",
+          "bytes": 183309,
+          "sha256": "ed9dad4a639b7f7977265280b6a9b92bd70ce489b39c60e393800f7012e74a24",
+          "features": 79,
+          "bbox": [
+            121.20418,
+            43.447805,
+            134.976798,
+            53.531943
+          ],
+          "geometry_types": {
+            "Polygon": 79
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "CN-HL"
+        },
+        {
+          "path": "data/earth/CHN/ADM2/CN-HN.geojson",
+          "bytes": 168928,
+          "sha256": "41a8cb28009fb75bee47acf3c432b4a0f9ea46677d6460118920cb5371541cab",
+          "features": 104,
+          "bbox": [
+            108.793065,
+            24.65146,
+            114.247264,
+            30.134789
+          ],
+          "geometry_types": {
+            "Polygon": 104
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "CN-HN"
+        },
+        {
+          "path": "data/earth/CHN/ADM2/CN-JL.geojson",
+          "bytes": 98354,
+          "sha256": "73cee6c165ca5aa82b58d26306f72e7bbe464584deafd6b7d01203ac9e5a1df6",
+          "features": 46,
+          "bbox": [
+            121.608791,
+            40.847293,
+            131.24911,
+            46.295953
+          ],
+          "geometry_types": {
+            "MultiPolygon": 1,
+            "Polygon": 45
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "CN-JL"
+        },
+        {
+          "path": "data/earth/CHN/ADM2/CN-JS.geojson",
+          "bytes": 103858,
+          "sha256": "f38a2c7e63d9d204510a630ab204f83cc2fa3872d75b98b2e50a19ab57acd9dd",
+          "features": 72,
+          "bbox": [
+            116.549278,
+            30.76028,
+            121.885472,
+            35.315058
+          ],
+          "geometry_types": {
+            "Polygon": 72
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "CN-JS"
+        },
+        {
+          "path": "data/earth/CHN/ADM2/CN-JX.geojson",
+          "bytes": 145794,
+          "sha256": "6ce43bb4b6ac9357d7ced3aa7897ac0e2474e26a9183fb0aedf4168d384cc36c",
+          "features": 90,
+          "bbox": [
+            113.5477,
+            24.501194,
+            118.444686,
+            30.06466
+          ],
+          "geometry_types": {
+            "Polygon": 90
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "CN-JX"
+        },
+        {
+          "path": "data/earth/CHN/ADM2/CN-LN.geojson",
+          "bytes": 106338,
+          "sha256": "63cb0267688be03ca77e948dfbe4b692385d276b4007d2c6d0ddffc126ed5542",
+          "features": 61,
+          "bbox": [
+            118.770295,
+            38.716079,
+            125.732148,
+            43.485244
+          ],
+          "geometry_types": {
+            "Polygon": 61
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "CN-LN"
+        },
+        {
+          "path": "data/earth/CHN/ADM2/CN-MO.geojson",
+          "bytes": 1578,
+          "sha256": "522b20bf809af48343a9b03b65b28543bbad199e827decdf29f60229c039965b",
+          "features": 1,
+          "bbox": [
+            113.530445,
+            22.094499,
+            113.600875,
+            22.198172
+          ],
+          "geometry_types": {
+            "MultiPolygon": 1
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "CN-MO"
+        },
+        {
+          "path": "data/earth/CHN/ADM2/CN-NM.geojson",
+          "bytes": 259540,
+          "sha256": "abed3a0918e30c3cea1dc18da73e98ff49e3f1b380ccce7e570ff9cc73c5248f",
+          "features": 88,
+          "bbox": [
+            97.170159,
+            37.418385,
+            125.988438,
+            53.317989
+          ],
+          "geometry_types": {
+            "Polygon": 88
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "CN-NM"
+        },
+        {
+          "path": "data/earth/CHN/ADM2/CN-NX.geojson",
+          "bytes": 29638,
+          "sha256": "e63ef07603f4656ee9683566a174486d7a437d9b422b9fd5939fbc3391f90176",
+          "features": 20,
+          "bbox": [
+            104.226748,
+            35.355159,
+            107.634091,
+            39.380323
+          ],
+          "geometry_types": {
+            "Polygon": 20
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "CN-NX"
+        },
+        {
+          "path": "data/earth/CHN/ADM2/CN-QH.geojson",
+          "bytes": 139083,
+          "sha256": "9e3c9bfb218e1a4e83537b48164e7aa1c7cbedccf5fa9f907f544a3d74a25d0b",
+          "features": 41,
+          "bbox": [
+            89.419016,
+            31.554286,
+            103.030048,
+            39.339735
+          ],
+          "geometry_types": {
+            "Polygon": 41
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "CN-QH"
+        },
+        {
+          "path": "data/earth/CHN/ADM2/CN-SC.geojson",
+          "bytes": 281046,
+          "sha256": "ba57d0c916aae2e33b42496fef6a61f2982507cbf41da8a8330f84f422300cfe",
+          "features": 157,
+          "bbox": [
+            97.343349,
+            26.061956,
+            108.521983,
+            34.301276
+          ],
+          "geometry_types": {
+            "Polygon": 157
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "CN-SC"
+        },
+        {
+          "path": "data/earth/CHN/ADM2/CN-SD.geojson",
+          "bytes": 150095,
+          "sha256": "8cfdc706908275aa60c158127388772ca5686c2bdf5e294e6b0ed6c43cf4aa79",
+          "features": 110,
+          "bbox": [
+            115.190746,
+            34.38611,
+            122.678072,
+            38.205023
+          ],
+          "geometry_types": {
+            "Polygon": 110
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "CN-SD"
+        },
+        {
+          "path": "data/earth/CHN/ADM2/CN-SH.geojson",
+          "bytes": 8336,
+          "sha256": "74c32ecefed3ba6114f87da4fc7bd94d0f0b37d6975f9ca3dce3bdbb1357ff08",
+          "features": 7,
+          "bbox": [
+            120.829832,
+            30.782223,
+            121.880807,
+            31.834756
+          ],
+          "geometry_types": {
+            "Polygon": 7
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "CN-SH"
+        },
+        {
+          "path": "data/earth/CHN/ADM2/CN-SN.geojson",
+          "bytes": 138215,
+          "sha256": "07318565e901cf5bd91f5fbf3ceed10807e7404af7ed35fab73d38fd8120b41a",
+          "features": 97,
+          "bbox": [
+            105.496493,
+            31.848993,
+            111.252713,
+            39.580913
+          ],
+          "geometry_types": {
+            "Polygon": 97
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "CN-SN"
+        },
+        {
+          "path": "data/earth/CHN/ADM2/CN-SX.geojson",
+          "bytes": 131858,
+          "sha256": "990bd119613067caa8c1aaf31693e5c2f08e7c2de7dbf6393f2afbee8969e300",
+          "features": 107,
+          "bbox": [
+            110.23088,
+            34.707992,
+            114.502481,
+            40.759678
+          ],
+          "geometry_types": {
+            "Polygon": 107
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "CN-SX"
+        },
+        {
+          "path": "data/earth/CHN/ADM2/CN-TJ.geojson",
+          "bytes": 11392,
+          "sha256": "838f9036951d8989716064b5fab62dd4d926f7216183f5e2fdc36f1397a42174",
+          "features": 7,
+          "bbox": [
+            116.769387,
+            38.549231,
+            118.026968,
+            40.194363
+          ],
+          "geometry_types": {
+            "Polygon": 7
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "CN-TJ"
+        },
+        {
+          "path": "data/earth/CHN/ADM2/CN-TW.geojson",
+          "bytes": 41642,
+          "sha256": "81b67b08977fcadba31c22135ff63bac204917d2019378b8cc6371d7a64190c4",
+          "features": 20,
+          "bbox": [
+            120.055212,
+            21.8916,
+            121.992404,
+            25.302316
+          ],
+          "geometry_types": {
+            "Polygon": 20
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "CN-TW"
+        },
+        {
+          "path": "data/earth/CHN/ADM2/CN-XJ.geojson",
+          "bytes": 283602,
+          "sha256": "d99acdd5e10f861208011c93f3b235b977a72e244608e58cc14bdfff92d94168",
+          "features": 87,
+          "bbox": [
+            73.451005,
+            34.34907,
+            96.395572,
+            49.174637
+          ],
+          "geometry_types": {
+            "Polygon": 87
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "CN-XJ"
+        },
+        {
+          "path": "data/earth/CHN/ADM2/CN-XZ.geojson",
+          "bytes": 264945,
+          "sha256": "c936189c5a76586a8d885f0b0e8b0d6f9cc7f8087d3c717ee363ee68378236be",
+          "features": 78,
+          "bbox": [
+            78.437582,
+            26.870659,
+            99.152709,
+            36.490402
+          ],
+          "geometry_types": {
+            "Polygon": 78
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "CN-XZ"
+        },
+        {
+          "path": "data/earth/CHN/ADM2/CN-YN.geojson",
+          "bytes": 233283,
+          "sha256": "95c50b5fa468bbca640a3fb57fdaf247cf414bf8a30d2ed8898d4d097d845526",
+          "features": 126,
+          "bbox": [
+            97.559873,
+            21.142898,
+            106.192174,
+            29.220845
+          ],
+          "geometry_types": {
+            "Polygon": 126
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "CN-YN"
+        },
+        {
+          "path": "data/earth/CHN/ADM2/CN-ZJ.geojson",
+          "bytes": 103786,
+          "sha256": "1a64ea41378d88968c7f1bb934114195f859af130b48325f2fb331f78a3cdd49",
+          "features": 72,
+          "bbox": [
+            117.994454,
+            27.160529,
+            122.313904,
+            31.19132
+          ],
+          "geometry_types": {
+            "Polygon": 72
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "CN-ZJ"
+        },
+        {
+          "path": "data/earth/CHN/ADM2/unassigned.geojson",
+          "bytes": 3112,
+          "sha256": "a9f5cb5d991be809b88002c79960a7b5ead4d1b5878049aefc4d16ff74d153c3",
+          "features": 5,
+          "bbox": [
+            122.06613,
+            30.222916,
+            123.173823,
+            39.549255
+          ],
+          "geometry_types": {
+            "Polygon": 5
+          },
+          "properties": [
+            "adm1ISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "unassigned"
+        }
+      ],
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "National Administration of Surveying, Mapping and Geoinformation of China, Revolutionary GIS",
+      "src_year": "2017",
+      "unassigned": 5
+    }
+  ]
+}

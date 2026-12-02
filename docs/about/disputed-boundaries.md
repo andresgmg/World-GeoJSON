@@ -118,10 +118,39 @@ the point. It is one this project can actually honour.
   Mauritius claim some of them.
 - **Mayotte (`MYT`).** A French department claimed by Comoros. It publishes
   its communes only, because Natural Earth draws it inside France.
+- **Taiwan (`TWN`).** Published under its ISO 3166-1 code, as a territory of
+  its own, as Natural Earth and ISO 3166 list it. The People's Republic of
+  China claims it. This repository takes no position on its status.
+- **Kashmir.** Natural Earth's default view divides it along the line of
+  control: the part administered by India inside `IND`, Azad Jammu and Kashmir
+  and Gilgit-Baltistan inside `PAK`, and Aksai Chin inside `CHN`. The Siachen
+  Glacier is a unit of its own with no code and is not published.
+  **Arunachal Pradesh**, claimed by China, is drawn inside India. The `IND`,
+  `PAK` and `CHN` manifests record this.
+- **Palestine (`PSE`), the Golan Heights and East Jerusalem.** Natural
+  Earth's default view draws the West Bank and Gaza as Palestine, and East
+  Jerusalem and the Golan Heights inside Israel; the UN regards both as
+  occupied. The `PSE`, `ISR` and `SYR` manifests record this.
+- **Northern Cyprus.** Recognised only by Türkiye. Natural Earth draws it and
+  the UN buffer zone apart from Cyprus; here `CYP` is the three dissolved
+  together, matching ISO 3166-1, as `SOM` is for Somaliland. The British
+  Sovereign Base Areas of Akrotiri and Dhekelia are not included and not
+  published.
+- **Abkhazia and South Ossetia.** Recognised by Russia and a few states;
+  Natural Earth's default view draws both inside Georgia (`GEO`).
+- **Nagorno-Karabakh** is drawn inside Azerbaijan; since 2023 it is under
+  Azerbaijani control.
+- **The South China Sea.** Natural Earth draws the Paracel Islands inside
+  China and the Spratly Islands and Scarborough Reef as units of their own
+  with no code; those two are not published. The Senkaku/Diaoyu Islands and
+  Dokdo/Takeshima are not drawn at all.
+- **Baikonur.** Kazakh territory leased to Russia until 2050; Natural Earth
+  draws it apart, and here `KAZ` includes it.
 
 Of the manifests, `FLK`, `SGS`, `XKX`, `SRB`, `RUS`, `UKR`, `GIB`, `MAR`,
 `ESH`, `SOM`, `SDN`, `SSD`, `EGY`, `KEN`, `ERI`, `IOT`, `MUS`, `ATF`, `MDG`,
-`COM` and `MYT` carry such a note today; Chile's does not yet.
+`COM`, `MYT`, `TWN`, `CHN`, `IND`, `PAK`, `PSE`, `ISR`, `SYR`, `CYP`, `GEO`
+and `KAZ` carry such a note today; Chile's does not yet.
 
 ## Naming
 

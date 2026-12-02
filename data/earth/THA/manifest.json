@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "THA",
+  "iso_a2": "TH",
+  "m49_region": "South-eastern Asia",
+  "name": {
+    "en": "Thailand",
+    "es": "Tailandia"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "ok",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "mixed",
+    "licenses": [
+      "CC-BY-3.0-IGO",
+      "public-domain"
+    ]
+  },
+  "notes": "Provinces (ADM1) are copyleft (ODbL) and not published, so the districts (amphoe) have no ADM1 above them.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/THA/THA_ADM0.geojson",
+      "bytes": 71410,
+      "sha256": "832e2f9fb124f4779abf57e47c31615803efecbc7f1e97e7550ee1dbc70314cd",
+      "features": 1,
+      "bbox": [
+        97.351401,
+        5.62989,
+        105.650998,
+        20.445006
+      ],
+      "geometry_types": {
+        "MultiPolygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/THA/preview/THA_ADM0.preview.geojson",
+      "preview_bytes": 3165,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    },
+    {
+      "level": "ADM2",
+      "path": "data/earth/THA/THA_ADM2.geojson",
+      "bytes": 6024494,
+      "sha256": "1fa6b36c0023410d5d094ed0eac6a628ec062934923b6acf384075e5648c7a42",
+      "features": 928,
+      "bbox": [
+        97.343478,
+        5.613038,
+        105.636965,
+        20.465029
+      ],
+      "geometry_types": {
+        "MultiPolygon": 45,
+        "Polygon": 883
+      },
+      "properties": [
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/THA/preview/THA_ADM2.preview.geojson",
+      "preview_bytes": 501229,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-3.0-IGO",
+      "src_provider": "Royal Thai Survey Department, OCHA ROAP",
+      "src_year": "2019"
+    }
+  ]
+}

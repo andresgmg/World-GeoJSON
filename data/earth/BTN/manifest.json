@@ -1,0 +1,652 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "BTN",
+  "iso_a2": "BT",
+  "m49_region": "Southern Asia",
+  "name": {
+    "en": "Bhutan",
+    "es": "Bután"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "ok",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "mixed",
+    "licenses": [
+      "CC-BY-3.0",
+      "CC-BY-3.0-IGO",
+      "public-domain"
+    ]
+  },
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/BTN/BTN_ADM0.geojson",
+      "bytes": 6959,
+      "sha256": "85c1b3b880f0c75346781077832c0e79c3f2ba679eb31f904eccd9660ad32be3",
+      "features": 1,
+      "bbox": [
+        88.730067,
+        26.696149,
+        92.088776,
+        28.358399
+      ],
+      "geometry_types": {
+        "Polygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/BTN/preview/BTN_ADM0.preview.geojson",
+      "preview_bytes": 546,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    },
+    {
+      "level": "ADM1",
+      "path": "data/earth/BTN/BTN_ADM1.geojson",
+      "bytes": 64776,
+      "sha256": "19e5360a2198a4d42cbabbf99ad95bdf348ba844ef2bfaf244ad962b4988aeaf",
+      "features": 20,
+      "bbox": [
+        88.752759,
+        26.674909,
+        92.120914,
+        28.341931
+      ],
+      "geometry_types": {
+        "Polygon": 20
+      },
+      "properties": [
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/BTN/preview/BTN_ADM1.preview.geojson",
+      "preview_bytes": 7788,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-3.0",
+      "src_provider": "geoBoundaries, Wikimedia Commons; credit to author 'Babbage'",
+      "src_year": "2010"
+    },
+    {
+      "level": "ADM2",
+      "path": "data/earth/BTN/BTN_ADM2.geojson",
+      "bytes": 637239,
+      "sha256": "5bfba95bec5f85014fe8b38843539f6ef3974139a6ef9c7ea028a1d8add8cd6b",
+      "features": 205,
+      "bbox": [
+        88.746041,
+        26.700656,
+        92.124754,
+        28.247679
+      ],
+      "geometry_types": {
+        "Polygon": 205
+      },
+      "properties": [
+        "adm1ISO",
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/BTN/preview/BTN_ADM2.preview.geojson",
+      "preview_bytes": 80108,
+      "split_by": "ADM1",
+      "parts": [
+        {
+          "path": "data/earth/BTN/ADM2/BT-11.geojson",
+          "bytes": 32758,
+          "sha256": "e8ba95ef9e86a363137ae2d539b30a2a8accdd3efd33f2f00d58ccc06f4dd1c8",
+          "features": 12,
+          "bbox": [
+            89.122185,
+            27.188965,
+            89.651989,
+            27.856943
+          ],
+          "geometry_types": {
+            "Polygon": 12
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "BT-11"
+        },
+        {
+          "path": "data/earth/BTN/ADM2/BT-12.geojson",
+          "bytes": 41795,
+          "sha256": "e5731727b071f17cf5155bccb90f64d4f6b388d1b079b52fe7aa3f0e17ee1fc8",
+          "features": 11,
+          "bbox": [
+            89.264825,
+            26.717662,
+            89.825999,
+            27.314579
+          ],
+          "geometry_types": {
+            "Polygon": 11
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "BT-12"
+        },
+        {
+          "path": "data/earth/BTN/ADM2/BT-13.geojson",
+          "bytes": 23030,
+          "sha256": "9146d95f121ab66d8b56167dc05eff940f6a2706d7812fdd3c652345c9cef291",
+          "features": 6,
+          "bbox": [
+            88.907853,
+            27.027046,
+            89.385765,
+            27.618433
+          ],
+          "geometry_types": {
+            "Polygon": 6
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "BT-13"
+        },
+        {
+          "path": "data/earth/BTN/ADM2/BT-14.geojson",
+          "bytes": 33449,
+          "sha256": "f912d7534a6daa8ba00e279b76a1c8debeeea6413d297ae4019d6db44cafab3a",
+          "features": 15,
+          "bbox": [
+            88.746041,
+            26.807837,
+            89.373595,
+            27.276678
+          ],
+          "geometry_types": {
+            "Polygon": 15
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "BT-14"
+        },
+        {
+          "path": "data/earth/BTN/ADM2/BT-15.geojson",
+          "bytes": 34743,
+          "sha256": "c45c6b2c596e3d5ee2334a1f57b0bc62d2b9b906c7b64f8b404fe4b9c0f13f6e",
+          "features": 11,
+          "bbox": [
+            89.330441,
+            27.144636,
+            89.892613,
+            28.000885
+          ],
+          "geometry_types": {
+            "Polygon": 11
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "BT-15"
+        },
+        {
+          "path": "data/earth/BTN/ADM2/BT-21.geojson",
+          "bytes": 22325,
+          "sha256": "14cf4401f85309390ba70be4acbd6ea9b80db3a62ea4d7bd3f2bce6bffd516f9",
+          "features": 12,
+          "bbox": [
+            90.005752,
+            26.817752,
+            90.346542,
+            27.192193
+          ],
+          "geometry_types": {
+            "Polygon": 12
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "BT-21"
+        },
+        {
+          "path": "data/earth/BTN/ADM2/BT-22.geojson",
+          "bytes": 32479,
+          "sha256": "35ef86e7eb792b4b6663fad10feedf8ea69fcc930468890981d12e5f7540870f",
+          "features": 12,
+          "bbox": [
+            89.633965,
+            26.737179,
+            90.075442,
+            27.280893
+          ],
+          "geometry_types": {
+            "Polygon": 12
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "BT-22"
+        },
+        {
+          "path": "data/earth/BTN/ADM2/BT-23.geojson",
+          "bytes": 14636,
+          "sha256": "2e8ce615f8ebaae00ef2c1bf0b828c455c953a392c643895cb8a4ccbaebdfb93",
+          "features": 6,
+          "bbox": [
+            89.772989,
+            27.513207,
+            90.067364,
+            27.863437
+          ],
+          "geometry_types": {
+            "Polygon": 6
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "BT-23"
+        },
+        {
+          "path": "data/earth/BTN/ADM2/BT-24.geojson",
+          "bytes": 56194,
+          "sha256": "2499e0cea87467bcd8057b22675799f250856211bfd79d2b5748ee4a46f7db3c",
+          "features": 15,
+          "bbox": [
+            89.707399,
+            27.113669,
+            90.534246,
+            28.051822
+          ],
+          "geometry_types": {
+            "Polygon": 15
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "BT-24"
+        },
+        {
+          "path": "data/earth/BTN/ADM2/BT-31.geojson",
+          "bytes": 32567,
+          "sha256": "e9d0984a1a9493616921f9059fefeeba61a6145c297e3772803949b1e0e0daa0",
+          "features": 13,
+          "bbox": [
+            89.734831,
+            26.700656,
+            90.776824,
+            27.150628
+          ],
+          "geometry_types": {
+            "Polygon": 13
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "BT-31"
+        },
+        {
+          "path": "data/earth/BTN/ADM2/BT-32.geojson",
+          "bytes": 28952,
+          "sha256": "beeb5828978542fa94447dc6b449531d81ee6e1975e4eb9ea128dede0774e6ea",
+          "features": 6,
+          "bbox": [
+            90.261513,
+            26.945823,
+            90.74948,
+            27.789461
+          ],
+          "geometry_types": {
+            "Polygon": 6
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "BT-32"
+        },
+        {
+          "path": "data/earth/BTN/ADM2/BT-33.geojson",
+          "bytes": 23661,
+          "sha256": "cb9f39f9a145fdd7271e5ead8435785fa0004c919f967842a9238987152bbd9d",
+          "features": 4,
+          "bbox": [
+            90.476416,
+            27.336707,
+            91.012244,
+            28.07894
+          ],
+          "geometry_types": {
+            "Polygon": 4
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "BT-33"
+        },
+        {
+          "path": "data/earth/BTN/ADM2/BT-34.geojson",
+          "bytes": 36839,
+          "sha256": "3db5f02daab49f39b929db66c4cb224ba07d767def34060469abc627cd6ddc77",
+          "features": 8,
+          "bbox": [
+            90.531009,
+            26.775863,
+            91.181635,
+            27.388549
+          ],
+          "geometry_types": {
+            "Polygon": 8
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "BT-34"
+        },
+        {
+          "path": "data/earth/BTN/ADM2/BT-41.geojson",
+          "bytes": 47967,
+          "sha256": "39ae6b389503267ad7d04bef37f46ff7ee6197e5b416532441513e2d91f9128c",
+          "features": 16,
+          "bbox": [
+            91.375256,
+            26.940686,
+            92.124754,
+            27.486023
+          ],
+          "geometry_types": {
+            "Polygon": 16
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "BT-41"
+        },
+        {
+          "path": "data/earth/BTN/ADM2/BT-42.geojson",
+          "bytes": 40292,
+          "sha256": "370be01b022137ce5549e75e3c18386cc24288f92b9e398a0d08d9c680f92590",
+          "features": 17,
+          "bbox": [
+            90.955713,
+            26.933551,
+            91.496819,
+            27.605894
+          ],
+          "geometry_types": {
+            "Polygon": 17
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "BT-42"
+        },
+        {
+          "path": "data/earth/BTN/ADM2/BT-43.geojson",
+          "bytes": 18781,
+          "sha256": "d0383765055a5d49b124f280177212f6ca9ed8f2c9f3dfd89861ed750bb32dba",
+          "features": 7,
+          "bbox": [
+            91.178714,
+            26.873743,
+            91.513399,
+            27.170505
+          ],
+          "geometry_types": {
+            "Polygon": 7
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "BT-43"
+        },
+        {
+          "path": "data/earth/BTN/ADM2/BT-44.geojson",
+          "bytes": 31567,
+          "sha256": "fa1000e2ef02f613309bffa46cee51e61e904b84c0cc075b5e8cd83b3bd9af6f",
+          "features": 8,
+          "bbox": [
+            90.771708,
+            27.390939,
+            91.476686,
+            28.072374
+          ],
+          "geometry_types": {
+            "Polygon": 8
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "BT-44"
+        },
+        {
+          "path": "data/earth/BTN/ADM2/BT-45.geojson",
+          "bytes": 39118,
+          "sha256": "e84570a4cf30dd7fb89fef53811c63954504042ba2e0448bee0db65ec20ed992",
+          "features": 13,
+          "bbox": [
+            91.000838,
+            26.781234,
+            92.121836,
+            27.250004
+          ],
+          "geometry_types": {
+            "Polygon": 13
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "BT-45"
+        },
+        {
+          "path": "data/earth/BTN/ADM2/BT-GA.geojson",
+          "bytes": 25193,
+          "sha256": "aea8069ea4e4bcb6e58067ce59ec9085a68960a9afe6dd774f4e6d0e710b8c88",
+          "features": 4,
+          "bbox": [
+            89.451583,
+            27.723509,
+            90.458958,
+            28.247679
+          ],
+          "geometry_types": {
+            "Polygon": 4
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "BT-GA"
+        },
+        {
+          "path": "data/earth/BTN/ADM2/BT-TY.geojson",
+          "bytes": 22620,
+          "sha256": "240bb540365aae867c5fa6d1e29e258a9a97a3d9dab46e3de8a767eebc1bbb1b",
+          "features": 9,
+          "bbox": [
+            91.337274,
+            27.345781,
+            91.767513,
+            27.980634
+          ],
+          "geometry_types": {
+            "Polygon": 9
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "BT-TY"
+        }
+      ],
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-3.0-IGO",
+      "src_provider": "OCHA ROAP",
+      "src_year": "2020"
+    }
+  ]
+}

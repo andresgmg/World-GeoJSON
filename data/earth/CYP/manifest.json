@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "CYP",
+  "iso_a2": "CY",
+  "m49_region": "Western Asia",
+  "name": {
+    "en": "Cyprus",
+    "es": "Chipre"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "ok",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "public-domain"
+  },
+  "notes": "geoBoundaries' subdivisions for Cyprus are copyleft (ODbL and CC-BY-SA); only the Natural Earth outline is published. The outline is Natural Earth's Cyprus, Northern Cyprus and the UN buffer zone dissolved into one, matching ISO 3166's single entry; the British Sovereign Base Areas of Akrotiri and Dhekelia are not included. See Disputed boundaries.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/CYP/CYP_ADM0.geojson",
+      "bytes": 6710,
+      "sha256": "c3fff86b170d81f18db7752fd71c948c1de73a5b968a0ea6400443c5870ce7f2",
+      "features": 1,
+      "bbox": [
+        32.271739,
+        34.625019,
+        34.59254,
+        35.691962
+      ],
+      "geometry_types": {
+        "MultiPolygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/CYP/preview/CYP_ADM0.preview.geojson",
+      "preview_bytes": 527,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    }
+  ]
+}

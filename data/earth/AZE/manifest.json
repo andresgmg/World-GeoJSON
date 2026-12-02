@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "AZE",
+  "iso_a2": "AZ",
+  "m49_region": "Western Asia",
+  "name": {
+    "en": "Azerbaijan",
+    "es": "Azerbaiyán"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "ok",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "public-domain"
+  },
+  "notes": "geoBoundaries' subdivisions for Azerbaijan are copyleft (ODbL and CC-BY-SA); only the Natural Earth outline is published.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/AZE/AZE_ADM0.geojson",
+      "bytes": 19901,
+      "sha256": "fe6d5ddac16abb7cafbf08f7ad917aa60229b32547c9142ce7e309d6c800b22e",
+      "features": 1,
+      "bbox": [
+        44.774559,
+        38.392645,
+        50.625743,
+        41.890442
+      ],
+      "geometry_types": {
+        "MultiPolygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/AZE/preview/AZE_ADM0.preview.geojson",
+      "preview_bytes": 1111,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    }
+  ]
+}

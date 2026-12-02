@@ -21,6 +21,7 @@ from wgj import licensing, schema
         ("Data license Germany - Attribution - Version 2.0", "DL-DE-BY-2.0"),
         ("dl-de/by-2-0", "DL-DE-BY-2.0"),
         ("Open Data Commons Attribution License 1.0", "ODC-By-1.0"),
+        ("Singapore Open Data License Version 1.0", "SG-ODL-1.0"),
     ],
 )
 def test_spdx_maps_permissive_licences(text: str, expected: str) -> None:
@@ -40,6 +41,8 @@ def test_spdx_maps_permissive_licences(text: str, expected: str) -> None:
         "Creative Commons Attribution 4.0 Share-Alike",  # share-alike wins
         "",
         "Some licence nobody has heard of",
+        "Other - Direct Permission",  # a permission, not a licence
+        "Korea Open Government License Type 1 (Source Indication)",  # not checked yet
     ],
 )
 def test_spdx_rejects_copyleft_and_unknown(text: str) -> None:

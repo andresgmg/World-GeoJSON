@@ -23,6 +23,13 @@ CONTINENTS: dict[str, set[str]] = {
         "Southern Africa",
         "Western Africa",
     },
+    "asia": {
+        "Central Asia",
+        "Eastern Asia",
+        "South-eastern Asia",
+        "Southern Asia",
+        "Western Asia",
+    },
 }
 
 
@@ -54,6 +61,12 @@ def iso3166_2() -> dict[str, Any]:
 def shapeiso_fixes() -> dict[str, dict[str, dict[str, str]]]:
     """ISO3 -> level -> src_shape_id (or "*") -> corrected shapeISO."""
     return _load("shapeiso_fixes.json")
+
+
+@cache
+def name_fixes() -> dict[str, dict[str, dict[str, str]]]:
+    """ISO3 -> level -> src_shape_id -> corrected shapeName."""
+    return _load("name_fixes.json")
 
 
 @cache

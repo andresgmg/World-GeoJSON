@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "LKA",
+  "iso_a2": "LK",
+  "m49_region": "Southern Asia",
+  "name": {
+    "en": "Sri Lanka",
+    "es": "Sri Lanka"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "review",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "mixed",
+    "licenses": [
+      "CC-BY-3.0-IGO",
+      "public-domain"
+    ]
+  },
+  "notes": "Provinces and districts are copyleft (ODbL) and not published, so the divisional secretariats have no ADM1 above them.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/LKA/LKA_ADM0.geojson",
+      "bytes": 15004,
+      "sha256": "10d8ce59cbd4000757e3f159b378bc1dab6f41bbcba8fb2249b1a61e437590d9",
+      "features": 1,
+      "bbox": [
+        79.655772,
+        5.923733,
+        81.89031,
+        9.829576
+      ],
+      "geometry_types": {
+        "MultiPolygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/LKA/preview/LKA_ADM0.preview.geojson",
+      "preview_bytes": 846,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    },
+    {
+      "level": "ADM3",
+      "path": "data/earth/LKA/LKA_ADM3.geojson",
+      "bytes": 1216325,
+      "sha256": "ba4c15d3e3adf411eb37fc9dc19a2de6216c9313c0491649c7dfc190ee0c8f3c",
+      "features": 330,
+      "bbox": [
+        79.519155,
+        5.918529,
+        81.8772,
+        9.83562
+      ],
+      "geometry_types": {
+        "MultiPolygon": 33,
+        "Polygon": 297
+      },
+      "properties": [
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/LKA/preview/LKA_ADM3.preview.geojson",
+      "preview_bytes": 138714,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-3.0-IGO",
+      "src_provider": "OCHA ROAP, Survey Department of Sri Lanka",
+      "src_year": "2020"
+    }
+  ]
+}

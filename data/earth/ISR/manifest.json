@@ -1,0 +1,284 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "ISR",
+  "iso_a2": "IL",
+  "m49_region": "Western Asia",
+  "name": {
+    "en": "Israel",
+    "es": "Israel"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "ok",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "public-domain"
+  },
+  "notes": "Natural Earth's default view draws the Golan Heights and East Jerusalem inside Israel's outline. See PSE, SYR and Disputed boundaries.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/ISR/ISR_ADM0.geojson",
+      "bytes": 10023,
+      "sha256": "2fbe7575bf1e9476c0f237d2bbacac3ee779bf8002acb56213ecc6d4ff725881",
+      "features": 1,
+      "bbox": [
+        34.248351,
+        29.489691,
+        35.888073,
+        33.406722
+      ],
+      "geometry_types": {
+        "Polygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/ISR/preview/ISR_ADM0.preview.geojson",
+      "preview_bytes": 689,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    },
+    {
+      "level": "ADM1",
+      "path": "data/earth/ISR/ISR_ADM1.geojson",
+      "bytes": 40465,
+      "sha256": "1686d9473cffc69c5a57fb04f0ba7de3cc45b0cd52723981ddfa1aa892a4d296",
+      "features": 6,
+      "bbox": [
+        34.266394,
+        29.493186,
+        35.684246,
+        33.289623
+      ],
+      "geometry_types": {
+        "Polygon": 6
+      },
+      "properties": [
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/ISR/preview/ISR_ADM1.preview.geojson",
+      "preview_bytes": 2969,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "geoBoundaries, Wikimedia",
+      "src_year": "2006"
+    },
+    {
+      "level": "ADM2",
+      "path": "data/earth/ISR/ISR_ADM2.geojson",
+      "bytes": 105496,
+      "sha256": "e80ae678b25d58d501780485eb762d4a48b7702de04026c98be549d1fd8eb3ac",
+      "features": 15,
+      "bbox": [
+        34.26747,
+        29.490785,
+        35.895105,
+        33.334298
+      ],
+      "geometry_types": {
+        "Polygon": 15
+      },
+      "properties": [
+        "adm1ISO",
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/ISR/preview/ISR_ADM2.preview.geojson",
+      "preview_bytes": 7800,
+      "split_by": "ADM1",
+      "parts": [
+        {
+          "path": "data/earth/ISR/ADM2/IL-D.geojson",
+          "bytes": 27148,
+          "sha256": "d6c2da0df95783f6401af1705c1b8eb439a67efc6367fd0bb0b9dea880acc4c7",
+          "features": 2,
+          "bbox": [
+            34.26747,
+            29.490785,
+            35.475628,
+            31.861486
+          ],
+          "geometry_types": {
+            "Polygon": 2
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "IL-D"
+        },
+        {
+          "path": "data/earth/ISR/ADM2/IL-HA.geojson",
+          "bytes": 10332,
+          "sha256": "76624f567df84de0d5af14be62f7dfac168d0e41c598c537ecfad74e380c9279",
+          "features": 2,
+          "bbox": [
+            34.866698,
+            32.373429,
+            35.206593,
+            32.887878
+          ],
+          "geometry_types": {
+            "Polygon": 2
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "IL-HA"
+        },
+        {
+          "path": "data/earth/ISR/ADM2/IL-JM.geojson",
+          "bytes": 6992,
+          "sha256": "1293a34ee1743f55fc68968bcc3f0c6e88c230de9776877fa5117de49549aa19",
+          "features": 1,
+          "bbox": [
+            34.825556,
+            31.602271,
+            35.26422,
+            31.882497
+          ],
+          "geometry_types": {
+            "Polygon": 1
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "IL-JM"
+        },
+        {
+          "path": "data/earth/ISR/ADM2/IL-M.geojson",
+          "bytes": 17000,
+          "sha256": "87557d5a51896a57c67a9f271b950f91a382df698fc9b291e4af9876a6d39619",
+          "features": 4,
+          "bbox": [
+            34.664444,
+            31.758849,
+            35.052429,
+            32.412524
+          ],
+          "geometry_types": {
+            "Polygon": 4
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "IL-M"
+        },
+        {
+          "path": "data/earth/ISR/ADM2/IL-TA.geojson",
+          "bytes": 2849,
+          "sha256": "c888e5169bdd52b684ba0b06417f6e7cf29d9f3e88ed560ce36c8992b1dc3f35",
+          "features": 1,
+          "bbox": [
+            34.733506,
+            31.989711,
+            34.875284,
+            32.201073
+          ],
+          "geometry_types": {
+            "Polygon": 1
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "IL-TA"
+        },
+        {
+          "path": "data/earth/ISR/ADM2/IL-Z.geojson",
+          "bytes": 41628,
+          "sha256": "bd43e6e1008e21e625d54f51d77ba5a17641a4113d4ede38e302925f43169c15",
+          "features": 5,
+          "bbox": [
+            35.031197,
+            32.38765,
+            35.895105,
+            33.334298
+          ],
+          "geometry_types": {
+            "Polygon": 5
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "IL-Z"
+        }
+      ],
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "geoBoundaries, Wikimedia Commons",
+      "src_year": "2021"
+    }
+  ]
+}

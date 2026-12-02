@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "TKM",
+  "iso_a2": "TM",
+  "m49_region": "Central Asia",
+  "name": {
+    "en": "Turkmenistan",
+    "es": "Turkmenistán"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "ok",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "public-domain"
+  },
+  "notes": "Districts are copyleft (CC-BY-SA) and not published; the provinces are.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/TKM/TKM_ADM0.geojson",
+      "bytes": 36007,
+      "sha256": "c7a71de7ca251c876a51952d6b2e4c50bb2cfb0979456f96ec6c5e1365ebb5bf",
+      "features": 1,
+      "bbox": [
+        52.437671,
+        35.140647,
+        66.645782,
+        42.791188
+      ],
+      "geometry_types": {
+        "MultiPolygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/TKM/preview/TKM_ADM0.preview.geojson",
+      "preview_bytes": 1748,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    },
+    {
+      "level": "ADM1",
+      "path": "data/earth/TKM/TKM_ADM1.geojson",
+      "bytes": 29792,
+      "sha256": "2f7f54a97bfb800a8484d42d9a5fdb52f7d0db074838257165502a66c6937ea2",
+      "features": 5,
+      "bbox": [
+        52.416878,
+        35.07863,
+        66.660134,
+        42.723792
+      ],
+      "geometry_types": {
+        "Polygon": 5
+      },
+      "properties": [
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/TKM/preview/TKM_ADM1.preview.geojson",
+      "preview_bytes": 2481,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "geoBoundaries, Wikimedia",
+      "src_year": "2007"
+    }
+  ]
+}

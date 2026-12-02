@@ -166,3 +166,29 @@ def test_cleared_adm1_code_falls_back_to_the_name_for_the_join(tmp_path: Path) -
     assert apply_shapeiso_fixes(path, "GMB", "ADM1") == 1
     codes = [f["properties"]["shapeISO"] for f in json.loads(path.read_text("utf-8"))["features"]]
     assert codes == ["brikama", "GM-B"]
+
+
+def test_name_fixes_fill_a_missing_name(monkeypatch: pytest.MonkeyPatch, tmp_path: Path) -> None:
+    d = tmp_path / "XXX"
+    d.mkdir()
+    feats = [
+        {
+            "properties": {
+                "shapeName": None,
+                "shapeISO": "",
+                "shapeGroup": "XXX",
+                "shapeType": "ADM1",
+                "src_shape_id": "S1",
+            },
+            "geometry": {"type": "Polygon", "coordinates": [[[0, 0], [1, 0], [1, 1], [0, 0]]]},
+        }
+    ]
+    feats[0]["id"] = "XXX:ADM1:x"
+    (d / "XXX_ADM1.geojson").write_bytes(serialise(feats))
+    monkeypatch.setattr(fz, "name_fixes", lambda: {"XXX": {"ADM1": {"S1": "Somewhere"}}})
+    monkeypatch.setattr(fz, "countries", lambda: {"XXX": {}})
+    c = fz.Country(d)
+    c.finalize()
+    out = json.loads(next(iter(c.outputs.values())))
+    assert out["features"][0]["properties"]["shapeName"] == "Somewhere"
+    assert out["features"][0]["id"] == "XXX:ADM1:somewhere"

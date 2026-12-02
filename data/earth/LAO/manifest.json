@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "LAO",
+  "iso_a2": "LA",
+  "m49_region": "South-eastern Asia",
+  "name": {
+    "en": "Laos",
+    "es": "Laos"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "ok",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "mixed",
+    "licenses": [
+      "CC-BY-3.0-IGO",
+      "public-domain"
+    ]
+  },
+  "notes": "Provinces (ADM1) are copyleft (ODbL) and not published, so the districts have no ADM1 above them.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/LAO/LAO_ADM0.geojson",
+      "bytes": 38987,
+      "sha256": "f0d17f8d30e8f7022b23d9b222e111d509cc97b0c3f12e6986a7355387a58499",
+      "features": 1,
+      "bbox": [
+        100.097073,
+        13.915457,
+        107.664363,
+        22.496044
+      ],
+      "geometry_types": {
+        "Polygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/LAO/preview/LAO_ADM0.preview.geojson",
+      "preview_bytes": 1874,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    },
+    {
+      "level": "ADM2",
+      "path": "data/earth/LAO/LAO_ADM2.geojson",
+      "bytes": 1132661,
+      "sha256": "77fe9b6244538f1751f829791dde5c9c4ef9191ecbb147eccaf3e00bbb444fb7",
+      "features": 148,
+      "bbox": [
+        100.083131,
+        13.90985,
+        107.634287,
+        22.509207
+      ],
+      "geometry_types": {
+        "Polygon": 148
+      },
+      "properties": [
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/LAO/preview/LAO_ADM2.preview.geojson",
+      "preview_bytes": 87815,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-3.0-IGO",
+      "src_provider": "National Geographic Department, OCHA ROAP",
+      "src_year": "2019"
+    }
+  ]
+}

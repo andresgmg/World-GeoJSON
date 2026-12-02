@@ -1,0 +1,592 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "PHL",
+  "iso_a2": "PH",
+  "m49_region": "South-eastern Asia",
+  "name": {
+    "en": "Philippines",
+    "es": "Filipinas"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "review",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "mixed",
+    "licenses": [
+      "CC-BY-3.0-IGO",
+      "public-domain"
+    ]
+  },
+  "notes": "The first level is the 17 regions; the 87 provinces (ADM2) are an intermediate level this pipeline does not build yet.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/PHL/PHL_ADM0.geojson",
+      "bytes": 165338,
+      "sha256": "a46374fc065a28a05febf49a0a8d96c70518fff6974a4172d99fd57a7164ffa6",
+      "features": 1,
+      "bbox": [
+        116.954926,
+        4.655707,
+        126.617686,
+        21.122382
+      ],
+      "geometry_types": {
+        "MultiPolygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/PHL/preview/PHL_ADM0.preview.geojson",
+      "preview_bytes": 7579,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    },
+    {
+      "level": "ADM1",
+      "path": "data/earth/PHL/PHL_ADM1.geojson",
+      "bytes": 1738068,
+      "sha256": "886d5cc50cb37d74c695a37b8b73e3701d0e1b470dea82c1af2e10d119e0b812",
+      "features": 17,
+      "bbox": [
+        114.281534,
+        4.587399,
+        126.604957,
+        21.121755
+      ],
+      "geometry_types": {
+        "MultiPolygon": 15,
+        "Polygon": 2
+      },
+      "properties": [
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/PHL/preview/PHL_ADM1.preview.geojson",
+      "preview_bytes": 82898,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-3.0-IGO",
+      "src_provider": "National Mapping and Resource Information Authority (NAMRIA), Philippines Statistics Authority (PSA), OCHA Philippines",
+      "src_year": "2020"
+    },
+    {
+      "level": "ADM3",
+      "path": "data/earth/PHL/PHL_ADM3.geojson",
+      "bytes": 4584192,
+      "sha256": "8cad280e64d17b43fe47a7329d500b69412f47410eca79b3f46a3f27f5a84444",
+      "features": 1647,
+      "bbox": [
+        114.281534,
+        4.587399,
+        126.604957,
+        21.121755
+      ],
+      "geometry_types": {
+        "MultiPolygon": 293,
+        "Polygon": 1354
+      },
+      "properties": [
+        "adm1ISO",
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/PHL/preview/PHL_ADM3.preview.geojson",
+      "preview_bytes": 645358,
+      "split_by": "ADM1",
+      "parts": [
+        {
+          "path": "data/earth/PHL/ADM3/PH-00.geojson",
+          "bytes": 41324,
+          "sha256": "82047439d74420ee0d366a7fedfb614ca311acecada9bf2960e707cb0f9c27e4",
+          "features": 30,
+          "bbox": [
+            120.906472,
+            14.351821,
+            121.134972,
+            14.785032
+          ],
+          "geometry_types": {
+            "MultiPolygon": 2,
+            "Polygon": 28
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "PH-00"
+        },
+        {
+          "path": "data/earth/PHL/ADM3/PH-01.geojson",
+          "bytes": 246092,
+          "sha256": "13287449b1ff456fcf3f395dc93fe5da387a964b34a9a2061dd8dcdd0199ff9d",
+          "features": 125,
+          "bbox": [
+            119.749722,
+            15.61777,
+            120.976454,
+            18.651008
+          ],
+          "geometry_types": {
+            "MultiPolygon": 6,
+            "Polygon": 119
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "PH-01"
+        },
+        {
+          "path": "data/earth/PHL/ADM3/PH-02.geojson",
+          "bytes": 244779,
+          "sha256": "b544e002835fe974d60d03c7764c888813fbee25ddabdb3a0179de367116a14c",
+          "features": 93,
+          "bbox": [
+            120.768966,
+            15.754419,
+            122.527844,
+            21.121755
+          ],
+          "geometry_types": {
+            "MultiPolygon": 8,
+            "Polygon": 85
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "PH-02"
+        },
+        {
+          "path": "data/earth/PHL/ADM3/PH-03.geojson",
+          "bytes": 370394,
+          "sha256": "bafb6760dbc7eed4d50b86ccd6a8c6d0de12c64848853351560585b3575ead18",
+          "features": 130,
+          "bbox": [
+            119.785833,
+            14.408046,
+            122.242936,
+            16.509255
+          ],
+          "geometry_types": {
+            "MultiPolygon": 8,
+            "Polygon": 122
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "PH-03"
+        },
+        {
+          "path": "data/earth/PHL/ADM3/PH-05.geojson",
+          "bytes": 375734,
+          "sha256": "290b33dadaa0de173e3b0bb6048fa7615153746bf5871ce73e8682189e9c5d02",
+          "features": 114,
+          "bbox": [
+            122.298774,
+            11.720484,
+            124.421468,
+            14.500567
+          ],
+          "geometry_types": {
+            "MultiPolygon": 37,
+            "Polygon": 77
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "PH-05"
+        },
+        {
+          "path": "data/earth/PHL/ADM3/PH-06.geojson",
+          "bytes": 346858,
+          "sha256": "39773a81b09250675a6da7b1315684bbcf0b38dbf750421e95238c8717e9f2e6",
+          "features": 133,
+          "bbox": [
+            121.283302,
+            9.444193,
+            123.572899,
+            12.208971
+          ],
+          "geometry_types": {
+            "MultiPolygon": 22,
+            "Polygon": 111
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "PH-06"
+        },
+        {
+          "path": "data/earth/PHL/ADM3/PH-07.geojson",
+          "bytes": 272774,
+          "sha256": "d63eba9cbf182dc9a8226a9450e1d87a3dd05246d1c670be6b1bfdbbb0fdfb46",
+          "features": 132,
+          "bbox": [
+            122.588918,
+            9.038466,
+            124.645375,
+            11.52331
+          ],
+          "geometry_types": {
+            "MultiPolygon": 28,
+            "Polygon": 104
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "PH-07"
+        },
+        {
+          "path": "data/earth/PHL/ADM3/PH-08.geojson",
+          "bytes": 350043,
+          "sha256": "e7bd136bd46b6e57ab13cafe3931875fe7325ce8111b73f98708f04df78e6613",
+          "features": 143,
+          "bbox": [
+            124.003035,
+            9.895224,
+            125.968931,
+            12.697536
+          ],
+          "geometry_types": {
+            "MultiPolygon": 40,
+            "Polygon": 103
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "PH-08"
+        },
+        {
+          "path": "data/earth/PHL/ADM3/PH-09.geojson",
+          "bytes": 249402,
+          "sha256": "b25b25d253aca3a2b94d4a6f3ee35ef624712d6f5dd4095a650601f792042bbf",
+          "features": 72,
+          "bbox": [
+            121.874888,
+            6.559809,
+            123.666222,
+            8.860124
+          ],
+          "geometry_types": {
+            "MultiPolygon": 17,
+            "Polygon": 55
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "PH-09"
+        },
+        {
+          "path": "data/earth/PHL/ADM3/PH-10.geojson",
+          "bytes": 248662,
+          "sha256": "fa87519325a319df28906b05d907a1cd025b9377712d94a7d1c72ee50f3eac8c",
+          "features": 93,
+          "bbox": [
+            123.553827,
+            7.40094,
+            125.441386,
+            9.258009
+          ],
+          "geometry_types": {
+            "MultiPolygon": 1,
+            "Polygon": 92
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "PH-10"
+        },
+        {
+          "path": "data/earth/PHL/ADM3/PH-11.geojson",
+          "bytes": 152712,
+          "sha256": "79bf774d8c66689f6b285e82a80c3caca54e29712bdab5594e161a68789d1a4a",
+          "features": 49,
+          "bbox": [
+            125.04679,
+            5.365509,
+            126.604957,
+            8.003231
+          ],
+          "geometry_types": {
+            "MultiPolygon": 6,
+            "Polygon": 43
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "PH-11"
+        },
+        {
+          "path": "data/earth/PHL/ADM3/PH-12.geojson",
+          "bytes": 162250,
+          "sha256": "bd5cea8600330cce3f02aec061d7be5a22246f449698c69bb89582457b83fa6d",
+          "features": 50,
+          "bbox": [
+            124.016018,
+            5.568641,
+            125.538566,
+            7.638289
+          ],
+          "geometry_types": {
+            "MultiPolygon": 2,
+            "Polygon": 48
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "PH-12"
+        },
+        {
+          "path": "data/earth/PHL/ADM3/PH-13.geojson",
+          "bytes": 204905,
+          "sha256": "07175a5099d487012e2c9ecd2c0c767990dfa223c4f740d673a36e471c285b06",
+          "features": 73,
+          "bbox": [
+            125.169852,
+            7.918813,
+            126.459558,
+            10.471595
+          ],
+          "geometry_types": {
+            "MultiPolygon": 19,
+            "Polygon": 54
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "PH-13"
+        },
+        {
+          "path": "data/earth/PHL/ADM3/PH-14.geojson",
+          "bytes": 311464,
+          "sha256": "46deae1259b20f356ccd50c1544ef13270aaca5fe07eee3761eed6abe0e95a9e",
+          "features": 118,
+          "bbox": [
+            118.064623,
+            4.587399,
+            125.007743,
+            8.162042
+          ],
+          "geometry_types": {
+            "MultiPolygon": 37,
+            "Polygon": 81
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "PH-14"
+        },
+        {
+          "path": "data/earth/PHL/ADM3/PH-15.geojson",
+          "bytes": 157327,
+          "sha256": "2da5585e74ad2aab5577fb89b1199bca63382b0c605eb4159ab5d918ff474f26",
+          "features": 77,
+          "bbox": [
+            120.444614,
+            16.180624,
+            121.647231,
+            18.544093
+          ],
+          "geometry_types": {
+            "Polygon": 77
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "PH-15"
+        },
+        {
+          "path": "data/earth/PHL/ADM3/PH-40.geojson",
+          "bytes": 412066,
+          "sha256": "4bb59a4a86cc29fbee0c33e2713caaf92ad5ce34520a3286c0e47a7d54ab469a",
+          "features": 142,
+          "bbox": [
+            120.487369,
+            13.162089,
+            122.792518,
+            15.216889
+          ],
+          "geometry_types": {
+            "MultiPolygon": 26,
+            "Polygon": 116
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "PH-40"
+        },
+        {
+          "path": "data/earth/PHL/ADM3/PH-41.geojson",
+          "bytes": 438875,
+          "sha256": "75d78196fcb604346596c59f3aa1b126ca77d8fd0e76581699ad031773868a41",
+          "features": 73,
+          "bbox": [
+            114.281534,
+            7.506707,
+            122.69865,
+            13.899117
+          ],
+          "geometry_types": {
+            "MultiPolygon": 34,
+            "Polygon": 39
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "PH-41"
+        }
+      ],
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-3.0-IGO",
+      "src_provider": "National Mapping and Resource Information Authority (NAMRIA), Philippines Statistics Authority (PSA), OCHA Philippines",
+      "src_year": "2020"
+    }
+  ]
+}

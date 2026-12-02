@@ -42,3 +42,4 @@ def test_corrections_are_keyed_by_upstream_id() -> None:
     assert fixes["USA"]["ADM1"]["66186276B38006515706420"] == "US-SD"
     assert fixes["BLZ"]["ADM2"] == {"*": ""}
     assert registry.id_overrides() == {"EGY": {"ADM2": {"37247803B47370411243252": "suhag-3"}}}
+    assert registry.name_fixes()["CHN"]["ADM2"]["17275852B34966799109471"] == "Macao"

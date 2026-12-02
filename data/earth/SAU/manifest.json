@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "SAU",
+  "iso_a2": "SA",
+  "m49_region": "Western Asia",
+  "name": {
+    "en": "Saudi Arabia",
+    "es": "Arabia Saudita"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "ok",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "public-domain"
+  },
+  "notes": "geoBoundaries' subdivisions for Saudi Arabia are copyleft (ODbL and CC-BY-SA); only the Natural Earth outline is published.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/SAU/SAU_ADM0.geojson",
+      "bytes": 50649,
+      "sha256": "4e195974ad6fa1a9fd17eb001d823729c078a353068b4771ba9418fe27c69151",
+      "features": 1,
+      "bbox": [
+        34.572765,
+        16.370958,
+        55.637565,
+        32.121348
+      ],
+      "geometry_types": {
+        "MultiPolygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/SAU/preview/SAU_ADM0.preview.geojson",
+      "preview_bytes": 2330,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "MAC",
+  "iso_a2": "MO",
+  "m49_region": "Eastern Asia",
+  "name": {
+    "en": "Macao",
+    "es": "Macao"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "ok",
+  "source": {
+    "name": "Natural Earth 10m Admin 0",
+    "url": "https://www.naturalearthdata.com/",
+    "retrieved": "2026-12-02",
+    "license": "public-domain"
+  },
+  "notes": "A special administrative region of China. geoBoundaries has no dataset for it; only the Natural Earth outline is published.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/MAC/MAC_ADM0.geojson",
+      "bytes": 2033,
+      "sha256": "020f5132a14e5b748c913d68d171d3b74efa23c3df124a5d2eeb5727e8f8ae26",
+      "features": 1,
+      "bbox": [
+        113.519867,
+        22.105373,
+        113.587494,
+        22.220771
+      ],
+      "geometry_types": {
+        "MultiPolygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/MAC/preview/MAC_ADM0.preview.geojson",
+      "preview_bytes": 336,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    }
+  ]
+}

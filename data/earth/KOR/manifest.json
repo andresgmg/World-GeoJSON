@@ -1,0 +1,584 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "KOR",
+  "iso_a2": "KR",
+  "m49_region": "Eastern Asia",
+  "name": {
+    "en": "South Korea",
+    "es": "Corea del Sur"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "review",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "mixed",
+    "licenses": [
+      "CC-BY-3.0",
+      "public-domain"
+    ]
+  },
+  "notes": "Municipal-level divisions are the si, gun and gu. Natural Earth does not draw Dokdo (Liancourt Rocks) at all.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/KOR/KOR_ADM0.geojson",
+      "bytes": 69575,
+      "sha256": "97b5a73f23f843226fc271ecaa32e860f503be7f0a6a55e32b7447ac5f124673",
+      "features": 1,
+      "bbox": [
+        124.613617,
+        33.197577,
+        130.920665,
+        38.624335
+      ],
+      "geometry_types": {
+        "MultiPolygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/KOR/preview/KOR_ADM0.preview.geojson",
+      "preview_bytes": 3324,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    },
+    {
+      "level": "ADM1",
+      "path": "data/earth/KOR/KOR_ADM1.geojson",
+      "bytes": 107740,
+      "sha256": "0c62638a835571520604091858e253a4df5f6f16c9ed48cce9398899a623f7bd",
+      "features": 17,
+      "bbox": [
+        124.613617,
+        33.197577,
+        130.920665,
+        38.624335
+      ],
+      "geometry_types": {
+        "MultiPolygon": 7,
+        "Polygon": 10
+      },
+      "properties": [
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/KOR/preview/KOR_ADM1.preview.geojson",
+      "preview_bytes": 9813,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth",
+      "src_year": "2021"
+    },
+    {
+      "level": "ADM2",
+      "path": "data/earth/KOR/KOR_ADM2.geojson",
+      "bytes": 577158,
+      "sha256": "4b65131f02dda53a7bc829244fd67eaa7c3e0fb35f0c07dd6239f965468016bc",
+      "features": 228,
+      "bbox": [
+        124.611168,
+        33.193832,
+        130.914365,
+        38.599048
+      ],
+      "geometry_types": {
+        "MultiPolygon": 21,
+        "Polygon": 207
+      },
+      "properties": [
+        "adm1ISO",
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/KOR/preview/KOR_ADM2.preview.geojson",
+      "preview_bytes": 91674,
+      "split_by": "ADM1",
+      "parts": [
+        {
+          "path": "data/earth/KOR/ADM2/KR-11.geojson",
+          "bytes": 22242,
+          "sha256": "d7fd6d4d3e95cce41f62546a3c85978a8883f6c8cbd9a2e27d763ec61ddfdfa9",
+          "features": 24,
+          "bbox": [
+            126.770105,
+            37.414967,
+            127.184957,
+            37.690623
+          ],
+          "geometry_types": {
+            "Polygon": 24
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "KR-11"
+        },
+        {
+          "path": "data/earth/KOR/ADM2/KR-26.geojson",
+          "bytes": 16273,
+          "sha256": "e13e78e6d96c7cbdf8a5a40fe89290af77877895755ebf4f0a027f15434f399f",
+          "features": 14,
+          "bbox": [
+            128.932573,
+            35.0356,
+            129.215574,
+            35.302757
+          ],
+          "geometry_types": {
+            "Polygon": 14
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "KR-26"
+        },
+        {
+          "path": "data/earth/KOR/ADM2/KR-27.geojson",
+          "bytes": 6670,
+          "sha256": "e615f882ad68742016d8fef3faa36d2fe881c73b450fe2134888b29d63c75220",
+          "features": 7,
+          "bbox": [
+            128.461475,
+            35.76643,
+            128.765122,
+            36.013311
+          ],
+          "geometry_types": {
+            "Polygon": 7
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "KR-27"
+        },
+        {
+          "path": "data/earth/KOR/ADM2/KR-28.geojson",
+          "bytes": 9292,
+          "sha256": "7556f7508dd44e8c7768d35455f1df2303bc9c210b0a55c4a4c73aeaf60c13cd",
+          "features": 6,
+          "bbox": [
+            126.356884,
+            37.337605,
+            126.783787,
+            37.534005
+          ],
+          "geometry_types": {
+            "MultiPolygon": 1,
+            "Polygon": 5
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "KR-28"
+        },
+        {
+          "path": "data/earth/KOR/ADM2/KR-29.geojson",
+          "bytes": 1336,
+          "sha256": "2d969a704084360ee47bc5f6b99df84fa12fe5aba6e7717af9fa87ef644153c0",
+          "features": 1,
+          "bbox": [
+            126.844893,
+            35.110171,
+            127.02736,
+            35.254218
+          ],
+          "geometry_types": {
+            "Polygon": 1
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "KR-29"
+        },
+        {
+          "path": "data/earth/KOR/ADM2/KR-30.geojson",
+          "bytes": 5042,
+          "sha256": "523b72f5d1373505f32f1ab9146fdd57ce283f5d7867957efdc14ebfd801cc2e",
+          "features": 4,
+          "bbox": [
+            127.252504,
+            36.178626,
+            127.506577,
+            36.48897
+          ],
+          "geometry_types": {
+            "Polygon": 4
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "KR-30"
+        },
+        {
+          "path": "data/earth/KOR/ADM2/KR-31.geojson",
+          "bytes": 8062,
+          "sha256": "ad06b596a0254e40a0417fb5e531da0eab05661cbd8e862f8880c72f2935bacf",
+          "features": 5,
+          "bbox": [
+            128.977125,
+            35.322743,
+            129.463613,
+            35.712716
+          ],
+          "geometry_types": {
+            "Polygon": 5
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "KR-31"
+        },
+        {
+          "path": "data/earth/KOR/ADM2/KR-41.geojson",
+          "bytes": 78543,
+          "sha256": "500af7d343c6034f0777ada28e9786dd489a9d6488852adfc5c6705c551f8491",
+          "features": 36,
+          "bbox": [
+            124.611168,
+            36.885418,
+            127.857551,
+            38.290585
+          ],
+          "geometry_types": {
+            "MultiPolygon": 3,
+            "Polygon": 33
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "KR-41"
+        },
+        {
+          "path": "data/earth/KOR/ADM2/KR-42.geojson",
+          "bytes": 50183,
+          "sha256": "a5fd894c094c2638c207efc65297763faa9c33c175336039cc89b0cb4b8cf47c",
+          "features": 19,
+          "bbox": [
+            127.115423,
+            36.644589,
+            129.477045,
+            38.599048
+          ],
+          "geometry_types": {
+            "Polygon": 19
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "KR-42"
+        },
+        {
+          "path": "data/earth/KOR/ADM2/KR-43.geojson",
+          "bytes": 28928,
+          "sha256": "4e346f998b47cafb2d4848304fb4a6d1fc7c43adffdd8d0a9ad13808f276ff28",
+          "features": 11,
+          "bbox": [
+            127.283229,
+            36.00471,
+            128.649312,
+            37.249058
+          ],
+          "geometry_types": {
+            "Polygon": 11
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "KR-43"
+        },
+        {
+          "path": "data/earth/KOR/ADM2/KR-44.geojson",
+          "bytes": 41315,
+          "sha256": "84066ab9f81c9a5b2df7781a398c401c77adf5a9f5dcdc621dd65367fef59f7a",
+          "features": 16,
+          "bbox": [
+            126.116815,
+            35.971363,
+            127.643541,
+            37.064273
+          ],
+          "geometry_types": {
+            "MultiPolygon": 3,
+            "Polygon": 13
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "KR-44"
+        },
+        {
+          "path": "data/earth/KOR/ADM2/KR-45.geojson",
+          "bytes": 33351,
+          "sha256": "efd82c7b0403f7915e0cbb2ecce35fb8b16e60684858be93852ab336ffb47744",
+          "features": 14,
+          "bbox": [
+            126.315005,
+            35.294237,
+            127.911468,
+            36.150959
+          ],
+          "geometry_types": {
+            "MultiPolygon": 2,
+            "Polygon": 12
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "KR-45"
+        },
+        {
+          "path": "data/earth/KOR/ADM2/KR-46.geojson",
+          "bytes": 116934,
+          "sha256": "84ac13cc79671a8c82f40c29775298ae1412865c2ed8258a6f0adc3fe3341c16",
+          "features": 25,
+          "bbox": [
+            125.087781,
+            33.998613,
+            127.8259,
+            35.481138
+          ],
+          "geometry_types": {
+            "MultiPolygon": 7,
+            "Polygon": 18
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "KR-46"
+        },
+        {
+          "path": "data/earth/KOR/ADM2/KR-47.geojson",
+          "bytes": 65778,
+          "sha256": "9e7824d894b8d78f697efdb0d5f398782b0bfbbc6d9079ea6c3012df2e35c912",
+          "features": 23,
+          "bbox": [
+            127.791374,
+            35.558085,
+            130.914365,
+            37.537023
+          ],
+          "geometry_types": {
+            "MultiPolygon": 1,
+            "Polygon": 22
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "KR-47"
+        },
+        {
+          "path": "data/earth/KOR/ADM2/KR-48.geojson",
+          "bytes": 83366,
+          "sha256": "b2b2882713a42e109c41e48cfc5dcc9e0341c278f6166b0ff9d92ad7bfb96c38",
+          "features": 20,
+          "bbox": [
+            127.579844,
+            34.611229,
+            129.294018,
+            35.906953
+          ],
+          "geometry_types": {
+            "MultiPolygon": 3,
+            "Polygon": 17
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "KR-48"
+        },
+        {
+          "path": "data/earth/KOR/ADM2/KR-49.geojson",
+          "bytes": 9286,
+          "sha256": "b894e509f4a28d84a79108d05af0fb295b0da5c19d9dd488f836a7b2dcba1203",
+          "features": 2,
+          "bbox": [
+            126.172479,
+            33.193832,
+            126.970667,
+            33.564165
+          ],
+          "geometry_types": {
+            "MultiPolygon": 1,
+            "Polygon": 1
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "KR-49"
+        },
+        {
+          "path": "data/earth/KOR/ADM2/KR-50.geojson",
+          "bytes": 2037,
+          "sha256": "fde1ba1dbfc01dfe22cd0091eb529f4743ab5f4c325eba3cbc8df89bdeaccc13",
+          "features": 1,
+          "bbox": [
+            127.135513,
+            36.404367,
+            127.412038,
+            36.724231
+          ],
+          "geometry_types": {
+            "Polygon": 1
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "KR-50"
+        }
+      ],
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-3.0",
+      "src_provider": "geoBoundaries, citypopulation.de",
+      "src_year": "2020"
+    }
+  ]
+}

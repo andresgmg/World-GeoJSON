@@ -1,0 +1,444 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "GEO",
+  "iso_a2": "GE",
+  "m49_region": "Western Asia",
+  "name": {
+    "en": "Georgia",
+    "es": "Georgia"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "review",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "mixed",
+    "licenses": [
+      "CC-BY-3.0",
+      "public-domain"
+    ]
+  },
+  "notes": "Natural Earth's default view draws Abkhazia and South Ossetia inside Georgia. See Disputed boundaries.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/GEO/GEO_ADM0.geojson",
+      "bytes": 11268,
+      "sha256": "2115cd7d6b556da193cfef9fcd55ffdb2d1a7bc0191c722dd520be3476a47f9e",
+      "features": 1,
+      "bbox": [
+        39.985976,
+        41.044111,
+        46.694803,
+        43.575843
+      ],
+      "geometry_types": {
+        "Polygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/GEO/preview/GEO_ADM0.preview.geojson",
+      "preview_bytes": 715,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    },
+    {
+      "level": "ADM1",
+      "path": "data/earth/GEO/GEO_ADM1.geojson",
+      "bytes": 145726,
+      "sha256": "cbeb4e19c973e4b8b39794eb4638d4c4928da5454841bedf5ab56b19c0502dee",
+      "features": 12,
+      "bbox": [
+        40.007464,
+        41.055028,
+        46.737059,
+        43.587158
+      ],
+      "geometry_types": {
+        "Polygon": 12
+      },
+      "properties": [
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/GEO/preview/GEO_ADM1.preview.geojson",
+      "preview_bytes": 8582,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-3.0",
+      "src_provider": "geoBoundaries, Wikimedia",
+      "src_year": "2015"
+    },
+    {
+      "level": "ADM2",
+      "path": "data/earth/GEO/GEO_ADM2.geojson",
+      "bytes": 379540,
+      "sha256": "18345d7a6538ef9acf172e35d4592043f0a424f588a898828633b1b226f087af",
+      "features": 68,
+      "bbox": [
+        39.991138,
+        41.055394,
+        46.731374,
+        43.590852
+      ],
+      "geometry_types": {
+        "Polygon": 68
+      },
+      "properties": [
+        "adm1ISO",
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/GEO/preview/GEO_ADM2.preview.geojson",
+      "preview_bytes": 33913,
+      "split_by": "ADM1",
+      "parts": [
+        {
+          "path": "data/earth/GEO/ADM2/GE-AB.geojson",
+          "bytes": 39443,
+          "sha256": "110d05a0012556e329382b4cac268a4532767bdc7da0ff7bd9e421f333439df8",
+          "features": 6,
+          "bbox": [
+            39.991138,
+            42.475528,
+            42.146608,
+            43.590852
+          ],
+          "geometry_types": {
+            "Polygon": 6
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "GE-AB"
+        },
+        {
+          "path": "data/earth/GEO/ADM2/GE-AJ.geojson",
+          "bytes": 21758,
+          "sha256": "5e4169e3bedd2cee2ef44dd8038905da03a666734b00ca3d8fa1013ffe64d58d",
+          "features": 5,
+          "bbox": [
+            41.526766,
+            41.401469,
+            42.59712,
+            41.947084
+          ],
+          "geometry_types": {
+            "Polygon": 5
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "GE-AJ"
+        },
+        {
+          "path": "data/earth/GEO/ADM2/GE-GU.geojson",
+          "bytes": 12622,
+          "sha256": "b867e5a2236c9c5ec36691333f4b284c6f3d34290512484652a00ea48a0234af",
+          "features": 3,
+          "bbox": [
+            41.6458,
+            41.831984,
+            42.663011,
+            42.218472
+          ],
+          "geometry_types": {
+            "Polygon": 3
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "GE-GU"
+        },
+        {
+          "path": "data/earth/GEO/ADM2/GE-IM.geojson",
+          "bytes": 43814,
+          "sha256": "ca0caee17405b3262d5f2731312fc1cefc0a22e1295da9d990f1813bbadb5530",
+          "features": 11,
+          "bbox": [
+            42.204933,
+            41.846895,
+            43.758101,
+            42.567669
+          ],
+          "geometry_types": {
+            "Polygon": 11
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "GE-IM"
+        },
+        {
+          "path": "data/earth/GEO/ADM2/GE-KA.geojson",
+          "bytes": 58600,
+          "sha256": "46a0eb5bb00c88191a6aa876c6d5b4db41517be929d5535bc16c3df9655adabf",
+          "features": 8,
+          "bbox": [
+            45.020231,
+            41.055394,
+            46.731374,
+            42.567849
+          ],
+          "geometry_types": {
+            "Polygon": 8
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "GE-KA"
+        },
+        {
+          "path": "data/earth/GEO/ADM2/GE-KK.geojson",
+          "bytes": 38732,
+          "sha256": "578fa74d3d5600d926fcb2db0d86b559b9034f4f66959b3cf558395ae6c43bd7",
+          "features": 6,
+          "bbox": [
+            43.691771,
+            41.157003,
+            45.333309,
+            41.864194
+          ],
+          "geometry_types": {
+            "Polygon": 6
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "GE-KK"
+        },
+        {
+          "path": "data/earth/GEO/ADM2/GE-MM.geojson",
+          "bytes": 33744,
+          "sha256": "abef809260517e12845c06e092d3e9ab0b368e36a12917f61fbee711d5d6709f",
+          "features": 5,
+          "bbox": [
+            44.172126,
+            41.705341,
+            45.313602,
+            42.749028
+          ],
+          "geometry_types": {
+            "Polygon": 5
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "GE-MM"
+        },
+        {
+          "path": "data/earth/GEO/ADM2/GE-RL.geojson",
+          "bytes": 24585,
+          "sha256": "010fb3135672291b4934b3df0195f6aa2d33608631ef4094be031821665ea0f3",
+          "features": 4,
+          "bbox": [
+            42.32618,
+            42.373286,
+            43.89883,
+            42.955383
+          ],
+          "geometry_types": {
+            "Polygon": 4
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "GE-RL"
+        },
+        {
+          "path": "data/earth/GEO/ADM2/GE-SJ.geojson",
+          "bytes": 33918,
+          "sha256": "fa9fcbb9147e833f0e896f8ed1f4dc67542820fa6262bf7f6c49b148584c7b7f",
+          "features": 6,
+          "bbox": [
+            42.493146,
+            41.110045,
+            43.98014,
+            41.958619
+          ],
+          "geometry_types": {
+            "Polygon": 6
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "GE-SJ"
+        },
+        {
+          "path": "data/earth/GEO/ADM2/GE-SK.geojson",
+          "bytes": 30175,
+          "sha256": "2da1b1887e4783a00e804509cc01ee1fe577d0400e890ffb73d63f0de48cd4bf",
+          "features": 5,
+          "bbox": [
+            43.42007,
+            41.743986,
+            44.571396,
+            42.631484
+          ],
+          "geometry_types": {
+            "Polygon": 5
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "GE-SK"
+        },
+        {
+          "path": "data/earth/GEO/ADM2/GE-SZ.geojson",
+          "bytes": 39830,
+          "sha256": "d9f770c897fe5aae381b58366d9e969fda89f0d6900fce5168cca3ae32e35ca8",
+          "features": 8,
+          "bbox": [
+            41.536471,
+            42.148844,
+            43.155654,
+            43.24883
+          ],
+          "geometry_types": {
+            "Polygon": 8
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "GE-SZ"
+        },
+        {
+          "path": "data/earth/GEO/ADM2/GE-TB.geojson",
+          "bytes": 3310,
+          "sha256": "079bf1d0809a4f612c538d5e8fe076626c43a2a16c88142fedd8dd305c95263e",
+          "features": 1,
+          "bbox": [
+            44.686366,
+            41.6101,
+            45.019259,
+            41.822762
+          ],
+          "geometry_types": {
+            "Polygon": 1
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "GE-TB"
+        }
+      ],
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "geoBoundaries, Wikimedia Commons",
+      "src_year": "2007"
+    }
+  ]
+}

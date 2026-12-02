@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "BHR",
+  "iso_a2": "BH",
+  "m49_region": "Western Asia",
+  "name": {
+    "en": "Bahrain",
+    "es": "Baréin"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "ok",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "public-domain"
+  },
+  "notes": "geoBoundaries' governorates are copyleft (ODbL); only the Natural Earth outline is published.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/BHR/BHR_ADM0.geojson",
+      "bytes": 3297,
+      "sha256": "05d3da14caa3034014fcabf2507c077a44855eafcbffe99ebca598aeef9b4de1",
+      "features": 1,
+      "bbox": [
+        50.38053,
+        25.579891,
+        50.819875,
+        26.287439
+      ],
+      "geometry_types": {
+        "MultiPolygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/BHR/preview/BHR_ADM0.preview.geojson",
+      "preview_bytes": 385,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    }
+  ]
+}

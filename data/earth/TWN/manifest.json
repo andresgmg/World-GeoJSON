@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "TWN",
+  "iso_a2": "TW",
+  "m49_region": "Eastern Asia",
+  "name": {
+    "en": "Taiwan",
+    "es": "Taiwán"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "ok",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "public-domain"
+  },
+  "notes": "geoBoundaries' subdivisions for Taiwan are copyleft (ODbL and CC-BY-SA); only the Natural Earth outline is published. Published under its ISO 3166 code without a position on its status; see Disputed boundaries.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/TWN/TWN_ADM0.geojson",
+      "bytes": 12894,
+      "sha256": "e49e0e1abdf3dae773e44f806a6c5c4a5630c6a0e961d8856dc20309224f3439",
+      "features": 1,
+      "bbox": [
+        118.279552,
+        21.904608,
+        122.005382,
+        25.287421
+      ],
+      "geometry_types": {
+        "MultiPolygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/TWN/preview/TWN_ADM0.preview.geojson",
+      "preview_bytes": 770,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    }
+  ]
+}

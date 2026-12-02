@@ -1,0 +1,347 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "BGD",
+  "iso_a2": "BD",
+  "m49_region": "Southern Asia",
+  "name": {
+    "en": "Bangladesh",
+    "es": "Bangladés"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "review",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "mixed",
+    "licenses": [
+      "CC-BY-3.0-IGO",
+      "public-domain"
+    ]
+  },
+  "notes": "The 64 districts (ADM2) are an intermediate level this pipeline does not build yet; the unions (ADM4) are below the municipal tier.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/BGD/BGD_ADM0.geojson",
+      "bytes": 49120,
+      "sha256": "049205b71550dace9f3f3abe3efed9d944769ff35829d21f259cebb74b8e5ff9",
+      "features": 1,
+      "bbox": [
+        88.02179,
+        20.738715,
+        92.642851,
+        26.623544
+      ],
+      "geometry_types": {
+        "MultiPolygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/BGD/preview/BGD_ADM0.preview.geojson",
+      "preview_bytes": 2283,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    },
+    {
+      "level": "ADM1",
+      "path": "data/earth/BGD/BGD_ADM1.geojson",
+      "bytes": 51423,
+      "sha256": "18394833f1ae51f3dad7d49a88c71ea388f0d6aee9dd601b2018c36117615981",
+      "features": 8,
+      "bbox": [
+        88.02078,
+        20.621472,
+        92.690857,
+        26.620988
+      ],
+      "geometry_types": {
+        "MultiPolygon": 3,
+        "Polygon": 5
+      },
+      "properties": [
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/BGD/preview/BGD_ADM1.preview.geojson",
+      "preview_bytes": 4146,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "geoBoundaries, Wikimedia Commons",
+      "src_year": "2015"
+    },
+    {
+      "level": "ADM3",
+      "path": "data/earth/BGD/BGD_ADM3.geojson",
+      "bytes": 2867265,
+      "sha256": "485cff2596bff776ad3c8d4cc1622920bd416954e074724910ddd71729e9295e",
+      "features": 544,
+      "bbox": [
+        88.008628,
+        20.59075,
+        92.680257,
+        26.634513
+      ],
+      "geometry_types": {
+        "MultiPolygon": 52,
+        "Polygon": 492
+      },
+      "properties": [
+        "adm1ISO",
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/BGD/preview/BGD_ADM3.preview.geojson",
+      "preview_bytes": 273682,
+      "split_by": "ADM1",
+      "parts": [
+        {
+          "path": "data/earth/BGD/ADM3/BD-A.geojson",
+          "bytes": 225601,
+          "sha256": "35ecfce11b53db3bdf74888f2d95f2269a7b4089f4c613edbb57a3fffd66e9f4",
+          "features": 39,
+          "bbox": [
+            89.857638,
+            21.769193,
+            91.023995,
+            23.072122
+          ],
+          "geometry_types": {
+            "MultiPolygon": 19,
+            "Polygon": 20
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "BD-A"
+        },
+        {
+          "path": "data/earth/BGD/ADM3/BD-B.geojson",
+          "bytes": 529155,
+          "sha256": "0d2a29c9b8f8bc2981fb604fd1854e542e7a8922dfb791f293a29d9348f79cac",
+          "features": 111,
+          "bbox": [
+            90.538689,
+            20.59075,
+            92.680257,
+            24.267949
+          ],
+          "geometry_types": {
+            "MultiPolygon": 22,
+            "Polygon": 89
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "BD-B"
+        },
+        {
+          "path": "data/earth/BGD/ADM3/BD-C.geojson",
+          "bytes": 465996,
+          "sha256": "dcf2b5d8f7bd22b7fa1471946ab1b177433a518db3012181ffe53966502fd4ae",
+          "features": 129,
+          "bbox": [
+            89.298158,
+            22.852931,
+            91.255578,
+            24.787874
+          ],
+          "geometry_types": {
+            "MultiPolygon": 3,
+            "Polygon": 126
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "BD-C"
+        },
+        {
+          "path": "data/earth/BGD/ADM3/BD-D.geojson",
+          "bytes": 421223,
+          "sha256": "356ffc0a45510974461858271aedc02f2ea2612ac6fdc78ea1fadd364d6cb545",
+          "features": 65,
+          "bbox": [
+            88.557174,
+            21.652526,
+            89.995997,
+            24.193875
+          ],
+          "geometry_types": {
+            "MultiPolygon": 4,
+            "Polygon": 61
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "BD-D"
+        },
+        {
+          "path": "data/earth/BGD/ADM3/BD-E.geojson",
+          "bytes": 403556,
+          "sha256": "f5afdb2aad7f9519a1ee62e7d79eae67f88add9564da4e314f0cb91de2f5d822",
+          "features": 70,
+          "bbox": [
+            88.008628,
+            23.808109,
+            89.824938,
+            25.277096
+          ],
+          "geometry_types": {
+            "Polygon": 70
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "BD-E"
+        },
+        {
+          "path": "data/earth/BGD/ADM3/BD-F.geojson",
+          "bytes": 372085,
+          "sha256": "51d6bb9c82e3436850d31e86a5917cbb6354111f5f07fe96d9452b1f6adeaf29",
+          "features": 58,
+          "bbox": [
+            88.085783,
+            25.037922,
+            89.887006,
+            26.634513
+          ],
+          "geometry_types": {
+            "MultiPolygon": 4,
+            "Polygon": 54
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "BD-F"
+        },
+        {
+          "path": "data/earth/BGD/ADM3/BD-G.geojson",
+          "bytes": 249696,
+          "sha256": "bb7d207601acb0234841789b8b246ea58cc2af5bf33769508028cb3a71d63947",
+          "features": 38,
+          "bbox": [
+            90.927778,
+            23.975366,
+            92.496729,
+            25.207362
+          ],
+          "geometry_types": {
+            "Polygon": 38
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "BD-G"
+        },
+        {
+          "path": "data/earth/BGD/ADM3/BD-H.geojson",
+          "bytes": 200589,
+          "sha256": "83ec2f3c89225538e4a74361aaf56a05e68ebc2a64479831a37c3afe65c45cc2",
+          "features": 34,
+          "bbox": [
+            89.638563,
+            24.245749,
+            91.241798,
+            25.43274
+          ],
+          "geometry_types": {
+            "Polygon": 34
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "BD-H"
+        }
+      ],
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-3.0-IGO",
+      "src_provider": "Bangladesh Bureau of Statistics (BBS), OCHA ROAP",
+      "src_year": "2020"
+    }
+  ]
+}

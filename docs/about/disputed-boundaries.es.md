@@ -126,10 +126,38 @@ débil, y ese es justamente el punto. Es una que este proyecto sí puede cumplir
   Mauricio reclaman algunas.
 - **Mayotte (`MYT`).** Departamento francés reclamado por Comoras. Publica
   solo sus comunas, porque Natural Earth la dibuja dentro de Francia.
+- **Taiwán (`TWN`).** Se publica con su código ISO 3166-1, como territorio
+  propio, tal como lo listan Natural Earth e ISO 3166. La República Popular
+  China lo reclama. Este repositorio no toma posición sobre su estatus.
+- **Cachemira.** La vista por defecto de Natural Earth la divide por la línea
+  de control: la parte administrada por India dentro de `IND`, Azad Jammu y
+  Cachemira y Gilgit-Baltistán dentro de `PAK`, y Aksai Chin dentro de `CHN`.
+  El glaciar de Siachen es una unidad propia sin código y no se publica.
+  **Arunachal Pradesh**, reclamado por China, queda dentro de India. Los
+  manifiestos de `IND`, `PAK` y `CHN` lo registran.
+- **Palestina (`PSE`), los Altos del Golán y Jerusalén Este.** La vista por
+  defecto de Natural Earth dibuja Cisjordania y Gaza como Palestina, y
+  Jerusalén Este y los Altos del Golán dentro de Israel; la ONU considera
+  ambos ocupados. Los manifiestos de `PSE`, `ISR` y `SYR` lo registran.
+- **Chipre del Norte.** Reconocido solo por Turquía. Natural Earth lo dibuja,
+  junto con la zona de amortiguación de la ONU, aparte de Chipre; aquí `CYP`
+  es la unión de los tres, igual que ISO 3166-1, como `SOM` con Somalilandia.
+  Las bases británicas de Akrotiri y Dhekelia no se incluyen ni se publican.
+- **Abjasia y Osetia del Sur.** Reconocidas por Rusia y pocos estados más; la
+  vista por defecto de Natural Earth dibuja ambas dentro de Georgia (`GEO`).
+- **Nagorno Karabaj** queda dentro de Azerbaiyán; desde 2023 está bajo
+  control azerbaiyano.
+- **El mar de China Meridional.** Natural Earth dibuja las islas Paracel
+  dentro de China, y las Spratly y el arrecife Scarborough como unidades
+  propias sin código, que no se publican. Las Senkaku/Diaoyu y Dokdo/Takeshima
+  no aparecen.
+- **Baikonur.** Territorio kazajo arrendado a Rusia hasta 2050; Natural Earth
+  lo dibuja aparte, y aquí `KAZ` lo incluye.
 
 De los manifiestos, `FLK`, `SGS`, `XKX`, `SRB`, `RUS`, `UKR`, `GIB`, `MAR`,
 `ESH`, `SOM`, `SDN`, `SSD`, `EGY`, `KEN`, `ERI`, `IOT`, `MUS`, `ATF`, `MDG`,
-`COM` y `MYT` llevan hoy esa nota; el de Chile todavía no.
+`COM`, `MYT`, `TWN`, `CHN`, `IND`, `PAK`, `PSE`, `ISR`, `SYR`, `CYP`, `GEO`
+y `KAZ` llevan hoy esa nota; el de Chile todavía no.
 
 ## Nombres
 

@@ -1,0 +1,3 @@
+{"type":"FeatureCollection","bbox":[113.5344,22.1054,113.5667,22.163],"features":[
+{"type":"Feature","id":"MAC:ADM0:MAC","properties":{"shapeName":"Macao","shapeISO":"MAC","shapeType":"ADM0"},"geometry":{"type":"Polygon","coordinates":[[[113.5586,22.163],[113.5344,22.1612],[113.5468,22.1054],[113.5667,22.1234],[113.5586,22.163]]]}}
+]}

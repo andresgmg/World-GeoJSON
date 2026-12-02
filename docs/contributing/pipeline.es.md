@@ -170,6 +170,7 @@ tener que editar a mano:
 | Registro | Qué contiene |
 |---|---|
 | `pipeline/src/wgj/tables/shapeiso_fixes.json` | Correcciones a valores de `shapeISO` de origen, indexadas por ISO3, nivel y el `src_shape_id` de la feature (`"*"` señala todas las features de un nivel; el valor `""` vacía el código). Solo errores documentados de la fuente: el valor corregido es el código ISO 3166-2 de la unidad que nombra `shapeName`. Cuatro entradas hoy — `SU-SD` → `US-SD`, `MX-MEX` → `MX-CMX`, `EC-H` → `EC-X`, y los códigos ADM2 de Belice vaciados |
+| `pipeline/src/wgj/tables/name_fixes.json` | Correcciones a valores de `shapeName` de origen, señaladas de la misma forma. Solo errores documentados de la fuente: un nombre ausente, o uno que no es el de la unidad (Guangdong de China, «Guangzhou Province» en origen) |
 | `pipeline/src/wgj/tables/id_overrides.json` | Claves de `id` manuales, señaladas de la misma forma, con la parte posterior a `{ISO3}:{LEVEL}:` como valor. Para cuando la regla automática colisionaría o induciría a error. Vacío hoy |
 
 No uses ninguno de los dos para inventar un código: una unidad sin código
@@ -344,7 +345,7 @@ responsabilidad:
 |---|---|
 | `wgj.cli` | El comando `wgj`: un subcomando por paso, más `all` |
 | `wgj.paths` | Dónde vive cada cosa; `WGJ_DATA` apunta el paquete a otro árbol de datos |
-| `wgj.registry` | Carga las tablas de `pipeline/src/wgj/tables/` — `countries.json`, `shapeiso_fixes.json`, `id_overrides.json`, `iso3166_2.json` |
+| `wgj.registry` | Carga las tablas de `pipeline/src/wgj/tables/` — `countries.json`, `shapeiso_fixes.json`, `name_fixes.json`, `id_overrides.json`, `iso3166_2.json` |
 | `wgj.licensing` | El texto de licencia de origen mapeado a ids SPDX, y la lista blanca |
 | `wgj.levels`, `wgj.text` | Los niveles ADM y los nombres de archivo construidos sobre ellos; pequeños helpers de texto |
 | `wgj.geojson_io` | Lectura en streaming, SHA-256, el escritor canónico |

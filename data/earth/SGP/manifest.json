@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "SGP",
+  "iso_a2": "SG",
+  "m49_region": "South-eastern Asia",
+  "name": {
+    "en": "Singapore",
+    "es": "Singapur"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "review",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "mixed",
+    "licenses": [
+      "SG-ODL-1.0",
+      "public-domain"
+    ]
+  },
+  "notes": "Regions (ADM1) are copyleft (ODbL) and not published. The planning areas (Master Plan 2014) are under the Singapore Open Data Licence.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/SGP/SGP_ADM0.geojson",
+      "bytes": 1147,
+      "sha256": "037c92cdcc5022f180cc649271819a37f85d703cfbbd41c1dabd25c4ba820905",
+      "features": 1,
+      "bbox": [
+        103.640391,
+        1.264309,
+        104.003429,
+        1.448635
+      ],
+      "geometry_types": {
+        "Polygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/SGP/preview/SGP_ADM0.preview.geojson",
+      "preview_bytes": 336,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    },
+    {
+      "level": "ADM2",
+      "path": "data/earth/SGP/SGP_ADM2.geojson",
+      "bytes": 57461,
+      "sha256": "dbaf06e2d63b37ba7e4e091634dd9e0175d4b23ae5442028da8a42e8719c79b2",
+      "features": 55,
+      "bbox": [
+        103.605702,
+        1.166519,
+        104.088435,
+        1.470683
+      ],
+      "geometry_types": {
+        "MultiPolygon": 4,
+        "Polygon": 51
+      },
+      "properties": [
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/SGP/preview/SGP_ADM2.preview.geojson",
+      "preview_bytes": 16708,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "SG-ODL-1.0",
+      "src_provider": "geoBoundaries, Urban Redevelopment Authority",
+      "src_year": "2016"
+    }
+  ]
+}

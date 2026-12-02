@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "IRN",
+  "iso_a2": "IR",
+  "m49_region": "Southern Asia",
+  "name": {
+    "en": "Iran",
+    "es": "Irán"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "ok",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "public-domain"
+  },
+  "notes": "geoBoundaries' subdivisions for Iran are copyleft (ODbL and CC-BY-SA); only the Natural Earth outline is published.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/IRN/IRN_ADM0.geojson",
+      "bytes": 58027,
+      "sha256": "4b5b6c36c05186083543233e62f45369c751012a2f6fe8109223fd65fc72efbb",
+      "features": 1,
+      "bbox": [
+        44.014863,
+        25.059408,
+        63.319628,
+        39.771527
+      ],
+      "geometry_types": {
+        "MultiPolygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/IRN/preview/IRN_ADM0.preview.geojson",
+      "preview_bytes": 2604,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    }
+  ]
+}

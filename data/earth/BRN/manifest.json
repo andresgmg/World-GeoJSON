@@ -1,0 +1,232 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "BRN",
+  "iso_a2": "BN",
+  "m49_region": "South-eastern Asia",
+  "name": {
+    "en": "Brunei",
+    "es": "Brunéi"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "ok",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "public-domain"
+  },
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/BRN/BRN_ADM0.geojson",
+      "bytes": 3627,
+      "sha256": "927e38577c1de38d7c8e7290d6977c1e6aaf28200ce7b34025c92ed800b21739",
+      "features": 1,
+      "bbox": [
+        113.99879,
+        4.016681,
+        115.360741,
+        5.057196
+      ],
+      "geometry_types": {
+        "MultiPolygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/BRN/preview/BRN_ADM0.preview.geojson",
+      "preview_bytes": 516,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    },
+    {
+      "level": "ADM1",
+      "path": "data/earth/BRN/BRN_ADM1.geojson",
+      "bytes": 24157,
+      "sha256": "b06f3e78bba1caa0304cc4e3ab66fc90e75d81f0953926d96e8e7c07d71d7e9e",
+      "features": 4,
+      "bbox": [
+        114.080477,
+        4.002351,
+        115.363464,
+        5.045647
+      ],
+      "geometry_types": {
+        "MultiPolygon": 1,
+        "Polygon": 3
+      },
+      "properties": [
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/BRN/preview/BRN_ADM1.preview.geojson",
+      "preview_bytes": 1850,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "geoBoundaries, Wikimedia Commons; credit to user 'Tachymetre'",
+      "src_year": "2011"
+    },
+    {
+      "level": "ADM2",
+      "path": "data/earth/BRN/BRN_ADM2.geojson",
+      "bytes": 44148,
+      "sha256": "a8ed45b34cf97ac9d6fdcad91e864073a4ad85c8d1a7f329df94207aa10c2cd8",
+      "features": 38,
+      "bbox": [
+        114.080545,
+        4.00183,
+        115.376549,
+        5.045516
+      ],
+      "geometry_types": {
+        "Polygon": 38
+      },
+      "properties": [
+        "adm1ISO",
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/BRN/preview/BRN_ADM2.preview.geojson",
+      "preview_bytes": 11476,
+      "split_by": "ADM1",
+      "parts": [
+        {
+          "path": "data/earth/BRN/ADM2/BN-BE.geojson",
+          "bytes": 7990,
+          "sha256": "c0f8491b5ffc8d766484e17ca1c7452230dd8eb8d276bd75929d0ab8d2e3bbe9",
+          "features": 8,
+          "bbox": [
+            114.080545,
+            4.00183,
+            114.868469,
+            4.697388
+          ],
+          "geometry_types": {
+            "Polygon": 8
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "BN-BE"
+        },
+        {
+          "path": "data/earth/BRN/ADM2/BN-BM.geojson",
+          "bytes": 18458,
+          "sha256": "7b5c41feab7ddb0a3503aad9c60d0ede5b0943fd1971596b1995730d61eb5b77",
+          "features": 17,
+          "bbox": [
+            114.772093,
+            4.742779,
+            115.103499,
+            5.045516
+          ],
+          "geometry_types": {
+            "Polygon": 17
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "BN-BM"
+        },
+        {
+          "path": "data/earth/BRN/ADM2/BN-TE.geojson",
+          "bytes": 7780,
+          "sha256": "46a2f7071dc79436343f74aa37d3a759db7ae95743f014de2bf97c523c5bbf1a",
+          "features": 5,
+          "bbox": [
+            115.027935,
+            4.303998,
+            115.376549,
+            4.913025
+          ],
+          "geometry_types": {
+            "Polygon": 5
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "BN-TE"
+        },
+        {
+          "path": "data/earth/BRN/ADM2/BN-TU.geojson",
+          "bytes": 10192,
+          "sha256": "6ad1fd3c0eeaa1858928f88001cb93dc5a48e61098db6de91617087f44f069e6",
+          "features": 8,
+          "bbox": [
+            114.527218,
+            4.31396,
+            114.883957,
+            4.925547
+          ],
+          "geometry_types": {
+            "Polygon": 8
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "BN-TU"
+        }
+      ],
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "geoBoundaries, Wikimedia Commons; credit to user 'Rarelibra'",
+      "src_year": "2006"
+    }
+  ]
+}

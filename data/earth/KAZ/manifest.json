@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "KAZ",
+  "iso_a2": "KZ",
+  "m49_region": "Central Asia",
+  "name": {
+    "en": "Kazakhstan",
+    "es": "Kazajistán"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "ok",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "public-domain"
+  },
+  "notes": "geoBoundaries' subdivisions for Kazakhstan are copyleft (ODbL); only the Natural Earth outline is published. The outline is Natural Earth's Kazakhstan and the Baikonur lease area dissolved into one: Baikonur is Kazakh territory leased to Russia, and ISO 3166 has no entry for it.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/KAZ/KAZ_ADM0.geojson",
+      "bytes": 84817,
+      "sha256": "cdd8fb209e5e8c9de3fe23aa233ba0b2649c1e9a19332b46d94eefd6799c8735",
+      "features": 1,
+      "bbox": [
+        46.479312,
+        40.584656,
+        87.323796,
+        55.43455
+      ],
+      "geometry_types": {
+        "MultiPolygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/KAZ/preview/KAZ_ADM0.preview.geojson",
+      "preview_bytes": 3719,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    }
+  ]
+}

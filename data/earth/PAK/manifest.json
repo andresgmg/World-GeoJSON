@@ -1,0 +1,312 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "PAK",
+  "iso_a2": "PK",
+  "m49_region": "Southern Asia",
+  "name": {
+    "en": "Pakistan",
+    "es": "Pakistán"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "review",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "public-domain"
+  },
+  "notes": "The first level includes Azad Jammu and Kashmir and Gilgit-Baltistan. See IND and Disputed boundaries.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/PAK/PAK_ADM0.geojson",
+      "bytes": 46194,
+      "sha256": "80f117bbc2be3850e1f762214d8ce281646973fff6efcc6f191fd1af0ee9777f",
+      "features": 1,
+      "bbox": [
+        60.844379,
+        23.694525,
+        77.048971,
+        37.054484
+      ],
+      "geometry_types": {
+        "MultiPolygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/PAK/preview/PAK_ADM0.preview.geojson",
+      "preview_bytes": 2147,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    },
+    {
+      "level": "ADM1",
+      "path": "data/earth/PAK/PAK_ADM1.geojson",
+      "bytes": 92095,
+      "sha256": "267858559238e15f04e48bfbb81a6dd2269b05ff7a5914a81c9a9b8a6284bc9c",
+      "features": 7,
+      "bbox": [
+        60.876881,
+        23.731319,
+        77.81493,
+        37.003781
+      ],
+      "geometry_types": {
+        "Polygon": 7
+      },
+      "properties": [
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/PAK/preview/PAK_ADM1.preview.geojson",
+      "preview_bytes": 5327,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "geoBoundaries, Wikipedia",
+      "src_year": "2019"
+    },
+    {
+      "level": "ADM2",
+      "path": "data/earth/PAK/PAK_ADM2.geojson",
+      "bytes": 549471,
+      "sha256": "7e476308b0ca36f238e8a16cdd7c53e2e3121054db79406e4463a69578c8bf63",
+      "features": 126,
+      "bbox": [
+        60.876881,
+        23.731319,
+        77.81493,
+        37.003781
+      ],
+      "geometry_types": {
+        "MultiPolygon": 1,
+        "Polygon": 125
+      },
+      "properties": [
+        "adm1ISO",
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/PAK/preview/PAK_ADM2.preview.geojson",
+      "preview_bytes": 55006,
+      "split_by": "ADM1",
+      "parts": [
+        {
+          "path": "data/earth/PAK/ADM2/PK-BA.geojson",
+          "bytes": 123629,
+          "sha256": "ef687de44feb03adeafa0954de17b9763b95e15c56312c449e1ad51c79c240bf",
+          "features": 27,
+          "bbox": [
+            60.876881,
+            24.91065,
+            70.253727,
+            32.009438
+          ],
+          "geometry_types": {
+            "MultiPolygon": 1,
+            "Polygon": 26
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "PK-BA"
+        },
+        {
+          "path": "data/earth/PAK/ADM2/PK-GB.geojson",
+          "bytes": 52831,
+          "sha256": "a118b1673c3287ff58996848b5b07000b286f08b25c2ca9ef040695b1b17a248",
+          "features": 10,
+          "bbox": [
+            72.54014,
+            34.572074,
+            77.81493,
+            37.003781
+          ],
+          "geometry_types": {
+            "Polygon": 10
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "PK-GB"
+        },
+        {
+          "path": "data/earth/PAK/ADM2/PK-IS.geojson",
+          "bytes": 2405,
+          "sha256": "64b471fb36cfb74b62ff7582de99b76a5db46d590fd44585bc41975744e4b087",
+          "features": 1,
+          "bbox": [
+            72.781728,
+            33.491083,
+            73.295223,
+            33.810982
+          ],
+          "geometry_types": {
+            "Polygon": 1
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "PK-IS"
+        },
+        {
+          "path": "data/earth/PAK/ADM2/PK-JK.geojson",
+          "bytes": 7923,
+          "sha256": "4ff4cefe1ab1f721bf9dcacbeb75e15bdda08dbc4729cc67533a2842ff80dced",
+          "features": 1,
+          "bbox": [
+            73.390515,
+            32.797655,
+            75.494727,
+            35.088208
+          ],
+          "geometry_types": {
+            "Polygon": 1
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "PK-JK"
+        },
+        {
+          "path": "data/earth/PAK/ADM2/PK-KP.geojson",
+          "bytes": 100012,
+          "sha256": "002b5f528f04eb22901fe50a7fda0583152361dd55159b14c51a05b8b7926c9c",
+          "features": 31,
+          "bbox": [
+            69.246776,
+            31.070376,
+            74.115107,
+            36.857514
+          ],
+          "geometry_types": {
+            "Polygon": 31
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "PK-KP"
+        },
+        {
+          "path": "data/earth/PAK/ADM2/PK-PB.geojson",
+          "bytes": 171984,
+          "sha256": "b4be6b87d6976c0c0f216bbf4d28801aac34905b9e629180ea43b3c17f4e2d30",
+          "features": 34,
+          "bbox": [
+            69.340516,
+            27.708966,
+            75.396112,
+            34.06215
+          ],
+          "geometry_types": {
+            "Polygon": 34
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "PK-PB"
+        },
+        {
+          "path": "data/earth/PAK/ADM2/PK-SD.geojson",
+          "bytes": 91230,
+          "sha256": "77630ef44218e023181b6cdb1536ee2513fe899122d0f6829b447c19256dc395",
+          "features": 22,
+          "bbox": [
+            66.671945,
+            23.731319,
+            71.107972,
+            28.470585
+          ],
+          "geometry_types": {
+            "Polygon": 22
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "PK-SD"
+        }
+      ],
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "geoBoundaries, Wikipedia",
+      "src_year": "2019"
+    }
+  ]
+}

@@ -1,0 +1,443 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "JOR",
+  "iso_a2": "JO",
+  "m49_region": "Western Asia",
+  "name": {
+    "en": "Jordan",
+    "es": "Jordania"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "ok",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "mixed",
+    "licenses": [
+      "CC-BY-2.5",
+      "public-domain"
+    ]
+  },
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/JOR/JOR_ADM0.geojson",
+      "bytes": 7588,
+      "sha256": "8854baec99cb8b2224c5c8bd8d0549610094edd8e361a1e914e201adfcb3157d",
+      "features": 1,
+      "bbox": [
+        34.949385,
+        29.189951,
+        39.291999,
+        33.371685
+      ],
+      "geometry_types": {
+        "Polygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/JOR/preview/JOR_ADM0.preview.geojson",
+      "preview_bytes": 560,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    },
+    {
+      "level": "ADM1",
+      "path": "data/earth/JOR/JOR_ADM1.geojson",
+      "bytes": 41484,
+      "sha256": "f94318f5a8eabb5617f10e58f543616e7a7343d0f595d59097c6f647846a7361",
+      "features": 12,
+      "bbox": [
+        34.956771,
+        29.183807,
+        39.301405,
+        33.379798
+      ],
+      "geometry_types": {
+        "Polygon": 12
+      },
+      "properties": [
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/JOR/preview/JOR_ADM1.preview.geojson",
+      "preview_bytes": 4538,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-2.5",
+      "src_provider": "geoBoundaries, Wikimedia",
+      "src_year": "2006"
+    },
+    {
+      "level": "ADM2",
+      "path": "data/earth/JOR/JOR_ADM2.geojson",
+      "bytes": 140862,
+      "sha256": "1e909135cc6682c15b87e7e8946fa1ed5d388a96a557554dfed3161eb35f7265",
+      "features": 52,
+      "bbox": [
+        34.958683,
+        29.18444,
+        39.300794,
+        33.375146
+      ],
+      "geometry_types": {
+        "Polygon": 52
+      },
+      "properties": [
+        "adm1ISO",
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/JOR/preview/JOR_ADM2.preview.geojson",
+      "preview_bytes": 19646,
+      "split_by": "ADM1",
+      "parts": [
+        {
+          "path": "data/earth/JOR/ADM2/JO-AJ.geojson",
+          "bytes": 5885,
+          "sha256": "e14a906e1392c0857ce78b4ba96ebed4c6f13f0ea20867ff575e5be16d7821ca",
+          "features": 2,
+          "bbox": [
+            35.59187,
+            32.178095,
+            35.86721,
+            32.438297
+          ],
+          "geometry_types": {
+            "Polygon": 2
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "JO-AJ"
+        },
+        {
+          "path": "data/earth/JOR/ADM2/JO-AM.geojson",
+          "bytes": 18487,
+          "sha256": "4e3a06985fbc3bed7c0a2924c76e33b27653feffa1ca198d4c43ebaba4eb9048",
+          "features": 7,
+          "bbox": [
+            35.707139,
+            31.256337,
+            37.245941,
+            32.091862
+          ],
+          "geometry_types": {
+            "Polygon": 7
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "JO-AM"
+        },
+        {
+          "path": "data/earth/JOR/ADM2/JO-AQ.geojson",
+          "bytes": 12646,
+          "sha256": "f583a7b17bfbd36624cbd26f90e03babc3d8fd60e668ed2e5a8ade0d6d827c9b",
+          "features": 3,
+          "bbox": [
+            34.958683,
+            29.235297,
+            35.753575,
+            30.763675
+          ],
+          "geometry_types": {
+            "Polygon": 3
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "JO-AQ"
+        },
+        {
+          "path": "data/earth/JOR/ADM2/JO-AT.geojson",
+          "bytes": 7068,
+          "sha256": "132bc862d73d3aace0545350300be448cea5a213ad101c22c7cac3afb72005e9",
+          "features": 3,
+          "bbox": [
+            35.309684,
+            30.599741,
+            36.104338,
+            31.02372
+          ],
+          "geometry_types": {
+            "Polygon": 3
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "JO-AT"
+        },
+        {
+          "path": "data/earth/JOR/ADM2/JO-AZ.geojson",
+          "bytes": 6968,
+          "sha256": "d12dd05231dd40f3dccaa337cf0ae49dfc779baf7066bc064be15066de71f711",
+          "features": 3,
+          "bbox": [
+            35.852719,
+            31.500583,
+            37.79735,
+            32.202968
+          ],
+          "geometry_types": {
+            "Polygon": 3
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "JO-AZ"
+        },
+        {
+          "path": "data/earth/JOR/ADM2/JO-BA.geojson",
+          "bytes": 13057,
+          "sha256": "8ad745df82f01843f2ee28f3e7a6ac5acac33e91f0cd0d38db177cac97d7a695",
+          "features": 5,
+          "bbox": [
+            35.519016,
+            31.735147,
+            35.873188,
+            32.248309
+          ],
+          "geometry_types": {
+            "Polygon": 5
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "JO-BA"
+        },
+        {
+          "path": "data/earth/JOR/ADM2/JO-IR.geojson",
+          "bytes": 24222,
+          "sha256": "10ab8eb1cccc7faa8c1104e7db7f2bf7aea801f94df6dfa8fab3fb3e0e70c5c9",
+          "features": 9,
+          "bbox": [
+            35.544872,
+            32.247915,
+            36.08679,
+            32.754725
+          ],
+          "geometry_types": {
+            "Polygon": 9
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "JO-IR"
+        },
+        {
+          "path": "data/earth/JOR/ADM2/JO-JA.geojson",
+          "bytes": 3306,
+          "sha256": "127e17bb3f21b5d6d507f6a9c4d3fd74afc2a9cc389b5d0e22d1f867c6a1560f",
+          "features": 1,
+          "bbox": [
+            35.658099,
+            32.129727,
+            36.001559,
+            32.422742
+          ],
+          "geometry_types": {
+            "Polygon": 1
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "JO-JA"
+        },
+        {
+          "path": "data/earth/JOR/ADM2/JO-KA.geojson",
+          "bytes": 16709,
+          "sha256": "78c1cb2c02db7a3e66b8841530c3366b53478af7d38be848c5d56a06567425b1",
+          "features": 7,
+          "bbox": [
+            35.329308,
+            30.795891,
+            36.217355,
+            31.49398
+          ],
+          "geometry_types": {
+            "Polygon": 7
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "JO-KA"
+        },
+        {
+          "path": "data/earth/JOR/ADM2/JO-MA.geojson",
+          "bytes": 16313,
+          "sha256": "4ea5eec80346e1d74e4b17c58fd5c703a661d89fa907977a32278e977256e2e5",
+          "features": 5,
+          "bbox": [
+            35.9,
+            31.704065,
+            39.300794,
+            33.375146
+          ],
+          "geometry_types": {
+            "Polygon": 5
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "JO-MA"
+        },
+        {
+          "path": "data/earth/JOR/ADM2/JO-MD.geojson",
+          "bytes": 5776,
+          "sha256": "df852848f77de682553a13fc76e2b9db1227b24536881d0a467a3cd0d256ac2b",
+          "features": 2,
+          "bbox": [
+            35.475353,
+            31.410305,
+            35.86197,
+            31.821457
+          ],
+          "geometry_types": {
+            "Polygon": 2
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "JO-MD"
+        },
+        {
+          "path": "data/earth/JOR/ADM2/JO-MN.geojson",
+          "bytes": 11413,
+          "sha256": "daad4e0357a0a0cbfc55d15b5505572a72e30e647b238bce4f3d965849de5ddb",
+          "features": 5,
+          "bbox": [
+            35.315391,
+            29.18444,
+            38.00399,
+            31.263979
+          ],
+          "geometry_types": {
+            "Polygon": 5
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "JO-MN"
+        }
+      ],
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "geoBoundaries, Wikimedia Commons",
+      "src_year": "2006"
+    }
+  ]
+}

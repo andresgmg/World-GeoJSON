@@ -28,7 +28,14 @@ NE_ALIASES: dict[str, str] = {"XKX": "KOS"}
 # 3166 has a single entry for both, and geoBoundaries' Somali districts cover
 # both, so SOM is the two units dissolved together. No line is edited: the
 # union only drops the boundary between them. See disputed-boundaries.md.
-NE_MERGE: dict[str, tuple[str, ...]] = {"SOM": ("SOM", "SOL")}
+# Cyprus is the same case: Natural Earth draws Northern Cyprus (CYN) and the
+# UN buffer zone (CNM) apart; ISO 3166 has one entry. Kazakhstan takes back
+# Baikonur (KAB), Kazakh territory leased to Russia, with no ISO entry.
+NE_MERGE: dict[str, tuple[str, ...]] = {
+    "SOM": ("SOM", "SOL"),
+    "CYP": ("CYP", "CYN", "CNM"),
+    "KAZ": ("KAZ", "KAB"),
+}
 
 
 def ne_code(iso3: str) -> str:

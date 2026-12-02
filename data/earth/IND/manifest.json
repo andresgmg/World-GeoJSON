@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "IND",
+  "iso_a2": "IN",
+  "m49_region": "Southern Asia",
+  "name": {
+    "en": "India",
+    "es": "India"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "ok",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "mixed",
+    "licenses": [
+      "CC-BY-2.5",
+      "public-domain"
+    ]
+  },
+  "notes": "Districts and below are copyleft (ODbL) and not published; the states and union territories are. Natural Earth's default view draws the line of control in Kashmir and the Siachen Glacier apart from both India and Pakistan, and Arunachal Pradesh inside India. See Disputed boundaries.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/IND/IND_ADM0.geojson",
+      "bytes": 165273,
+      "sha256": "e55eef4a4442ec238d8aee4919cc9e62b2cce3ad947ca02028045a5e3262957f",
+      "features": 1,
+      "bbox": [
+        68.143403,
+        6.745551,
+        97.362253,
+        35.495406
+      ],
+      "geometry_types": {
+        "MultiPolygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/IND/preview/IND_ADM0.preview.geojson",
+      "preview_bytes": 7017,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    },
+    {
+      "level": "ADM1",
+      "path": "data/earth/IND/IND_ADM1.geojson",
+      "bytes": 3763258,
+      "sha256": "d788e3531f6bcd39763fff26c138be25ddb9d6eba73dc4f3565f3d66eedaaecc",
+      "features": 36,
+      "bbox": [
+        68.093477,
+        6.754526,
+        97.411498,
+        37.077611
+      ],
+      "geometry_types": {
+        "MultiPolygon": 10,
+        "Polygon": 26
+      },
+      "properties": [
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/IND/preview/IND_ADM1.preview.geojson",
+      "preview_bytes": 165490,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-2.5",
+      "src_provider": "DataMeet India community, Election Commission of India",
+      "src_year": "2011"
+    }
+  ]
+}

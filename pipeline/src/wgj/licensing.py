@@ -32,6 +32,9 @@ PERMISSIVE: list[tuple[re.Pattern[str], str]] = [
     ),
     # Attribution only. Its ODbL sibling is caught by COPYLEFT before this.
     (re.compile(r"open data commons attribution|\bODC[ -]By\b", re.I), "ODC-By-1.0"),
+    # Singapore's: "Singapore Open Data License Version 1.0" (data.gov.sg).
+    # Attribution only; not an SPDX licence, so the id is this project's own.
+    (re.compile(r"singapore open data licen[cs]e.*1\.0", re.I), "SG-ODL-1.0"),
 ]
 # ODbL and its "Open Data Commons Open Database License" spelling, and every
 # share-alike licence. Deliberately not "open data commons" alone: ODC-By, the
