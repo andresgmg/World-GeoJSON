@@ -24,7 +24,7 @@
       "public-domain"
     ]
   },
-  "notes": "The first level is the 17 regions; the 87 provinces (ADM2) are an intermediate level this pipeline does not build yet.",
+  "notes": "The first level is the 17 regions; the provinces (ADM2) are an intermediate level.",
   "datasets": [
     {
       "level": "ADM0",
@@ -83,6 +83,42 @@
       ],
       "preview": "data/earth/PHL/preview/PHL_ADM1.preview.geojson",
       "preview_bytes": 82898,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-3.0-IGO",
+      "src_provider": "National Mapping and Resource Information Authority (NAMRIA), Philippines Statistics Authority (PSA), OCHA Philippines",
+      "src_year": "2020"
+    },
+    {
+      "level": "ADM2",
+      "path": "data/earth/PHL/PHL_ADM2.geojson",
+      "bytes": 1989341,
+      "sha256": "93a03631bcd6087098aa32ebf80699708b4a27f8a35e3c140d8f4ca5ab1f433e",
+      "features": 86,
+      "bbox": [
+        114.281534,
+        4.587399,
+        126.604957,
+        21.121755
+      ],
+      "geometry_types": {
+        "MultiPolygon": 53,
+        "Polygon": 33
+      },
+      "properties": [
+        "adm1ISO",
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/PHL/preview/PHL_ADM2.preview.geojson",
+      "preview_bytes": 114590,
       "simplification": {
         "method": "visvalingam",
         "tolerance_m": 100

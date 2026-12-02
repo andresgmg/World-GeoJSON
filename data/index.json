@@ -5,9 +5,9 @@
   ],
   "totals": {
     "countries": 243,
-    "datasets": 469,
-    "features": 97184,
-    "bytes": 355479374
+    "datasets": 499,
+    "features": 99381,
+    "bytes": 400214489
   },
   "countries": [
     {
@@ -4815,6 +4815,7 @@
       "levels": [
         "ADM0",
         "ADM1",
+        "ADM3",
         "ADM4"
       ],
       "municipal_level": "ADM4",
@@ -4822,6 +4823,10 @@
         "adm1": {
           "en": "Region",
           "es": "Región"
+        },
+        "adm3": {
+          "en": "Arrondissement",
+          "es": "Distrito"
         },
         "municipal": {
           "en": "Municipality",
@@ -4909,6 +4914,42 @@
           "license": "CC-BY-4.0",
           "src_provider": "Eurostat- European Commission",
           "src_year": "2022"
+        },
+        {
+          "level": "ADM3",
+          "path": "data/earth/BEL/BEL_ADM3.geojson",
+          "bytes": 347408,
+          "sha256": "5ad7bb8a44836ba41f9d6964c067655db4913bfcefb673f3556ebc58aa5aff2c",
+          "features": 43,
+          "bbox": [
+            2.545426,
+            49.496969,
+            6.407936,
+            51.50512
+          ],
+          "geometry_types": {
+            "MultiPolygon": 3,
+            "Polygon": 40
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "preview": "data/earth/BEL/preview/BEL_ADM3.preview.geojson",
+          "preview_bytes": 25184,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "public-domain",
+          "src_provider": "GeoBoundaries, https//data.gov.be/en/dataset/0202b8dd-1c7e-4331-8ba7-35e1fef4037a",
+          "src_year": "2014"
         },
         {
           "level": "ADM4",
@@ -5510,6 +5551,7 @@
       "levels": [
         "ADM0",
         "ADM1",
+        "ADM2",
         "ADM3"
       ],
       "municipal_level": "ADM3",
@@ -5517,6 +5559,10 @@
         "adm1": {
           "en": "Region",
           "es": "Región"
+        },
+        "adm2": {
+          "en": "Province",
+          "es": "Provincia"
         },
         "municipal": {
           "en": "Commune",
@@ -5596,6 +5642,41 @@
           ],
           "preview": "data/earth/BFA/preview/BFA_ADM1.preview.geojson",
           "preview_bytes": 15116,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "CC-BY-4.0",
+          "src_provider": "World Bank",
+          "src_year": "2017"
+        },
+        {
+          "level": "ADM2",
+          "path": "data/earth/BFA/BFA_ADM2.geojson",
+          "bytes": 600843,
+          "sha256": "d1089a141d3c84d1a4c5091379bb52f772909856fc415466d62c1f77c64d18a0",
+          "features": 45,
+          "bbox": [
+            -5.51892,
+            9.40111,
+            2.4054,
+            15.08259
+          ],
+          "geometry_types": {
+            "Polygon": 45
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "preview": "data/earth/BFA/preview/BFA_ADM2.preview.geojson",
+          "preview_bytes": 34750,
           "simplification": {
             "method": "visvalingam",
             "tolerance_m": 100
@@ -6001,6 +6082,7 @@
       "levels": [
         "ADM0",
         "ADM1",
+        "ADM2",
         "ADM3"
       ],
       "municipal_level": "ADM3",
@@ -6008,6 +6090,10 @@
         "adm1": {
           "en": "Division",
           "es": "División"
+        },
+        "adm2": {
+          "en": "District",
+          "es": "Distrito"
         },
         "municipal": {
           "en": "Upazila",
@@ -6029,7 +6115,7 @@
           "public-domain"
         ]
       },
-      "notes": "The 64 districts (ADM2) are an intermediate level this pipeline does not build yet; the unions (ADM4) are below the municipal tier.",
+      "notes": "The 64 districts (ADM2) are an intermediate level; the unions (ADM4) are below the municipal tier.",
       "datasets": [
         {
           "level": "ADM0",
@@ -6095,6 +6181,42 @@
           "license": "public-domain",
           "src_provider": "geoBoundaries, Wikimedia Commons",
           "src_year": "2015"
+        },
+        {
+          "level": "ADM2",
+          "path": "data/earth/BGD/BGD_ADM2.geojson",
+          "bytes": 1223291,
+          "sha256": "eecfb796e8b07f549d7bab45b6b5e1785c72c9c7b2a64268d5ba80338a34b845",
+          "features": 64,
+          "bbox": [
+            88.008628,
+            20.59075,
+            92.680257,
+            26.634513
+          ],
+          "geometry_types": {
+            "MultiPolygon": 17,
+            "Polygon": 47
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "preview": "data/earth/BGD/preview/BGD_ADM2.preview.geojson",
+          "preview_bytes": 73757,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "CC-BY-3.0-IGO",
+          "src_provider": "Bangladesh Bureau of Statistics (BBS), OCHA ROAP",
+          "src_year": "2020"
         },
         {
           "level": "ADM3",
@@ -7424,6 +7546,7 @@
       "levels": [
         "ADM0",
         "ADM1",
+        "ADM2",
         "ADM3"
       ],
       "municipal_level": "ADM3",
@@ -7431,6 +7554,10 @@
         "adm1": {
           "en": "Entity",
           "es": "Entidad"
+        },
+        "adm2": {
+          "en": "Canton or entity",
+          "es": "Cantón o entidad"
         },
         "municipal": {
           "en": "Municipality",
@@ -7506,6 +7633,42 @@
           ],
           "preview": "data/earth/BIH/preview/BIH_ADM1.preview.geojson",
           "preview_bytes": 4991,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "public-domain",
+          "src_provider": "Wikimedia Commons",
+          "src_year": "2013"
+        },
+        {
+          "level": "ADM2",
+          "path": "data/earth/BIH/BIH_ADM2.geojson",
+          "bytes": 134352,
+          "sha256": "b32ada1499ac281950b070d3dc13b97648e3a3a726ad43dd04d5f26fbefc711f",
+          "features": 12,
+          "bbox": [
+            15.7243,
+            42.55719,
+            19.62278,
+            45.270542
+          ],
+          "geometry_types": {
+            "MultiPolygon": 2,
+            "Polygon": 10
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "preview": "data/earth/BIH/preview/BIH_ADM2.preview.geojson",
+          "preview_bytes": 9063,
           "simplification": {
             "method": "visvalingam",
             "tolerance_m": 100
@@ -8420,6 +8583,7 @@
       "levels": [
         "ADM0",
         "ADM1",
+        "ADM2",
         "ADM3"
       ],
       "municipal_level": "ADM3",
@@ -8427,6 +8591,10 @@
         "adm1": {
           "en": "Department",
           "es": "Departamento"
+        },
+        "adm2": {
+          "en": "Province",
+          "es": "Provincia"
         },
         "municipal": {
           "en": "Municipality",
@@ -8502,6 +8670,42 @@
           ],
           "preview": "data/earth/BOL/preview/BOL_ADM1.preview.geojson",
           "preview_bytes": 36278,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "public-domain",
+          "src_provider": "GeoBolivia, Derived from ADM3 layer",
+          "src_year": "2015"
+        },
+        {
+          "level": "ADM2",
+          "path": "data/earth/BOL/BOL_ADM2.geojson",
+          "bytes": 2212660,
+          "sha256": "ad801eae688f0d7fcacd16ba2638a5ce03cb75a4a13848d2c4a27b98763e1a05",
+          "features": 110,
+          "bbox": [
+            -69.645146,
+            -22.906568,
+            -57.454434,
+            -9.669633
+          ],
+          "geometry_types": {
+            "MultiPolygon": 11,
+            "Polygon": 99
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "preview": "data/earth/BOL/preview/BOL_ADM2.preview.geojson",
+          "preview_bytes": 124522,
           "simplification": {
             "method": "visvalingam",
             "tolerance_m": 100
@@ -10853,12 +11057,14 @@
       "license": "mixed",
       "licenses": [
         "CC-BY-2.5",
+        "CC-BY-3.0",
         "CC-BY-3.0-IGO",
         "public-domain"
       ],
       "levels": [
         "ADM0",
         "ADM1",
+        "ADM2",
         "ADM3"
       ],
       "municipal_level": "ADM3",
@@ -10866,6 +11072,10 @@
         "adm1": {
           "en": "Prefecture",
           "es": "Prefectura"
+        },
+        "adm2": {
+          "en": "Sub-prefecture",
+          "es": "Subprefectura"
         },
         "municipal": {
           "en": "Commune",
@@ -10884,6 +11094,7 @@
         "license": "mixed",
         "licenses": [
           "CC-BY-2.5",
+          "CC-BY-3.0",
           "CC-BY-3.0-IGO",
           "public-domain"
         ]
@@ -10953,6 +11164,41 @@
           "license": "CC-BY-2.5",
           "src_provider": "geoBoundaries, Wikimedia",
           "src_year": "2006"
+        },
+        {
+          "level": "ADM2",
+          "path": "data/earth/CAF/CAF_ADM2.geojson",
+          "bytes": 419140,
+          "sha256": "d69661eee10ddacc177675293886641fec2003c74ca920ae2ff0b05fd7cd0424",
+          "features": 72,
+          "bbox": [
+            14.415543,
+            2.205401,
+            27.466207,
+            11.001389
+          ],
+          "geometry_types": {
+            "Polygon": 72
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "preview": "data/earth/CAF/preview/CAF_ADM2.preview.geojson",
+          "preview_bytes": 39482,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "CC-BY-3.0",
+          "src_provider": "geoBoundaries, UNHCR",
+          "src_year": "2015"
         },
         {
           "level": "ADM3",
@@ -11454,13 +11700,18 @@
       ],
       "levels": [
         "ADM0",
-        "ADM1"
+        "ADM1",
+        "ADM2"
       ],
       "municipal_level": "ADM3",
       "terms": {
         "adm1": {
           "en": "Province or territory",
           "es": "Provincia o territorio"
+        },
+        "adm2": {
+          "en": "Economic region",
+          "es": "Región económica"
         },
         "municipal": {
           "en": "Census subdivision",
@@ -11547,6 +11798,42 @@
           "license": "OGL-Canada-2.0",
           "src_provider": "Statistics Canada (StatCan)",
           "src_year": "2023"
+        },
+        {
+          "level": "ADM2",
+          "path": "data/earth/CAN/CAN_ADM2.geojson",
+          "bytes": 13409775,
+          "sha256": "c753ac982d38907c8b1acea0d826d8e3e1d1b47b4c2b7e82212027606dc8623c",
+          "features": 76,
+          "bbox": [
+            -141.018073,
+            41.681435,
+            -52.619409,
+            83.135503
+          ],
+          "geometry_types": {
+            "MultiPolygon": 46,
+            "Polygon": 30
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "preview": "data/earth/CAN/preview/CAN_ADM2.preview.geojson",
+          "preview_bytes": 638824,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "OGL-Canada-2.0",
+          "src_provider": "Statistics Canada (StatCan)",
+          "src_year": "2022"
         }
       ]
     },
@@ -13903,17 +14190,23 @@
       "license": "mixed",
       "licenses": [
         "CC-BY-3.0",
+        "CC-BY-4.0",
         "public-domain"
       ],
       "levels": [
         "ADM0",
-        "ADM1"
+        "ADM1",
+        "ADM2"
       ],
       "municipal_level": "ADM3",
       "terms": {
         "adm1": {
           "en": "Region",
           "es": "Región"
+        },
+        "adm2": {
+          "en": "Department",
+          "es": "Departamento"
         },
         "municipal": {
           "en": "Commune",
@@ -13932,6 +14225,7 @@
         "license": "mixed",
         "licenses": [
           "CC-BY-3.0",
+          "CC-BY-4.0",
           "public-domain"
         ]
       },
@@ -14000,6 +14294,42 @@
           "license": "CC-BY-3.0",
           "src_provider": "geoBoundaries, Wikimedia",
           "src_year": "2016"
+        },
+        {
+          "level": "ADM2",
+          "path": "data/earth/CMR/CMR_ADM2.geojson",
+          "bytes": 177552,
+          "sha256": "c95270cc855f9c955b936a49cd33e496237066d808d2980526820729df70f6e6",
+          "features": 60,
+          "bbox": [
+            8.49476,
+            1.65255,
+            16.19212,
+            13.07806
+          ],
+          "geometry_types": {
+            "Polygon": 60
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "preview": "data/earth/CMR/preview/CMR_ADM2.preview.geojson",
+          "preview_bytes": 25043,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "CC-BY-4.0",
+          "src_provider": "Open Africa",
+          "src_year": "2016",
+          "unassigned": 1
         }
       ]
     },
@@ -14422,6 +14752,7 @@
       ],
       "levels": [
         "ADM0",
+        "ADM2",
         "ADM3"
       ],
       "municipal_level": "ADM3",
@@ -14429,6 +14760,10 @@
         "adm1": {
           "en": "Island",
           "es": "Isla"
+        },
+        "adm2": {
+          "en": "Prefecture",
+          "es": "Prefectura"
         },
         "municipal": {
           "en": "Commune",
@@ -14481,6 +14816,41 @@
           },
           "license": "public-domain",
           "src_provider": "Natural Earth"
+        },
+        {
+          "level": "ADM2",
+          "path": "data/earth/COM/COM_ADM2.geojson",
+          "bytes": 39191,
+          "sha256": "bde3400be0a4d71570d2d9b99f9245b845ea915d30b8179f3741319c1ee3ee4c",
+          "features": 17,
+          "bbox": [
+            43.228556,
+            -12.421025,
+            44.540033,
+            -11.36584
+          ],
+          "geometry_types": {
+            "MultiPolygon": 1,
+            "Polygon": 16
+          },
+          "properties": [
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "preview": "data/earth/COM/preview/COM_ADM2.preview.geojson",
+          "preview_bytes": 6065,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "CC-BY-4.0",
+          "src_provider": "Comoros National Disaster Management Agency (COSEP-Centre des secours et de la protection civil), OCHA ROSEA",
+          "src_year": "2019"
         },
         {
           "level": "ADM3",
@@ -14989,13 +15359,18 @@
       ],
       "levels": [
         "ADM0",
-        "ADM1"
+        "ADM1",
+        "ADM2"
       ],
       "municipal_level": "ADM3",
       "terms": {
         "adm1": {
           "en": "Region",
           "es": "Región"
+        },
+        "adm2": {
+          "en": "District",
+          "es": "Distrito"
         },
         "municipal": {
           "en": "Municipality",
@@ -15082,6 +15457,41 @@
           "license": "CC-BY-4.0",
           "src_provider": "Czech Office for Surveying",
           "src_year": "2021"
+        },
+        {
+          "level": "ADM2",
+          "path": "data/earth/CZE/CZE_ADM2.geojson",
+          "bytes": 632091,
+          "sha256": "d42197f0996662a250e8de12d332fce045972c03510dfee7d8be2e01662516ae",
+          "features": 77,
+          "bbox": [
+            12.090984,
+            48.550607,
+            18.858335,
+            51.047588
+          ],
+          "geometry_types": {
+            "Polygon": 77
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "preview": "data/earth/CZE/preview/CZE_ADM2.preview.geojson",
+          "preview_bytes": 45774,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "public-domain",
+          "src_provider": "geoBoundaries, Wikimedia Commons",
+          "src_year": "2010"
         }
       ]
     },
@@ -15104,6 +15514,7 @@
       "levels": [
         "ADM0",
         "ADM1",
+        "ADM2",
         "ADM3"
       ],
       "municipal_level": "ADM3",
@@ -15111,6 +15522,10 @@
         "adm1": {
           "en": "State",
           "es": "Estado federado"
+        },
+        "adm2": {
+          "en": "Government region",
+          "es": "Región administrativa"
         },
         "municipal": {
           "en": "District",
@@ -15191,6 +15606,42 @@
           ],
           "preview": "data/earth/DEU/preview/DEU_ADM1.preview.geojson",
           "preview_bytes": 38165,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "DL-DE-BY-2.0",
+          "src_provider": "Federal Agency for Cartography and Geodesy",
+          "src_year": "2021"
+        },
+        {
+          "level": "ADM2",
+          "path": "data/earth/DEU/DEU_ADM2.geojson",
+          "bytes": 1327105,
+          "sha256": "583440ab156402a6a3b1178fa9f1be7f1e49ca22a7aba0aff12d0b5f144dc669",
+          "features": 38,
+          "bbox": [
+            5.86625,
+            47.270265,
+            15.041585,
+            55.058695
+          ],
+          "geometry_types": {
+            "MultiPolygon": 12,
+            "Polygon": 26
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "preview": "data/earth/DEU/preview/DEU_ADM2.preview.geojson",
+          "preview_bytes": 63731,
           "simplification": {
             "method": "visvalingam",
             "tolerance_m": 100
@@ -17357,11 +17808,16 @@
         "public-domain"
       ],
       "levels": [
-        "ADM0"
+        "ADM0",
+        "ADM2"
       ],
       "municipal_level": "ADM3",
       "terms": {
         "adm1": {
+          "en": "Province (wilaya)",
+          "es": "Provincia (wilaya)"
+        },
+        "adm2": {
           "en": "Province (wilaya)",
           "es": "Provincia (wilaya)"
         },
@@ -17412,6 +17868,41 @@
           },
           "license": "public-domain",
           "src_provider": "Natural Earth"
+        },
+        {
+          "level": "ADM2",
+          "path": "data/earth/DZA/DZA_ADM2.geojson",
+          "bytes": 45029,
+          "sha256": "85d2767fe54ca3608fb0ad2a7b024b0333bd6c08614c0d672fabedec65907f4d",
+          "features": 48,
+          "bbox": [
+            -8.799093,
+            19.0025,
+            11.960576,
+            37.22662
+          ],
+          "geometry_types": {
+            "MultiPolygon": 1,
+            "Polygon": 47
+          },
+          "properties": [
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "preview": "data/earth/DZA/preview/DZA_ADM2.preview.geojson",
+          "preview_bytes": 14084,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "public-domain",
+          "src_provider": "geoBoundaries, Wikimedia Commons",
+          "src_year": "2012"
         }
       ]
     },
@@ -19789,6 +20280,8 @@
       "levels": [
         "ADM0",
         "ADM1",
+        "ADM2",
+        "ADM3",
         "ADM5"
       ],
       "municipal_level": "ADM5",
@@ -19796,6 +20289,14 @@
         "adm1": {
           "en": "Region",
           "es": "Región"
+        },
+        "adm2": {
+          "en": "Department",
+          "es": "Departamento"
+        },
+        "adm3": {
+          "en": "Arrondissement",
+          "es": "Distrito"
         },
         "municipal": {
           "en": "Commune",
@@ -19877,6 +20378,78 @@
           ],
           "preview": "data/earth/FRA/preview/FRA_ADM1.preview.geojson",
           "preview_bytes": 45034,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "Etalab-2.0",
+          "src_provider": "Institut national de l'information géographique et forestière (IGN-F)",
+          "src_year": "2022"
+        },
+        {
+          "level": "ADM2",
+          "path": "data/earth/FRA/FRA_ADM2.geojson",
+          "bytes": 2443077,
+          "sha256": "afadc188368a6d160e86a250b2adfa5f9daf275ca851f9d2bd11925c7a26f838",
+          "features": 96,
+          "bbox": [
+            -5.141241,
+            41.333571,
+            9.560091,
+            51.088756
+          ],
+          "geometry_types": {
+            "MultiPolygon": 22,
+            "Polygon": 74
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "preview": "data/earth/FRA/preview/FRA_ADM2.preview.geojson",
+          "preview_bytes": 125866,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "Etalab-2.0",
+          "src_provider": "Institut national de l'information géographique et forestière (IGN-F)",
+          "src_year": "2022"
+        },
+        {
+          "level": "ADM3",
+          "path": "data/earth/FRA/FRA_ADM3.geojson",
+          "bytes": 4353947,
+          "sha256": "22d0d4e18cf059263771f2d6a343e8e6dbf1b4bb22f67f17327ebe7c930c698e",
+          "features": 320,
+          "bbox": [
+            -5.141241,
+            41.333571,
+            9.560091,
+            51.088756
+          ],
+          "geometry_types": {
+            "MultiPolygon": 37,
+            "Polygon": 283
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "preview": "data/earth/FRA/preview/FRA_ADM3.preview.geojson",
+          "preview_bytes": 264001,
           "simplification": {
             "method": "visvalingam",
             "tolerance_m": 100
@@ -21755,6 +22328,7 @@
       "levels": [
         "ADM0",
         "ADM1",
+        "ADM2",
         "ADM3"
       ],
       "municipal_level": "ADM3",
@@ -21762,6 +22336,10 @@
         "adm1": {
           "en": "Region",
           "es": "Región"
+        },
+        "adm2": {
+          "en": "Prefecture",
+          "es": "Prefectura"
         },
         "municipal": {
           "en": "Sub-prefecture or commune",
@@ -21841,6 +22419,42 @@
           ],
           "preview": "data/earth/GIN/preview/GIN_ADM1.preview.geojson",
           "preview_bytes": 8895,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "CC-BY-3.0-IGO",
+          "src_provider": "World Food Programme, OCHA ROWCA",
+          "src_year": "2017"
+        },
+        {
+          "level": "ADM2",
+          "path": "data/earth/GIN/GIN_ADM2.geojson",
+          "bytes": 248429,
+          "sha256": "37ae79a9bd46328f181d0330db8fdb9914ea28f48b98a6436ad3698d975ae250",
+          "features": 34,
+          "bbox": [
+            -15.086256,
+            7.193552,
+            -7.641072,
+            12.676213
+          ],
+          "geometry_types": {
+            "MultiPolygon": 5,
+            "Polygon": 29
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "preview": "data/earth/GIN/preview/GIN_ADM2.preview.geojson",
+          "preview_bytes": 19980,
           "simplification": {
             "method": "visvalingam",
             "tolerance_m": 100
@@ -22743,6 +23357,7 @@
       "levels": [
         "ADM0",
         "ADM1",
+        "ADM2",
         "ADM3"
       ],
       "municipal_level": "ADM3",
@@ -22750,6 +23365,10 @@
         "adm1": {
           "en": "Decentralized administration",
           "es": "Administración descentralizada"
+        },
+        "adm2": {
+          "en": "Region",
+          "es": "Región"
         },
         "municipal": {
           "en": "Municipality",
@@ -22830,6 +23449,42 @@
           ],
           "preview": "data/earth/GRC/preview/GRC_ADM1.preview.geojson",
           "preview_bytes": 21854,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "CC-BY-4.0",
+          "src_provider": "EuroGeoGraphics, Regional IM Working Group - Europe",
+          "src_year": "2016"
+        },
+        {
+          "level": "ADM2",
+          "path": "data/earth/GRC/GRC_ADM2.geojson",
+          "bytes": 455496,
+          "sha256": "10dec13380209721b7b906b4e832a3736e4d2e2e2d606521d38b6f3e1d71639c",
+          "features": 14,
+          "bbox": [
+            19.373764,
+            34.803437,
+            29.606759,
+            41.749052
+          ],
+          "geometry_types": {
+            "MultiPolygon": 11,
+            "Polygon": 3
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "preview": "data/earth/GRC/preview/GRC_ADM2.preview.geojson",
+          "preview_bytes": 24864,
           "simplification": {
             "method": "visvalingam",
             "tolerance_m": 100
@@ -25929,6 +26584,8 @@
       "levels": [
         "ADM0",
         "ADM1",
+        "ADM2",
+        "ADM3",
         "ADM4"
       ],
       "municipal_level": "ADM4",
@@ -25936,6 +26593,14 @@
         "adm1": {
           "en": "Macro-region (NUTS 1)",
           "es": "Macrorregión (NUTS 1)"
+        },
+        "adm2": {
+          "en": "Region",
+          "es": "Región"
+        },
+        "adm3": {
+          "en": "Province",
+          "es": "Provincia"
         },
         "municipal": {
           "en": "Municipality",
@@ -25957,7 +26622,7 @@
           "public-domain"
         ]
       },
-      "notes": "geoBoundaries' ADM1 is the five NUTS 1 macro-regions; the 20 regions (ADM2) and 107 provinces (ADM3) exist upstream but are not built by this pipeline yet.",
+      "notes": "geoBoundaries' ADM1 is the five NUTS 1 macro-regions; the 20 regions (ADM2) and 107 provinces (ADM3) are intermediate levels.",
       "datasets": [
         {
           "level": "ADM0",
@@ -26015,6 +26680,78 @@
           ],
           "preview": "data/earth/ITA/preview/ITA_ADM1.preview.geojson",
           "preview_bytes": 23262,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "CC-BY-3.0",
+          "src_provider": "ISTAT, National Institute of Statistics",
+          "src_year": "2023"
+        },
+        {
+          "level": "ADM2",
+          "path": "data/earth/ITA/ITA_ADM2.geojson",
+          "bytes": 841038,
+          "sha256": "152826b5567b535a5b5afda4ff7ff22c1a58c9e7dbf3d586f9f77b28497d50b5",
+          "features": 20,
+          "bbox": [
+            6.626621,
+            35.493032,
+            18.520382,
+            47.091784
+          ],
+          "geometry_types": {
+            "MultiPolygon": 12,
+            "Polygon": 8
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "preview": "data/earth/ITA/preview/ITA_ADM2.preview.geojson",
+          "preview_bytes": 39669,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "CC-BY-3.0",
+          "src_provider": "ISTAT, National Institute of Statistics",
+          "src_year": "2023"
+        },
+        {
+          "level": "ADM3",
+          "path": "data/earth/ITA/ITA_ADM3.geojson",
+          "bytes": 1808436,
+          "sha256": "a35d7defb98cdb99740f4c289c1e32de5bea3dc134603714b79a501208332ab3",
+          "features": 107,
+          "bbox": [
+            6.626621,
+            35.493032,
+            18.520382,
+            47.091784
+          ],
+          "geometry_types": {
+            "MultiPolygon": 32,
+            "Polygon": 75
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "preview": "data/earth/ITA/preview/ITA_ADM3.preview.geojson",
+          "preview_bytes": 101976,
           "simplification": {
             "method": "visvalingam",
             "tolerance_m": 100
@@ -27141,6 +27878,7 @@
       ],
       "levels": [
         "ADM0",
+        "ADM2",
         "ADM3"
       ],
       "municipal_level": "ADM3",
@@ -27148,6 +27886,10 @@
         "adm1": {
           "en": "Province",
           "es": "Provincia"
+        },
+        "adm2": {
+          "en": "District",
+          "es": "Distrito"
         },
         "municipal": {
           "en": "Commune",
@@ -27169,7 +27911,7 @@
           "public-domain"
         ]
       },
-      "notes": "Provinces (ADM1) are copyleft (ODbL) and not published, so the communes have no ADM1 above them. The districts (ADM2) are permissive but are an intermediate level this pipeline does not build yet.",
+      "notes": "Provinces (ADM1) are copyleft (ODbL) and not published, so the communes and districts have no ADM1 above them.",
       "datasets": [
         {
           "level": "ADM0",
@@ -27200,6 +27942,41 @@
           },
           "license": "public-domain",
           "src_provider": "Natural Earth"
+        },
+        {
+          "level": "ADM2",
+          "path": "data/earth/KHM/KHM_ADM2.geojson",
+          "bytes": 1158886,
+          "sha256": "c099ccf346101dee04a2e2ab7bdddcb6987bfcf83d4d3893f69acfcc8a03fbd4",
+          "features": 197,
+          "bbox": [
+            102.333848,
+            10.356287,
+            107.627679,
+            14.690082
+          ],
+          "geometry_types": {
+            "MultiPolygon": 11,
+            "Polygon": 186
+          },
+          "properties": [
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "preview": "data/earth/KHM/preview/KHM_ADM2.preview.geojson",
+          "preview_bytes": 102316,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "CC-BY-4.0",
+          "src_provider": "Open Development Mekong, Open Development Cambodia",
+          "src_year": "2014"
         },
         {
           "level": "ADM3",
@@ -30307,6 +31084,7 @@
       ],
       "levels": [
         "ADM0",
+        "ADM2",
         "ADM3"
       ],
       "municipal_level": "ADM3",
@@ -30314,6 +31092,10 @@
         "adm1": {
           "en": "Region",
           "es": "Región"
+        },
+        "adm2": {
+          "en": "District",
+          "es": "Distrito"
         },
         "municipal": {
           "en": "Commune",
@@ -30366,6 +31148,41 @@
           },
           "license": "public-domain",
           "src_provider": "Natural Earth"
+        },
+        {
+          "level": "ADM2",
+          "path": "data/earth/MDG/MDG_ADM2.geojson",
+          "bytes": 2147258,
+          "sha256": "f6c5d7a96921ef706c78ca86391694b251985f8eef40646534e25c085e34a5dc",
+          "features": 119,
+          "bbox": [
+            43.176924,
+            -25.605753,
+            50.484487,
+            -11.951426
+          ],
+          "geometry_types": {
+            "MultiPolygon": 12,
+            "Polygon": 107
+          },
+          "properties": [
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "preview": "data/earth/MDG/preview/MDG_ADM2.preview.geojson",
+          "preview_bytes": 123322,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "CC-BY-3.0-IGO",
+          "src_provider": "Madagascar National Disaster Management Office (BNGRC), OCHA ROSA",
+          "src_year": "2020"
         },
         {
           "level": "ADM3",
@@ -31976,6 +32793,7 @@
       "levels": [
         "ADM0",
         "ADM1",
+        "ADM2",
         "ADM3"
       ],
       "municipal_level": "ADM3",
@@ -31983,6 +32801,10 @@
         "adm1": {
           "en": "Region",
           "es": "Región"
+        },
+        "adm2": {
+          "en": "Cercle",
+          "es": "Círculo"
         },
         "municipal": {
           "en": "Commune",
@@ -32069,6 +32891,41 @@
           "license": "CC-BY-4.0",
           "src_provider": "DNCT - Direction Nationale des Collectivités Territoriales, United Nations Office for the Coordination of Humanitarian Affairs, Mali",
           "src_year": "2021"
+        },
+        {
+          "level": "ADM2",
+          "path": "data/earth/MLI/MLI_ADM2.geojson",
+          "bytes": 355428,
+          "sha256": "ca3a3205ec50852c6a7552da4dec1605b280eb911f2f20e2deefe5c38bf56644",
+          "features": 50,
+          "bbox": [
+            -12.239237,
+            10.141371,
+            4.24467,
+            24.999512
+          ],
+          "geometry_types": {
+            "Polygon": 50
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "preview": "data/earth/MLI/preview/MLI_ADM2.preview.geojson",
+          "preview_bytes": 29979,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "CC-BY-4.0",
+          "src_provider": "DNCT - Direction Nationale des Colelctivités Territorielles, DNP - Direction Nationale de la Population, United Nations Office for the Coordination of Humanitarian Affairs, Mali",
+          "src_year": "2017"
         },
         {
           "level": "ADM3",
@@ -32474,6 +33331,7 @@
       "levels": [
         "ADM0",
         "ADM1",
+        "ADM2",
         "ADM3"
       ],
       "municipal_level": "ADM3",
@@ -32481,6 +33339,10 @@
         "adm1": {
           "en": "State or region",
           "es": "Estado o región"
+        },
+        "adm2": {
+          "en": "District",
+          "es": "Distrito"
         },
         "municipal": {
           "en": "Township",
@@ -32502,7 +33364,7 @@
           "public-domain"
         ]
       },
-      "notes": "Upstream is the Myanmar Information Management Unit. The districts (ADM2) are an intermediate level this pipeline does not build yet.",
+      "notes": "Upstream is the Myanmar Information Management Unit.",
       "datasets": [
         {
           "level": "ADM0",
@@ -32567,6 +33429,42 @@
           },
           "license": "CC-BY-4.0",
           "src_provider": "Myanmar Analytics Project, geoBoundaries",
+          "src_year": "2019"
+        },
+        {
+          "level": "ADM2",
+          "path": "data/earth/MMR/MMR_ADM2.geojson",
+          "bytes": 1802611,
+          "sha256": "58b63c7cd74a38fd3e22ed13db3a1d23ac95a8ed79856c687b2c4b4a875963bb",
+          "features": 74,
+          "bbox": [
+            92.172747,
+            9.671714,
+            101.169892,
+            28.545539
+          ],
+          "geometry_types": {
+            "MultiPolygon": 15,
+            "Polygon": 59
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "preview": "data/earth/MMR/preview/MMR_ADM2.preview.geojson",
+          "preview_bytes": 99282,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "CC-BY-4.0",
+          "src_provider": "Myanmar Analytics Project, USAID/Burma",
           "src_year": "2019"
         },
         {
@@ -33582,10 +34480,15 @@
         "Etalab-2.0"
       ],
       "levels": [
+        "ADM3",
         "ADM4"
       ],
       "municipal_level": "ADM4",
       "terms": {
+        "adm3": {
+          "en": "Arrondissement",
+          "es": "Distrito"
+        },
         "municipal": {
           "en": "Commune",
           "es": "Comuna"
@@ -33604,6 +34507,39 @@
       },
       "notes": "geoBoundaries publishes ADM3 and ADM4 only. Level skip.",
       "datasets": [
+        {
+          "level": "ADM3",
+          "path": "data/earth/MTQ/MTQ_ADM3.geojson",
+          "bytes": 31762,
+          "sha256": "d7c6421247a318aed39e3c1e54182e728757f83cb3075a0980f45e86d66466e9",
+          "features": 4,
+          "bbox": [
+            -61.229033,
+            14.394702,
+            -60.810598,
+            14.878723
+          ],
+          "geometry_types": {
+            "MultiPolygon": 3,
+            "Polygon": 1
+          },
+          "properties": [
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "preview": "data/earth/MTQ/preview/MTQ_ADM3.preview.geojson",
+          "preview_bytes": 2376,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "Etalab-2.0",
+          "src_provider": "Institut national de l'information géographique et forestière (IGN-F)",
+          "src_year": "2022"
+        },
         {
           "level": "ADM4",
           "path": "data/earth/MTQ/MTQ_ADM4.geojson",
@@ -34199,6 +35135,7 @@
       ],
       "levels": [
         "ADM0",
+        "ADM2",
         "ADM3"
       ],
       "municipal_level": "ADM3",
@@ -34206,6 +35143,10 @@
         "adm1": {
           "en": "Region",
           "es": "Región"
+        },
+        "adm2": {
+          "en": "Department",
+          "es": "Departamento"
         },
         "municipal": {
           "en": "Commune",
@@ -34258,6 +35199,41 @@
           },
           "license": "public-domain",
           "src_provider": "Natural Earth"
+        },
+        {
+          "level": "ADM2",
+          "path": "data/earth/NER/NER_ADM2.geojson",
+          "bytes": 112081,
+          "sha256": "2532b705ca38cd62f4a9292c4a6fc6f2f7d12b2b4f6f2c1655cce049fc4ebce0",
+          "features": 67,
+          "bbox": [
+            0.160095,
+            11.689514,
+            15.996672,
+            23.514444
+          ],
+          "geometry_types": {
+            "MultiPolygon": 1,
+            "Polygon": 66
+          },
+          "properties": [
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "preview": "data/earth/NER/preview/NER_ADM2.preview.geojson",
+          "preview_bytes": 21931,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "CC-BY-3.0",
+          "src_provider": "geoBoundaries, City Population",
+          "src_year": "2018"
         },
         {
           "level": "ADM3",
@@ -38225,19 +39201,25 @@
       },
       "status": "review",
       "manifest": "data/earth/PER/manifest.json",
-      "license": "public-domain",
+      "license": "mixed",
       "licenses": [
+        "CC-BY-3.0-IGO",
         "public-domain"
       ],
       "levels": [
         "ADM0",
-        "ADM1"
+        "ADM1",
+        "ADM2"
       ],
       "municipal_level": "ADM3",
       "terms": {
         "adm1": {
           "en": "Department",
           "es": "Departamento"
+        },
+        "adm2": {
+          "en": "Province",
+          "es": "Provincia"
         },
         "municipal": {
           "en": "District",
@@ -38252,8 +39234,12 @@
       "source": {
         "name": "geoBoundaries (gbOpen)",
         "url": "https://www.geoboundaries.org/",
-        "license": "public-domain",
-        "retrieved": "2026-08-11"
+        "license": "mixed",
+        "retrieved": "2026-08-11",
+        "licenses": [
+          "CC-BY-3.0-IGO",
+          "public-domain"
+        ]
       },
       "notes": "geoBoundaries publishes ADM2 (196 provinces) but no ADM3; Peru's municipal tier is the district and is unavailable.",
       "datasets": [
@@ -38321,6 +39307,42 @@
           "license": "public-domain",
           "src_provider": "Wikimedia Commons",
           "src_year": "2008"
+        },
+        {
+          "level": "ADM2",
+          "path": "data/earth/PER/PER_ADM2.geojson",
+          "bytes": 3848843,
+          "sha256": "d4dc4342d139bb1395f72184a024b9a13305821f8d41f62af3d1bab9af7421ec",
+          "features": 196,
+          "bbox": [
+            -81.328103,
+            -18.350928,
+            -68.652279,
+            -0.038606
+          ],
+          "geometry_types": {
+            "MultiPolygon": 2,
+            "Polygon": 194
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "preview": "data/earth/PER/preview/PER_ADM2.preview.geojson",
+          "preview_bytes": 217265,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "CC-BY-3.0-IGO",
+          "src_provider": "Instituto Geográfico Nacional - IGN, OCHA ROLAC",
+          "src_year": "2020"
         }
       ]
     },
@@ -38343,6 +39365,7 @@
       "levels": [
         "ADM0",
         "ADM1",
+        "ADM2",
         "ADM3"
       ],
       "municipal_level": "ADM3",
@@ -38350,6 +39373,10 @@
         "adm1": {
           "en": "Region",
           "es": "Región"
+        },
+        "adm2": {
+          "en": "Province",
+          "es": "Provincia"
         },
         "municipal": {
           "en": "City or municipality",
@@ -38371,7 +39398,7 @@
           "public-domain"
         ]
       },
-      "notes": "The first level is the 17 regions; the 87 provinces (ADM2) are an intermediate level this pipeline does not build yet.",
+      "notes": "The first level is the 17 regions; the provinces (ADM2) are an intermediate level.",
       "datasets": [
         {
           "level": "ADM0",
@@ -38430,6 +39457,42 @@
           ],
           "preview": "data/earth/PHL/preview/PHL_ADM1.preview.geojson",
           "preview_bytes": 82898,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "CC-BY-3.0-IGO",
+          "src_provider": "National Mapping and Resource Information Authority (NAMRIA), Philippines Statistics Authority (PSA), OCHA Philippines",
+          "src_year": "2020"
+        },
+        {
+          "level": "ADM2",
+          "path": "data/earth/PHL/PHL_ADM2.geojson",
+          "bytes": 1989341,
+          "sha256": "93a03631bcd6087098aa32ebf80699708b4a27f8a35e3c140d8f4ca5ab1f433e",
+          "features": 86,
+          "bbox": [
+            114.281534,
+            4.587399,
+            126.604957,
+            21.121755
+          ],
+          "geometry_types": {
+            "MultiPolygon": 53,
+            "Polygon": 33
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "preview": "data/earth/PHL/preview/PHL_ADM2.preview.geojson",
+          "preview_bytes": 114590,
           "simplification": {
             "method": "visvalingam",
             "tolerance_m": 100
@@ -39026,6 +40089,7 @@
       "levels": [
         "ADM0",
         "ADM1",
+        "ADM2",
         "ADM3"
       ],
       "municipal_level": "ADM3",
@@ -39033,6 +40097,10 @@
         "adm1": {
           "en": "Province",
           "es": "Provincia"
+        },
+        "adm2": {
+          "en": "District",
+          "es": "Distrito"
         },
         "municipal": {
           "en": "Local-level government",
@@ -39054,7 +40122,6 @@
           "public-domain"
         ]
       },
-      "notes": "The districts (ADM2) are an intermediate level this pipeline does not build yet.",
       "datasets": [
         {
           "level": "ADM0",
@@ -39119,6 +40186,42 @@
           },
           "license": "CC-BY-3.0-IGO",
           "src_provider": "Papua New Guinea National Statistics Office, OCHA ROAP",
+          "src_year": "2019"
+        },
+        {
+          "level": "ADM2",
+          "path": "data/earth/PNG/PNG_ADM2.geojson",
+          "bytes": 1392832,
+          "sha256": "3954eaad8c931d22fbefe0d93db6ce84b788ce0b103bfac53b5107a96440551d",
+          "features": 87,
+          "bbox": [
+            140.840641,
+            -11.656135,
+            159.481793,
+            -0.757596
+          ],
+          "geometry_types": {
+            "MultiPolygon": 38,
+            "Polygon": 49
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "preview": "data/earth/PNG/preview/PNG_ADM2.preview.geojson",
+          "preview_bytes": 93352,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "CC-BY-3.0-IGO",
+          "src_provider": "OCHA ROAP, Papua New Guinea National Statistics Office",
           "src_year": "2019"
         },
         {
@@ -41503,10 +42606,15 @@
         "Etalab-2.0"
       ],
       "levels": [
+        "ADM3",
         "ADM4"
       ],
       "municipal_level": "ADM4",
       "terms": {
+        "adm3": {
+          "en": "Arrondissement",
+          "es": "Distrito"
+        },
         "municipal": {
           "en": "Commune",
           "es": "Comuna"
@@ -41525,6 +42633,38 @@
       },
       "notes": "A French overseas department. Natural Earth draws it inside France's outline, so no ADM0 is published; geoBoundaries has its arrondissements (ADM3) and communes (ADM4), and the communes are published. The same communes are in FRA ADM5.",
       "datasets": [
+        {
+          "level": "ADM3",
+          "path": "data/earth/REU/REU_ADM3.geojson",
+          "bytes": 22838,
+          "sha256": "a238db0abddceb7c5aa7ff3cd92fa142525fa39fca2b4dad2bbe3e6fa1d7c9c2",
+          "features": 4,
+          "bbox": [
+            55.216497,
+            -21.389074,
+            55.836613,
+            -20.872066
+          ],
+          "geometry_types": {
+            "Polygon": 4
+          },
+          "properties": [
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "preview": "data/earth/REU/preview/REU_ADM3.preview.geojson",
+          "preview_bytes": 1978,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "Etalab-2.0",
+          "src_provider": "Institut national de l'information géographique et forestière (IGN-F)",
+          "src_year": "2022"
+        },
         {
           "level": "ADM4",
           "path": "data/earth/REU/REU_ADM4.geojson",
@@ -47428,6 +48568,7 @@
       ],
       "levels": [
         "ADM0",
+        "ADM2",
         "ADM3"
       ],
       "municipal_level": "ADM3",
@@ -47435,6 +48576,10 @@
         "adm1": {
           "en": "District",
           "es": "Distrito"
+        },
+        "adm2": {
+          "en": "Region",
+          "es": "Región"
         },
         "municipal": {
           "en": "District",
@@ -47487,6 +48632,41 @@
           },
           "license": "public-domain",
           "src_provider": "Natural Earth"
+        },
+        {
+          "level": "ADM2",
+          "path": "data/earth/SYC/SYC_ADM2.geojson",
+          "bytes": 40030,
+          "sha256": "fd9baa1e6411bec9833646a37e68013789e39a87e3dab5d2d9595ddb0c0994c6",
+          "features": 8,
+          "bbox": [
+            46.203571,
+            -10.206038,
+            56.294338,
+            -3.714252
+          ],
+          "geometry_types": {
+            "MultiPolygon": 4,
+            "Polygon": 4
+          },
+          "properties": [
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "preview": "data/earth/SYC/preview/SYC_ADM2.preview.geojson",
+          "preview_bytes": 3637,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "CC-BY-4.0",
+          "src_provider": "Seychelles National Bureau of Statistics, OCHA ROSEA",
+          "src_year": "2020"
         },
         {
           "level": "ADM3",
@@ -54208,6 +55388,7 @@
       "levels": [
         "ADM0",
         "ADM1",
+        "ADM2",
         "ADM3"
       ],
       "municipal_level": "ADM3",
@@ -54215,6 +55396,10 @@
         "adm1": {
           "en": "Province",
           "es": "Provincia"
+        },
+        "adm2": {
+          "en": "District or metropolitan municipality",
+          "es": "Municipio de distrito o metropolitano"
         },
         "municipal": {
           "en": "Local or metropolitan municipality",
@@ -54295,6 +55480,42 @@
           ],
           "preview": "data/earth/ZAF/preview/ZAF_ADM1.preview.geojson",
           "preview_bytes": 31007,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "CC-BY-3.0-IGO",
+          "src_provider": "OCHA ROSEA, South African Municipal Demarcation Board",
+          "src_year": "2020"
+        },
+        {
+          "level": "ADM2",
+          "path": "data/earth/ZAF/ZAF_ADM2.geojson",
+          "bytes": 1114345,
+          "sha256": "5c94a95cdc994ca6d7a50f25a7453442ba81affb43656c7502bcd4a3d8c16775",
+          "features": 52,
+          "bbox": [
+            16.45189,
+            -34.83413,
+            32.944985,
+            -22.12503
+          ],
+          "geometry_types": {
+            "MultiPolygon": 3,
+            "Polygon": 49
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "preview": "data/earth/ZAF/preview/ZAF_ADM2.preview.geojson",
+          "preview_bytes": 69155,
           "simplification": {
             "method": "visvalingam",
             "tolerance_m": 100

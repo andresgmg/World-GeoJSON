@@ -79,7 +79,7 @@ without written rules produces a pile of mutually incompatible files. The
 
 ## Current status
 
-**243 territories, 469 datasets, 97,184 features: the Americas (55), Europe
+**243 territories, 499 datasets, 99,381 features: the Americas (55), Europe
 (51), Africa (60), Asia (51) and Oceania (26).**
 
 Country outlines from Natural Earth, first-level and municipal divisions from

@@ -23,6 +23,39 @@
   "notes": "geoBoundaries publishes ADM3 and ADM4 only. Level skip.",
   "datasets": [
     {
+      "level": "ADM3",
+      "path": "data/earth/MTQ/MTQ_ADM3.geojson",
+      "bytes": 31762,
+      "sha256": "d7c6421247a318aed39e3c1e54182e728757f83cb3075a0980f45e86d66466e9",
+      "features": 4,
+      "bbox": [
+        -61.229033,
+        14.394702,
+        -60.810598,
+        14.878723
+      ],
+      "geometry_types": {
+        "MultiPolygon": 3,
+        "Polygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/MTQ/preview/MTQ_ADM3.preview.geojson",
+      "preview_bytes": 2376,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "Etalab-2.0",
+      "src_provider": "Institut national de l'information géographique et forestière (IGN-F)",
+      "src_year": "2022"
+    },
+    {
       "level": "ADM4",
       "path": "data/earth/MTQ/MTQ_ADM4.geojson",
       "bytes": 71427,

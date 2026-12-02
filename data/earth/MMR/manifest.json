@@ -24,7 +24,7 @@
       "public-domain"
     ]
   },
-  "notes": "Upstream is the Myanmar Information Management Unit. The districts (ADM2) are an intermediate level this pipeline does not build yet.",
+  "notes": "Upstream is the Myanmar Information Management Unit.",
   "datasets": [
     {
       "level": "ADM0",
@@ -89,6 +89,42 @@
       },
       "license": "CC-BY-4.0",
       "src_provider": "Myanmar Analytics Project, geoBoundaries",
+      "src_year": "2019"
+    },
+    {
+      "level": "ADM2",
+      "path": "data/earth/MMR/MMR_ADM2.geojson",
+      "bytes": 1802611,
+      "sha256": "58b63c7cd74a38fd3e22ed13db3a1d23ac95a8ed79856c687b2c4b4a875963bb",
+      "features": 74,
+      "bbox": [
+        92.172747,
+        9.671714,
+        101.169892,
+        28.545539
+      ],
+      "geometry_types": {
+        "MultiPolygon": 15,
+        "Polygon": 59
+      },
+      "properties": [
+        "adm1ISO",
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/MMR/preview/MMR_ADM2.preview.geojson",
+      "preview_bytes": 99282,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-4.0",
+      "src_provider": "Myanmar Analytics Project, USAID/Burma",
       "src_year": "2019"
     },
     {

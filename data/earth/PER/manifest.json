@@ -17,8 +17,12 @@
   "source": {
     "name": "geoBoundaries (gbOpen)",
     "url": "https://www.geoboundaries.org/",
-    "license": "public-domain",
-    "retrieved": "2026-08-11"
+    "license": "mixed",
+    "retrieved": "2026-08-11",
+    "licenses": [
+      "CC-BY-3.0-IGO",
+      "public-domain"
+    ]
   },
   "notes": "geoBoundaries publishes ADM2 (196 provinces) but no ADM3; Peru's municipal tier is the district and is unavailable.",
   "datasets": [
@@ -86,6 +90,42 @@
       "license": "public-domain",
       "src_provider": "Wikimedia Commons",
       "src_year": "2008"
+    },
+    {
+      "level": "ADM2",
+      "path": "data/earth/PER/PER_ADM2.geojson",
+      "bytes": 3848843,
+      "sha256": "d4dc4342d139bb1395f72184a024b9a13305821f8d41f62af3d1bab9af7421ec",
+      "features": 196,
+      "bbox": [
+        -81.328103,
+        -18.350928,
+        -68.652279,
+        -0.038606
+      ],
+      "geometry_types": {
+        "MultiPolygon": 2,
+        "Polygon": 194
+      },
+      "properties": [
+        "adm1ISO",
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/PER/preview/PER_ADM2.preview.geojson",
+      "preview_bytes": 217265,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-3.0-IGO",
+      "src_provider": "Instituto Geográfico Nacional - IGN, OCHA ROLAC",
+      "src_year": "2020"
     }
   ]
 }

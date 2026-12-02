@@ -92,6 +92,42 @@
       "src_year": "2022"
     },
     {
+      "level": "ADM3",
+      "path": "data/earth/BEL/BEL_ADM3.geojson",
+      "bytes": 347408,
+      "sha256": "5ad7bb8a44836ba41f9d6964c067655db4913bfcefb673f3556ebc58aa5aff2c",
+      "features": 43,
+      "bbox": [
+        2.545426,
+        49.496969,
+        6.407936,
+        51.50512
+      ],
+      "geometry_types": {
+        "MultiPolygon": 3,
+        "Polygon": 40
+      },
+      "properties": [
+        "adm1ISO",
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/BEL/preview/BEL_ADM3.preview.geojson",
+      "preview_bytes": 25184,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "GeoBoundaries, https//data.gov.be/en/dataset/0202b8dd-1c7e-4331-8ba7-35e1fef4037a",
+      "src_year": "2014"
+    },
+    {
       "level": "ADM4",
       "path": "data/earth/BEL/BEL_ADM4.geojson",
       "bytes": 952617,

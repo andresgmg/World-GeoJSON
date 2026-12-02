@@ -57,6 +57,41 @@
       "src_provider": "Natural Earth"
     },
     {
+      "level": "ADM2",
+      "path": "data/earth/MDG/MDG_ADM2.geojson",
+      "bytes": 2147258,
+      "sha256": "f6c5d7a96921ef706c78ca86391694b251985f8eef40646534e25c085e34a5dc",
+      "features": 119,
+      "bbox": [
+        43.176924,
+        -25.605753,
+        50.484487,
+        -11.951426
+      ],
+      "geometry_types": {
+        "MultiPolygon": 12,
+        "Polygon": 107
+      },
+      "properties": [
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/MDG/preview/MDG_ADM2.preview.geojson",
+      "preview_bytes": 123322,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-3.0-IGO",
+      "src_provider": "Madagascar National Disaster Management Office (BNGRC), OCHA ROSA",
+      "src_year": "2020"
+    },
+    {
       "level": "ADM3",
       "path": "data/earth/MDG/MDG_ADM3.geojson",
       "bytes": 6308295,

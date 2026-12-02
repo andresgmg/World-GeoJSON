@@ -89,6 +89,42 @@
       "license": "OGL-Canada-2.0",
       "src_provider": "Statistics Canada (StatCan)",
       "src_year": "2023"
+    },
+    {
+      "level": "ADM2",
+      "path": "data/earth/CAN/CAN_ADM2.geojson",
+      "bytes": 13409775,
+      "sha256": "c753ac982d38907c8b1acea0d826d8e3e1d1b47b4c2b7e82212027606dc8623c",
+      "features": 76,
+      "bbox": [
+        -141.018073,
+        41.681435,
+        -52.619409,
+        83.135503
+      ],
+      "geometry_types": {
+        "MultiPolygon": 46,
+        "Polygon": 30
+      },
+      "properties": [
+        "adm1ISO",
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/CAN/preview/CAN_ADM2.preview.geojson",
+      "preview_bytes": 638824,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "OGL-Canada-2.0",
+      "src_provider": "Statistics Canada (StatCan)",
+      "src_year": "2022"
     }
   ]
 }

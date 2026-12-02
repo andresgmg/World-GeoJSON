@@ -93,6 +93,78 @@
       "src_year": "2022"
     },
     {
+      "level": "ADM2",
+      "path": "data/earth/FRA/FRA_ADM2.geojson",
+      "bytes": 2443077,
+      "sha256": "afadc188368a6d160e86a250b2adfa5f9daf275ca851f9d2bd11925c7a26f838",
+      "features": 96,
+      "bbox": [
+        -5.141241,
+        41.333571,
+        9.560091,
+        51.088756
+      ],
+      "geometry_types": {
+        "MultiPolygon": 22,
+        "Polygon": 74
+      },
+      "properties": [
+        "adm1ISO",
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/FRA/preview/FRA_ADM2.preview.geojson",
+      "preview_bytes": 125866,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "Etalab-2.0",
+      "src_provider": "Institut national de l'information géographique et forestière (IGN-F)",
+      "src_year": "2022"
+    },
+    {
+      "level": "ADM3",
+      "path": "data/earth/FRA/FRA_ADM3.geojson",
+      "bytes": 4353947,
+      "sha256": "22d0d4e18cf059263771f2d6a343e8e6dbf1b4bb22f67f17327ebe7c930c698e",
+      "features": 320,
+      "bbox": [
+        -5.141241,
+        41.333571,
+        9.560091,
+        51.088756
+      ],
+      "geometry_types": {
+        "MultiPolygon": 37,
+        "Polygon": 283
+      },
+      "properties": [
+        "adm1ISO",
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/FRA/preview/FRA_ADM3.preview.geojson",
+      "preview_bytes": 264001,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "Etalab-2.0",
+      "src_provider": "Institut national de l'information géographique et forestière (IGN-F)",
+      "src_year": "2022"
+    },
+    {
       "level": "ADM5",
       "split_by": "ADM1",
       "parts": [

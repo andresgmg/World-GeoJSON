@@ -82,7 +82,7 @@ lo evita.
 
 ## Estado actual
 
-**243 territorios, 469 datasets, 97.184 features: América (55), Europa (51),
+**243 territorios, 499 datasets, 99.381 features: América (55), Europa (51),
 África (60), Asia (51) y Oceanía (26).**
 
 Contornos de país desde Natural Earth, divisiones de primer nivel y municipales

@@ -91,6 +91,41 @@
       "src_year": "2017"
     },
     {
+      "level": "ADM2",
+      "path": "data/earth/BFA/BFA_ADM2.geojson",
+      "bytes": 600843,
+      "sha256": "d1089a141d3c84d1a4c5091379bb52f772909856fc415466d62c1f77c64d18a0",
+      "features": 45,
+      "bbox": [
+        -5.51892,
+        9.40111,
+        2.4054,
+        15.08259
+      ],
+      "geometry_types": {
+        "Polygon": 45
+      },
+      "properties": [
+        "adm1ISO",
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/BFA/preview/BFA_ADM2.preview.geojson",
+      "preview_bytes": 34750,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-4.0",
+      "src_provider": "World Bank",
+      "src_year": "2017"
+    },
+    {
       "level": "ADM3",
       "path": "data/earth/BFA/BFA_ADM3.geojson",
       "bytes": 1305543,

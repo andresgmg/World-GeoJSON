@@ -6,6 +6,27 @@ data in [Versioning & stability](versioning.md).
 
 ## Unreleased
 
+### Added — intermediate levels
+
+- **30 datasets, 2,197 features in 28 territories**: the levels between ADM1
+  and the municipal tier, wherever geoBoundaries has them under a permissive
+  licence. France's 96 départements (ADM2) and 320 arrondissements (ADM3),
+  Italy's 20 regions (ADM2) and 107 provinces (ADM3), and the second level of
+  Bangladesh, Bolivia, Bosnia and Herzegovina, Burkina Faso, Cambodia,
+  Cameroon, Canada, the Central African Republic, Comoros, Czechia, Germany,
+  Greece, Guinea, Madagascar, Mali, Myanmar, Niger, Papua New Guinea, Peru,
+  the Philippines, Seychelles and South Africa, plus Algeria's 48 wilayas;
+  the arrondissements (ADM3) of Belgium, Martinique and Réunion. The
+  repository now holds 499 datasets and 99,381 features.
+- One whole-country file per level, never split. Every feature points at its
+  ADM1 (`adm1ISO`, `parentISO`, `parentID`); one Cameroonian department
+  overlaps no region and is `unassigned`. Municipal features are unchanged
+  and keep ADM1 as their parent.
+- Left out for their licence (ODbL, CC BY-SA or unclear): France's cantons,
+  Spain's provinces, and the intermediate levels of Austria, Switzerland,
+  Poland, Hungary, Slovakia, Finland, Belgium (ADM2), Luxembourg, Haiti,
+  Ethiopia and Sri Lanka.
+
 ### Added — pipeline
 
 - **Intermediate levels.** `countries.json` takes an `intermediate_levels` map

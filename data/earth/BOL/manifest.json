@@ -87,6 +87,42 @@
       "src_year": "2015"
     },
     {
+      "level": "ADM2",
+      "path": "data/earth/BOL/BOL_ADM2.geojson",
+      "bytes": 2212660,
+      "sha256": "ad801eae688f0d7fcacd16ba2638a5ce03cb75a4a13848d2c4a27b98763e1a05",
+      "features": 110,
+      "bbox": [
+        -69.645146,
+        -22.906568,
+        -57.454434,
+        -9.669633
+      ],
+      "geometry_types": {
+        "MultiPolygon": 11,
+        "Polygon": 99
+      },
+      "properties": [
+        "adm1ISO",
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/BOL/preview/BOL_ADM2.preview.geojson",
+      "preview_bytes": 124522,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "GeoBolivia, Derived from ADM3 layer",
+      "src_year": "2015"
+    },
+    {
       "level": "ADM3",
       "path": "data/earth/BOL/BOL_ADM3.geojson",
       "bytes": 3349431,
