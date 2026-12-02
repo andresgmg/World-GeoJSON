@@ -6,6 +6,15 @@ datos según [Versionado y estabilidad](versioning.md).
 
 ## Sin publicar
 
+### Cambiado
+
+- Los clientes `geoworld` (Python y JavaScript) usan por defecto los datos
+  `1.3.0`. Llega con las próximas etiquetas `python-v*` y `js-v*`; hasta
+  entonces, pasa `version="1.3.0"` / `{ version: "1.3.0" }` para leer Asia y
+  Oceanía.
+
+## [1.3.0] — 2026-12-02
+
 ### Añadido — Oceanía
 
 - **26 territorios, 46 datasets, 1.391 features**, con lo que el
@@ -50,12 +59,6 @@ datos según [Versionado y estabilidad](versioning.md).
   (`wgj.antimeridian`, Python puro), y `wgj validate` falla ante cualquier
   longitud fuera de −180…180. Ningún archivo publicado cambia: todos venían ya
   cortados. Prepara Oceanía (Fiyi, Kiribati, Tuvalu, las Chatham).
-
-### Cambiado
-
-- Los clientes `geoworld` (Python y JavaScript) usan por defecto los datos
-  `1.2.0`. Llega con las próximas etiquetas `python-v*` y `js-v*`; hasta
-  entonces, pasa `version="1.2.0"` / `{ version: "1.2.0" }` para leer África.
 
 ### Corregido — workflow de release
 
