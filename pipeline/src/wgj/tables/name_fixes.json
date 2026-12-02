@@ -6,7 +6,10 @@
     "that is not the unit's.",
     "",
     "CHN ADM1: geoBoundaries names Guangdong 'Guangzhou Province' (its capital)",
-    "and doubles Ningxia's name. CHN ADM2: Macao comes with no name at all."
+    "and doubles Ningxia's name. CHN ADM2: Macao comes with no name at all.",
+    "",
+    "NZL ADM2: ten names with macrons arrive double-encoded (UTF-8 read as",
+    "Latin-1): 'Å\\u008ctorohanga' for 'Ōtorohanga'."
   ],
   "CHN": {
     "ADM1": {
@@ -15,6 +18,20 @@
     },
     "ADM2": {
       "17275852B34966799109471": "Macao"
+    }
+  },
+  "NZL": {
+    "ADM2": {
+      "76426892B5692080734545": "Kaipātiki Local Board Area",
+      "76426892B3481372105760": "Maungakiekie-Tāmaki Local Board Area",
+      "76426892B61751173785029": "Māngere-Ōtāhuhu Local Board Area",
+      "76426892B65793329230414": "Puketāpapa Local Board Area",
+      "76426892B73686765097584": "Waitematā Local Board Area",
+      "76426892B98769695069148": "Waitākere Ranges Local Board Area",
+      "76426892B67902923412925": "Ōpōtiki District",
+      "76426892B76499292811538": "Ōrākei Local Board Area",
+      "76426892B8082635890344": "Ōtara-Papatoetoe Local Board Area",
+      "76426892B74267582170982": "Ōtorohanga District"
     }
   }
 }

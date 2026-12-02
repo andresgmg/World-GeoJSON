@@ -46,3 +46,17 @@ def test_aborted_first_build_leaves_no_directory(tmp_path: Path, monkeypatch) ->
     with pytest.raises(SystemExit, match="collide"):
         build.main(["ABW"])
     assert not (tmp_path / "ABW").exists()
+
+
+def test_a_build_that_produces_nothing_leaves_no_directory(tmp_path: Path, monkeypatch) -> None:  # type: ignore[no-untyped-def]
+    """Tokelau: no Natural Earth outline, and geoBoundaries' builder writes nothing."""
+
+    def empty(iso3: str, entry: dict) -> list:
+        (tmp_path / iso3).mkdir(parents=True, exist_ok=True)
+        return []
+
+    monkeypatch.setattr(build, "earth", lambda: tmp_path)
+    monkeypatch.setattr(build, "build_adm0", lambda iso3, entry: None)
+    monkeypatch.setitem(build.BUILDERS, "geoboundaries", empty)
+    assert build.main(["ABW"]) == 1
+    assert not (tmp_path / "ABW").exists()
