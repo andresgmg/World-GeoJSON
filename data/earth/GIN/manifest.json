@@ -91,6 +91,42 @@
       "src_year": "2017"
     },
     {
+      "level": "ADM2",
+      "path": "data/earth/GIN/GIN_ADM2.geojson",
+      "bytes": 248429,
+      "sha256": "37ae79a9bd46328f181d0330db8fdb9914ea28f48b98a6436ad3698d975ae250",
+      "features": 34,
+      "bbox": [
+        -15.086256,
+        7.193552,
+        -7.641072,
+        12.676213
+      ],
+      "geometry_types": {
+        "MultiPolygon": 5,
+        "Polygon": 29
+      },
+      "properties": [
+        "adm1ISO",
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/GIN/preview/GIN_ADM2.preview.geojson",
+      "preview_bytes": 19980,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-3.0-IGO",
+      "src_provider": "World Food Programme, OCHA ROWCA",
+      "src_year": "2017"
+    },
+    {
       "level": "ADM3",
       "path": "data/earth/GIN/GIN_ADM3.geojson",
       "bytes": 609010,

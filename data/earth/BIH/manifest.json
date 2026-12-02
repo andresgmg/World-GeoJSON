@@ -87,6 +87,42 @@
       "src_year": "2013"
     },
     {
+      "level": "ADM2",
+      "path": "data/earth/BIH/BIH_ADM2.geojson",
+      "bytes": 134352,
+      "sha256": "b32ada1499ac281950b070d3dc13b97648e3a3a726ad43dd04d5f26fbefc711f",
+      "features": 12,
+      "bbox": [
+        15.7243,
+        42.55719,
+        19.62278,
+        45.270542
+      ],
+      "geometry_types": {
+        "MultiPolygon": 2,
+        "Polygon": 10
+      },
+      "properties": [
+        "adm1ISO",
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/BIH/preview/BIH_ADM2.preview.geojson",
+      "preview_bytes": 9063,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Wikimedia Commons",
+      "src_year": "2013"
+    },
+    {
       "level": "ADM3",
       "path": "data/earth/BIH/BIH_ADM3.geojson",
       "bytes": 431561,

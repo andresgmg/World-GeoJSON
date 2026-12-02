@@ -24,7 +24,7 @@
       "public-domain"
     ]
   },
-  "notes": "The 64 districts (ADM2) are an intermediate level this pipeline does not build yet; the unions (ADM4) are below the municipal tier.",
+  "notes": "The 64 districts (ADM2) are an intermediate level; the unions (ADM4) are below the municipal tier.",
   "datasets": [
     {
       "level": "ADM0",
@@ -90,6 +90,42 @@
       "license": "public-domain",
       "src_provider": "geoBoundaries, Wikimedia Commons",
       "src_year": "2015"
+    },
+    {
+      "level": "ADM2",
+      "path": "data/earth/BGD/BGD_ADM2.geojson",
+      "bytes": 1223291,
+      "sha256": "eecfb796e8b07f549d7bab45b6b5e1785c72c9c7b2a64268d5ba80338a34b845",
+      "features": 64,
+      "bbox": [
+        88.008628,
+        20.59075,
+        92.680257,
+        26.634513
+      ],
+      "geometry_types": {
+        "MultiPolygon": 17,
+        "Polygon": 47
+      },
+      "properties": [
+        "adm1ISO",
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/BGD/preview/BGD_ADM2.preview.geojson",
+      "preview_bytes": 73757,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-3.0-IGO",
+      "src_provider": "Bangladesh Bureau of Statistics (BBS), OCHA ROAP",
+      "src_year": "2020"
     },
     {
       "level": "ADM3",

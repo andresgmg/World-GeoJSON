@@ -94,12 +94,14 @@ communes are not in geoBoundaries at all.
 
 Also outstanding for this continent:
 
-- [ ] Intermediate levels. The pipeline builds ADM1 and one municipal tier
-      per country, so permissively licensed levels in between are not here
-      yet: France's 96 départements and 320 arrondissements, Italy's 20
-      regions and 107 provinces, Germany's 38 government regions, Czechia's
-      77 districts, Belgium's 43 arrondissements, and the second levels of
-      Greece (14 units) and Bosnia and Herzegovina (12)
+- [x] Intermediate levels (v1.4.0): France's 96 départements and 320
+      arrondissements, Italy's 20 regions and 107 provinces, Germany's 38
+      government regions, Czechia's 77 districts, Belgium's 43
+      arrondissements, and the second levels of Greece (14 units) and Bosnia
+      and Herzegovina (12)
+- [ ] Intermediate levels under a copyleft or unclear licence: France's
+      cantons, Spain's provinces, Austria, Switzerland, Poland, Hungary,
+      Slovakia, Finland, Belgium's ADM2 and Luxembourg
 - [ ] Germany's municipalities (Gemeinden) — not in geoBoundaries; the
       published tier is the 401 districts
 - [ ] Newer vintages where a reform has happened since: Belgium's 2019
@@ -157,9 +159,11 @@ Also outstanding for this continent:
       prefectures), Ethiopia (new regions 2020–2023), Sierra Leone (2017) and
       Namibia (2013: 14 regions)
 - [ ] Namibia's constituencies from a source whose names can be trusted
-- [ ] Intermediate levels the pipeline does not build yet, among them South
-      Africa's 52 district and metropolitan municipalities, Kenya's
-      sub-counties, Mali's cercles and Guinea's prefectures
+- [x] Intermediate levels (v1.4.0): South Africa's 52 district and
+      metropolitan municipalities, Mali's cercles, Guinea's prefectures and
+      the second levels of Algeria, Burkina Faso, Cameroon, the Central
+      African Republic, Comoros, Madagascar, Niger, Réunion and Seychelles
+- [ ] Ethiopia's zones (ODbL)
 
 ## Done — Asia
 
@@ -207,9 +211,9 @@ Also outstanding for this continent:
       Papua), Nepal (2015: 77 districts) and China's county-level divisions
       (2,391 upstream against about 2,850)
 - [ ] India's districts and Japan's municipalities from a permissive source
-- [ ] Intermediate levels the pipeline does not build yet, among them the
-      Philippines' 87 provinces, Bangladesh's 64 districts, Myanmar's
-      districts and Cambodia's districts
+- [x] Intermediate levels (v1.4.0): the Philippines' provinces,
+      Bangladesh's 64 districts, Myanmar's districts and Cambodia's districts
+- [ ] Sri Lanka's districts (ODbL)
 
 ## Done — Oceania
 
@@ -252,8 +256,7 @@ Also outstanding for this continent:
       permission only) from a permissive source
 - [ ] New Zealand's ADM2 mixes territorial authorities with Auckland's 21
       local board areas; a national source would give the 67 authorities
-- [ ] Intermediate levels the pipeline does not build yet, among them Papua
-      New Guinea's 87 districts
+- [x] Intermediate levels (v1.4.0): Papua New Guinea's 87 districts
 
 ## Next — from data repository to platform
 

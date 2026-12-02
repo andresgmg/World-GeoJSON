@@ -24,7 +24,6 @@
       "public-domain"
     ]
   },
-  "notes": "The districts (ADM2) are an intermediate level this pipeline does not build yet.",
   "datasets": [
     {
       "level": "ADM0",
@@ -89,6 +88,42 @@
       },
       "license": "CC-BY-3.0-IGO",
       "src_provider": "Papua New Guinea National Statistics Office, OCHA ROAP",
+      "src_year": "2019"
+    },
+    {
+      "level": "ADM2",
+      "path": "data/earth/PNG/PNG_ADM2.geojson",
+      "bytes": 1392832,
+      "sha256": "3954eaad8c931d22fbefe0d93db6ce84b788ce0b103bfac53b5107a96440551d",
+      "features": 87,
+      "bbox": [
+        140.840641,
+        -11.656135,
+        159.481793,
+        -0.757596
+      ],
+      "geometry_types": {
+        "MultiPolygon": 38,
+        "Polygon": 49
+      },
+      "properties": [
+        "adm1ISO",
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/PNG/preview/PNG_ADM2.preview.geojson",
+      "preview_bytes": 93352,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-3.0-IGO",
+      "src_provider": "OCHA ROAP, Papua New Guinea National Statistics Office",
       "src_year": "2019"
     },
     {

@@ -91,6 +91,41 @@
       "src_year": "2021"
     },
     {
+      "level": "ADM2",
+      "path": "data/earth/MLI/MLI_ADM2.geojson",
+      "bytes": 355428,
+      "sha256": "ca3a3205ec50852c6a7552da4dec1605b280eb911f2f20e2deefe5c38bf56644",
+      "features": 50,
+      "bbox": [
+        -12.239237,
+        10.141371,
+        4.24467,
+        24.999512
+      ],
+      "geometry_types": {
+        "Polygon": 50
+      },
+      "properties": [
+        "adm1ISO",
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/MLI/preview/MLI_ADM2.preview.geojson",
+      "preview_bytes": 29979,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-4.0",
+      "src_provider": "DNCT - Direction Nationale des Colelctivités Territorielles, DNP - Direction Nationale de la Population, United Nations Office for the Coordination of Humanitarian Affairs, Mali",
+      "src_year": "2017"
+    },
+    {
       "level": "ADM3",
       "path": "data/earth/MLI/MLI_ADM3.geojson",
       "bytes": 1103245,

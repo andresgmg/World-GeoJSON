@@ -24,7 +24,7 @@
       "public-domain"
     ]
   },
-  "notes": "Provinces (ADM1) are copyleft (ODbL) and not published, so the communes have no ADM1 above them. The districts (ADM2) are permissive but are an intermediate level this pipeline does not build yet.",
+  "notes": "Provinces (ADM1) are copyleft (ODbL) and not published, so the communes and districts have no ADM1 above them.",
   "datasets": [
     {
       "level": "ADM0",
@@ -55,6 +55,41 @@
       },
       "license": "public-domain",
       "src_provider": "Natural Earth"
+    },
+    {
+      "level": "ADM2",
+      "path": "data/earth/KHM/KHM_ADM2.geojson",
+      "bytes": 1158886,
+      "sha256": "c099ccf346101dee04a2e2ab7bdddcb6987bfcf83d4d3893f69acfcc8a03fbd4",
+      "features": 197,
+      "bbox": [
+        102.333848,
+        10.356287,
+        107.627679,
+        14.690082
+      ],
+      "geometry_types": {
+        "MultiPolygon": 11,
+        "Polygon": 186
+      },
+      "properties": [
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/KHM/preview/KHM_ADM2.preview.geojson",
+      "preview_bytes": 102316,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-4.0",
+      "src_provider": "Open Development Mekong, Open Development Cambodia",
+      "src_year": "2014"
     },
     {
       "level": "ADM3",

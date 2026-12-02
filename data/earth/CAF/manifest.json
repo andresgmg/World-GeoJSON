@@ -21,6 +21,7 @@
     "license": "mixed",
     "licenses": [
       "CC-BY-2.5",
+      "CC-BY-3.0",
       "CC-BY-3.0-IGO",
       "public-domain"
     ]
@@ -90,6 +91,41 @@
       "license": "CC-BY-2.5",
       "src_provider": "geoBoundaries, Wikimedia",
       "src_year": "2006"
+    },
+    {
+      "level": "ADM2",
+      "path": "data/earth/CAF/CAF_ADM2.geojson",
+      "bytes": 419140,
+      "sha256": "d69661eee10ddacc177675293886641fec2003c74ca920ae2ff0b05fd7cd0424",
+      "features": 72,
+      "bbox": [
+        14.415543,
+        2.205401,
+        27.466207,
+        11.001389
+      ],
+      "geometry_types": {
+        "Polygon": 72
+      },
+      "properties": [
+        "adm1ISO",
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/CAF/preview/CAF_ADM2.preview.geojson",
+      "preview_bytes": 39482,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-3.0",
+      "src_provider": "geoBoundaries, UNHCR",
+      "src_year": "2015"
     },
     {
       "level": "ADM3",

@@ -96,13 +96,14 @@ están en geoBoundaries.
 
 Pendiente en este continente:
 
-- [ ] Niveles intermedios. El pipeline construye ADM1 y un tier municipal por
-      país, así que los niveles intermedios con licencia permisiva aún no
-      están: los 96 départements y 320 arrondissements de Francia, las 20
+- [x] Niveles intermedios (v1.4.0): los 96 départements y 320 arrondissements de Francia, las 20
       regiones y 107 provincias de Italia, las 38 regiones administrativas de
       Alemania, los 77 distritos de Chequia, los 43 arrondissements de
       Bélgica y los segundos niveles de Grecia (14 unidades) y de Bosnia y
       Herzegovina (12)
+- [ ] Niveles intermedios con licencia copyleft o poco clara: los cantones de
+      Francia, las provincias de España, Austria, Suiza, Polonia, Hungría,
+      Eslovaquia, Finlandia, el ADM2 de Bélgica y Luxemburgo
 - [ ] Los municipios de Alemania (Gemeinden) — no están en geoBoundaries; el
       tier publicado son los 401 distritos
 - [ ] Vigencias más recientes donde ha habido reformas: las fusiones de
@@ -161,9 +162,12 @@ Pendiente en este continente:
       prefecturas), Etiopía (regiones nuevas de 2020 a 2023), Sierra Leona
       (2017) y Namibia (2013: 14 regiones)
 - [ ] Las circunscripciones de Namibia desde una fuente con nombres fiables
-- [ ] Niveles intermedios que el pipeline aún no construye, entre ellos los 52
-      municipios de distrito y metropolitanos de Sudáfrica, los subcondados de
-      Kenia, los cercles de Malí y las prefecturas de Guinea
+- [x] Niveles intermedios (v1.4.0): los 52 municipios de distrito y
+      metropolitanos de Sudáfrica, los cercles de Malí, las prefecturas de
+      Guinea y los segundos niveles de Argelia, Burkina Faso, Camerún, la
+      República Centroafricana, Comoras, Madagascar, Níger, Reunión y
+      Seychelles
+- [ ] Las zonas de Etiopía (ODbL)
 
 ## Hecho — Asia
 
@@ -212,9 +216,9 @@ También pendiente en este continente:
       condado de China (2.391 en origen frente a unas 2.850)
 - [ ] Los distritos de India y los municipios de Japón desde una fuente
       permisiva
-- [ ] Niveles intermedios que el pipeline aún no construye, entre ellos las
-      87 provincias de Filipinas, los 64 distritos de Bangladés y los
-      distritos de Myanmar y de Camboya
+- [x] Niveles intermedios (v1.4.0): las provincias de Filipinas, los 64
+      distritos de Bangladés y los distritos de Myanmar y de Camboya
+- [ ] Los distritos de Sri Lanka (ODbL)
 
 ## Hecho — Oceanía
 
@@ -258,8 +262,7 @@ También pendiente en este continente:
 - [ ] El ADM2 de Nueva Zelanda mezcla autoridades territoriales con las 21
       áreas de juntas locales de Auckland; una fuente nacional daría las 67
       autoridades
-- [ ] Niveles intermedios que el pipeline aún no construye, entre ellos los
-      87 distritos de Papúa Nueva Guinea
+- [x] Niveles intermedios (v1.4.0): los 87 distritos de Papúa Nueva Guinea
 
 ## Siguiente — de repositorio de datos a plataforma
 

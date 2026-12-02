@@ -57,6 +57,41 @@
       "src_provider": "Natural Earth"
     },
     {
+      "level": "ADM2",
+      "path": "data/earth/NER/NER_ADM2.geojson",
+      "bytes": 112081,
+      "sha256": "2532b705ca38cd62f4a9292c4a6fc6f2f7d12b2b4f6f2c1655cce049fc4ebce0",
+      "features": 67,
+      "bbox": [
+        0.160095,
+        11.689514,
+        15.996672,
+        23.514444
+      ],
+      "geometry_types": {
+        "MultiPolygon": 1,
+        "Polygon": 66
+      },
+      "properties": [
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/NER/preview/NER_ADM2.preview.geojson",
+      "preview_bytes": 21931,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-3.0",
+      "src_provider": "geoBoundaries, City Population",
+      "src_year": "2018"
+    },
+    {
       "level": "ADM3",
       "path": "data/earth/NER/NER_ADM3.geojson",
       "bytes": 403946,

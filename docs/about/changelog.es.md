@@ -6,6 +6,27 @@ datos según [Versionado y estabilidad](versioning.md).
 
 ## Sin publicar
 
+### Añadido — niveles intermedios
+
+- **30 datasets, 2.197 features en 28 territorios**: los niveles entre ADM1 y
+  el tier municipal, donde geoBoundaries los tiene con licencia permisiva. Los
+  96 départements (ADM2) y 320 arrondissements (ADM3) de Francia, las 20
+  regiones (ADM2) y 107 provincias (ADM3) de Italia, y el segundo nivel de
+  Bangladés, Bolivia, Bosnia y Herzegovina, Burkina Faso, Camboya, Camerún,
+  Canadá, la República Centroafricana, Comoras, Chequia, Alemania, Grecia,
+  Guinea, Madagascar, Malí, Myanmar, Níger, Papúa Nueva Guinea, Perú,
+  Filipinas, Seychelles y Sudáfrica, más las 48 wilayas de Argelia; los
+  distritos (ADM3) de Bélgica, Martinica y Reunión. El repositorio llega a 499
+  datasets y 99.381 features.
+- Un archivo por nivel para todo el país, nunca partido. Cada feature apunta a
+  su ADM1 (`adm1ISO`, `parentISO`, `parentID`); un departamento de Camerún no
+  solapa con ninguna región y queda `unassigned`. Las features municipales no
+  cambian y mantienen ADM1 como padre.
+- Fuera por su licencia (ODbL, CC BY-SA o poco clara): los cantones de
+  Francia, las provincias de España y los niveles intermedios de Austria,
+  Suiza, Polonia, Hungría, Eslovaquia, Finlandia, Bélgica (ADM2), Luxemburgo,
+  Haití, Etiopía y Sri Lanka.
+
 ### Añadido — pipeline
 
 - **Niveles intermedios.** `countries.json` acepta un mapa `intermediate_levels`

@@ -92,6 +92,42 @@
       "src_year": "2021"
     },
     {
+      "level": "ADM2",
+      "path": "data/earth/DEU/DEU_ADM2.geojson",
+      "bytes": 1327105,
+      "sha256": "583440ab156402a6a3b1178fa9f1be7f1e49ca22a7aba0aff12d0b5f144dc669",
+      "features": 38,
+      "bbox": [
+        5.86625,
+        47.270265,
+        15.041585,
+        55.058695
+      ],
+      "geometry_types": {
+        "MultiPolygon": 12,
+        "Polygon": 26
+      },
+      "properties": [
+        "adm1ISO",
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/DEU/preview/DEU_ADM2.preview.geojson",
+      "preview_bytes": 63731,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "DL-DE-BY-2.0",
+      "src_provider": "Federal Agency for Cartography and Geodesy",
+      "src_year": "2021"
+    },
+    {
       "level": "ADM3",
       "path": "data/earth/DEU/DEU_ADM3.geojson",
       "bytes": 3787902,

@@ -89,6 +89,41 @@
       "license": "CC-BY-4.0",
       "src_provider": "Czech Office for Surveying",
       "src_year": "2021"
+    },
+    {
+      "level": "ADM2",
+      "path": "data/earth/CZE/CZE_ADM2.geojson",
+      "bytes": 632091,
+      "sha256": "d42197f0996662a250e8de12d332fce045972c03510dfee7d8be2e01662516ae",
+      "features": 77,
+      "bbox": [
+        12.090984,
+        48.550607,
+        18.858335,
+        51.047588
+      ],
+      "geometry_types": {
+        "Polygon": 77
+      },
+      "properties": [
+        "adm1ISO",
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/CZE/preview/CZE_ADM2.preview.geojson",
+      "preview_bytes": 45774,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "geoBoundaries, Wikimedia Commons",
+      "src_year": "2010"
     }
   ]
 }

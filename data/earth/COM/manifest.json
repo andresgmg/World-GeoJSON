@@ -57,6 +57,41 @@
       "src_provider": "Natural Earth"
     },
     {
+      "level": "ADM2",
+      "path": "data/earth/COM/COM_ADM2.geojson",
+      "bytes": 39191,
+      "sha256": "bde3400be0a4d71570d2d9b99f9245b845ea915d30b8179f3741319c1ee3ee4c",
+      "features": 17,
+      "bbox": [
+        43.228556,
+        -12.421025,
+        44.540033,
+        -11.36584
+      ],
+      "geometry_types": {
+        "MultiPolygon": 1,
+        "Polygon": 16
+      },
+      "properties": [
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/COM/preview/COM_ADM2.preview.geojson",
+      "preview_bytes": 6065,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-4.0",
+      "src_provider": "Comoros National Disaster Management Agency (COSEP-Centre des secours et de la protection civil), OCHA ROSEA",
+      "src_year": "2019"
+    },
+    {
       "level": "ADM3",
       "path": "data/earth/COM/COM_ADM3.geojson",
       "bytes": 62446,

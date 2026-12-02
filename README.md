@@ -46,7 +46,7 @@ const world = createClient({ version: "1.3.0" });
 
 | | |
 |---|---|
-| **Coverage** | 243 territories, 469 datasets, 97,184 features: the Americas (55 territories), Europe (51), Africa (60), Asia (51) and Oceania (26) |
+| **Coverage** | 243 territories, 499 datasets, 99,381 features: the Americas (55 territories), Europe (51), Africa (60), Asia (51) and Oceania (26) |
 | **Layout** | `data/earth/{ISO3}/{ISO3}_{LEVEL}.geojson` with `LEVEL` from `ADM0` to `ADM5`, plus `manifest.json` (sizes, SHA-256, licence) and `preview/` (simplified, at most 2 MB) per country |
 | **Sizes** | Largest files 14.9 MB (`ESP_ADM3`, `CAN_ADM1`); nothing over 20 MB. Municipal tiers that would be bigger are split by ADM1 into `{LEVEL}/{code}.geojson` |
 | **Sources** | Natural Earth (every ADM0), geoBoundaries gbOpen under permissive licences only (ADM1 and municipal tiers, pinned to one commit), IDE Chile / SUBDERE DPA 2023 (Chile) |
@@ -167,7 +167,7 @@ const world = createClient({ version: "1.3.0" });
 
 | | |
 |---|---|
-| **Cobertura** | 243 territorios, 469 datasets, 97.184 features: América (55 territorios), Europa (51), África (60), Asia (51) y Oceanía (26) |
+| **Cobertura** | 243 territorios, 499 datasets, 99.381 features: América (55 territorios), Europa (51), África (60), Asia (51) y Oceanía (26) |
 | **Estructura** | `data/earth/{ISO3}/{ISO3}_{LEVEL}.geojson` con `LEVEL` de `ADM0` a `ADM5`, más `manifest.json` (tamaños, SHA-256, licencia) y `preview/` (simplificados, como máximo 2 MB) por país |
 | **Tamaños** | Los archivos más grandes pesan 14,9 MB (`ESP_ADM3`, `CAN_ADM1`); ninguno supera 20 MB. Los niveles municipales que lo superarían se parten por ADM1 en `{LEVEL}/{código}.geojson` |
 | **Fuentes** | Natural Earth (todos los ADM0), geoBoundaries gbOpen solo con licencias permisivas (ADM1 y niveles municipales, fijado a un commit), IDE Chile / SUBDERE DPA 2023 (Chile) |

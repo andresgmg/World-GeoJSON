@@ -24,7 +24,7 @@
       "public-domain"
     ]
   },
-  "notes": "geoBoundaries' ADM1 is the five NUTS 1 macro-regions; the 20 regions (ADM2) and 107 provinces (ADM3) exist upstream but are not built by this pipeline yet.",
+  "notes": "geoBoundaries' ADM1 is the five NUTS 1 macro-regions; the 20 regions (ADM2) and 107 provinces (ADM3) are intermediate levels.",
   "datasets": [
     {
       "level": "ADM0",
@@ -82,6 +82,78 @@
       ],
       "preview": "data/earth/ITA/preview/ITA_ADM1.preview.geojson",
       "preview_bytes": 23262,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-3.0",
+      "src_provider": "ISTAT, National Institute of Statistics",
+      "src_year": "2023"
+    },
+    {
+      "level": "ADM2",
+      "path": "data/earth/ITA/ITA_ADM2.geojson",
+      "bytes": 841038,
+      "sha256": "152826b5567b535a5b5afda4ff7ff22c1a58c9e7dbf3d586f9f77b28497d50b5",
+      "features": 20,
+      "bbox": [
+        6.626621,
+        35.493032,
+        18.520382,
+        47.091784
+      ],
+      "geometry_types": {
+        "MultiPolygon": 12,
+        "Polygon": 8
+      },
+      "properties": [
+        "adm1ISO",
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/ITA/preview/ITA_ADM2.preview.geojson",
+      "preview_bytes": 39669,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-3.0",
+      "src_provider": "ISTAT, National Institute of Statistics",
+      "src_year": "2023"
+    },
+    {
+      "level": "ADM3",
+      "path": "data/earth/ITA/ITA_ADM3.geojson",
+      "bytes": 1808436,
+      "sha256": "a35d7defb98cdb99740f4c289c1e32de5bea3dc134603714b79a501208332ab3",
+      "features": 107,
+      "bbox": [
+        6.626621,
+        35.493032,
+        18.520382,
+        47.091784
+      ],
+      "geometry_types": {
+        "MultiPolygon": 32,
+        "Polygon": 75
+      },
+      "properties": [
+        "adm1ISO",
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/ITA/preview/ITA_ADM3.preview.geojson",
+      "preview_bytes": 101976,
       "simplification": {
         "method": "visvalingam",
         "tolerance_m": 100

@@ -92,6 +92,42 @@
       "src_year": "2016"
     },
     {
+      "level": "ADM2",
+      "path": "data/earth/GRC/GRC_ADM2.geojson",
+      "bytes": 455496,
+      "sha256": "10dec13380209721b7b906b4e832a3736e4d2e2e2d606521d38b6f3e1d71639c",
+      "features": 14,
+      "bbox": [
+        19.373764,
+        34.803437,
+        29.606759,
+        41.749052
+      ],
+      "geometry_types": {
+        "MultiPolygon": 11,
+        "Polygon": 3
+      },
+      "properties": [
+        "adm1ISO",
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/GRC/preview/GRC_ADM2.preview.geojson",
+      "preview_bytes": 24864,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-4.0",
+      "src_provider": "EuroGeoGraphics, Regional IM Working Group - Europe",
+      "src_year": "2016"
+    },
+    {
       "level": "ADM3",
       "path": "data/earth/GRC/GRC_ADM3.geojson",
       "bytes": 851772,

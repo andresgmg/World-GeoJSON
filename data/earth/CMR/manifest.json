@@ -21,6 +21,7 @@
     "license": "mixed",
     "licenses": [
       "CC-BY-3.0",
+      "CC-BY-4.0",
       "public-domain"
     ]
   },
@@ -89,6 +90,42 @@
       "license": "CC-BY-3.0",
       "src_provider": "geoBoundaries, Wikimedia",
       "src_year": "2016"
+    },
+    {
+      "level": "ADM2",
+      "path": "data/earth/CMR/CMR_ADM2.geojson",
+      "bytes": 177552,
+      "sha256": "c95270cc855f9c955b936a49cd33e496237066d808d2980526820729df70f6e6",
+      "features": 60,
+      "bbox": [
+        8.49476,
+        1.65255,
+        16.19212,
+        13.07806
+      ],
+      "geometry_types": {
+        "Polygon": 60
+      },
+      "properties": [
+        "adm1ISO",
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/CMR/preview/CMR_ADM2.preview.geojson",
+      "preview_bytes": 25043,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-4.0",
+      "src_provider": "Open Africa",
+      "src_year": "2016",
+      "unassigned": 1
     }
   ]
 }

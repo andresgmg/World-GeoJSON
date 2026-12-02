@@ -57,6 +57,41 @@
       "src_provider": "Natural Earth"
     },
     {
+      "level": "ADM2",
+      "path": "data/earth/SYC/SYC_ADM2.geojson",
+      "bytes": 40030,
+      "sha256": "fd9baa1e6411bec9833646a37e68013789e39a87e3dab5d2d9595ddb0c0994c6",
+      "features": 8,
+      "bbox": [
+        46.203571,
+        -10.206038,
+        56.294338,
+        -3.714252
+      ],
+      "geometry_types": {
+        "MultiPolygon": 4,
+        "Polygon": 4
+      },
+      "properties": [
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/SYC/preview/SYC_ADM2.preview.geojson",
+      "preview_bytes": 3637,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-4.0",
+      "src_provider": "Seychelles National Bureau of Statistics, OCHA ROSEA",
+      "src_year": "2020"
+    },
+    {
       "level": "ADM3",
       "path": "data/earth/SYC/SYC_ADM3.geojson",
       "bytes": 51044,

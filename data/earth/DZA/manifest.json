@@ -51,6 +51,41 @@
       },
       "license": "public-domain",
       "src_provider": "Natural Earth"
+    },
+    {
+      "level": "ADM2",
+      "path": "data/earth/DZA/DZA_ADM2.geojson",
+      "bytes": 45029,
+      "sha256": "85d2767fe54ca3608fb0ad2a7b024b0333bd6c08614c0d672fabedec65907f4d",
+      "features": 48,
+      "bbox": [
+        -8.799093,
+        19.0025,
+        11.960576,
+        37.22662
+      ],
+      "geometry_types": {
+        "MultiPolygon": 1,
+        "Polygon": 47
+      },
+      "properties": [
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/DZA/preview/DZA_ADM2.preview.geojson",
+      "preview_bytes": 14084,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "geoBoundaries, Wikimedia Commons",
+      "src_year": "2012"
     }
   ]
 }

@@ -92,6 +92,42 @@
       "src_year": "2020"
     },
     {
+      "level": "ADM2",
+      "path": "data/earth/ZAF/ZAF_ADM2.geojson",
+      "bytes": 1114345,
+      "sha256": "5c94a95cdc994ca6d7a50f25a7453442ba81affb43656c7502bcd4a3d8c16775",
+      "features": 52,
+      "bbox": [
+        16.45189,
+        -34.83413,
+        32.944985,
+        -22.12503
+      ],
+      "geometry_types": {
+        "MultiPolygon": 3,
+        "Polygon": 49
+      },
+      "properties": [
+        "adm1ISO",
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/ZAF/preview/ZAF_ADM2.preview.geojson",
+      "preview_bytes": 69155,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-3.0-IGO",
+      "src_provider": "OCHA ROSEA, South African Municipal Demarcation Board",
+      "src_year": "2020"
+    },
+    {
       "level": "ADM3",
       "path": "data/earth/ZAF/ZAF_ADM3.geojson",
       "bytes": 1996346,
