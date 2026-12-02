@@ -31,14 +31,14 @@ to a data release — `geoworld` has the same API in Python and JavaScript:
 ```python
 from geoworld import GeoWorld  # pip install geoworld
 
-world = GeoWorld("1.3.0")
+world = GeoWorld("1.4.0")
 world.get("CHL", "ADM1")["features"][0]["id"]  # "CHL:ADM1:CL-CO"
 world.children("CHL:ADM1:CL-TA")  # the provinces of Tarapacá
 ```
 
 ```js
 import { createClient } from "geoworld";  // npm install geoworld
-const world = createClient({ version: "1.3.0" });
+const world = createClient({ version: "1.4.0" });
 (await world.get("CHL", "ADM1")).features[0].id;   // "CHL:ADM1:CL-CO"
 ```
 
@@ -79,8 +79,8 @@ All four stay unchanged through the 1.x series and are removed in v2.0.0. See
    `schemas/`, a stable Feature `id` (`{ISO3}:{LEVEL}:{key}`) and
    `parentID`/`parentISO`/`adm1ISO` on every sub-national feature, released
    as `v1.0.0`. Every data release's GitHub Release carries per-country zips,
-   `index.json` and `SHA256SUMS`; the latest is `v1.3.0`, which adds Asia
-   and Oceania.
+   `index.json` and `SHA256SUMS`; the latest is `v1.4.0`, which adds the
+   intermediate levels between ADM1 and the municipal tier.
 2. **Pipeline as a package** — done: the `wgj` command, installed from
    `pipeline/`, with tests that run on `fixtures/data/` and previews cut from
    Python.
@@ -152,14 +152,14 @@ una release de datos — `geoworld` tiene la misma API en Python y JavaScript:
 ```python
 from geoworld import GeoWorld  # pip install geoworld
 
-world = GeoWorld("1.3.0")
+world = GeoWorld("1.4.0")
 world.get("CHL", "ADM1")["features"][0]["id"]  # "CHL:ADM1:CL-CO"
 world.children("CHL:ADM1:CL-TA")  # las provincias de Tarapacá
 ```
 
 ```js
 import { createClient } from "geoworld";  // npm install geoworld
-const world = createClient({ version: "1.3.0" });
+const world = createClient({ version: "1.4.0" });
 (await world.get("CHL", "ADM1")).features[0].id;   // "CHL:ADM1:CL-CO"
 ```
 
@@ -203,8 +203,8 @@ v2.0.0. Ver
    `schemas/`, un `id` de Feature estable (`{ISO3}:{LEVEL}:{clave}`) y
    `parentID`/`parentISO`/`adm1ISO` en cada feature subnacional, publicados
    como `v1.0.0`. La GitHub Release de cada versión de datos lleva zips por
-   país, `index.json` y `SHA256SUMS`; la más reciente es `v1.3.0`, que añade
-   Asia y Oceanía.
+   país, `index.json` y `SHA256SUMS`; la más reciente es `v1.4.0`, que añade
+   los niveles intermedios entre ADM1 y el tier municipal.
 2. **Pipeline como paquete** — hecho: el comando `wgj`, instalado desde
    `pipeline/`, con tests que corren sobre `fixtures/data/` y previews
    generados desde Python.

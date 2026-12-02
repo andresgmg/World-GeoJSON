@@ -6,6 +6,15 @@ data in [Versioning & stability](versioning.md).
 
 ## Unreleased
 
+### Changed
+
+- The `geoworld` clients (Python and JavaScript) default to data `1.4.0`,
+  and their `Terms` type lists `adm3` and `adm4`. This ships with the next
+  `python-v*` and `js-v*` tags; until then, pass `version="1.4.0"` /
+  `{ version: "1.4.0" }` to read Asia, Oceania and the intermediate levels.
+
+## [1.4.0] — 2026-12-02
+
 ### Added — intermediate levels
 
 - **30 datasets, 2,197 features in 28 territories**: the levels between ADM1
@@ -36,12 +45,6 @@ data in [Versioning & stability](versioning.md).
   one whole-country file whose features point at their ADM1; the municipal
   tier keeps ADM1 as its parent. `index.json` lists their terms as
   `terms.adm2`/`adm3`/`adm4`.
-
-### Changed
-
-- The `geoworld` clients (Python and JavaScript) default to data `1.3.0`.
-  This ships with the next `python-v*` and `js-v*` tags; until then, pass
-  `version="1.3.0"` / `{ version: "1.3.0" }` to read Asia and Oceania.
 
 ## [1.3.0] — 2026-12-02
 

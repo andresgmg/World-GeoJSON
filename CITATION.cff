@@ -19,7 +19,7 @@ authors:
 repository-code: https://github.com/andresgmg/World-GeoJSON
 url: https://andresgmg.github.io/World-GeoJSON/
 license: MIT
-version: 1.3.0
+version: 1.4.0
 date-released: 2026-12-02
 keywords:
   - geojson
