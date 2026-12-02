@@ -1,0 +1,3 @@
+{"type":"FeatureCollection","bbox":[143.074848,6.681759,143.078388,6.684021],"features":[
+{"type":"Feature","id":"FSM:ADM2:unassigned.eauripik","properties":{"shapeName":"Eauripik","shapeISO":"","shapeGroup":"FSM","shapeType":"ADM2","adm1ISO":"unassigned","src_shape_id":"79324940B30651235990726"},"geometry":{"type":"Polygon","coordinates":[[[143.074848,6.683671],[143.078388,6.681759],[143.07777,6.684021],[143.074848,6.683671]]]}}
+]}

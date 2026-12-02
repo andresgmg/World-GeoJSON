@@ -1,0 +1,265 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "FJI",
+  "iso_a2": "FJ",
+  "m49_region": "Melanesia",
+  "name": {
+    "en": "Fiji",
+    "es": "Fiyi"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "review",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "mixed",
+    "licenses": [
+      "CC-BY-2.5",
+      "CC-BY-4.0",
+      "public-domain"
+    ]
+  },
+  "notes": "The fourteen provinces and the dependency of Rotuma. The tikina (ADM3) are copyleft (ODbL). The outline crosses the antimeridian and is cut at 180°.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/FJI/FJI_ADM0.geojson",
+      "bytes": 35332,
+      "sha256": "b756adc5e14f0cd252e7a6ca5ae6d2c3fac8049d57a3dbae753f94723b8b0612",
+      "features": 1,
+      "bbox": [
+        -180.0,
+        -21.711114,
+        180.0,
+        -12.475274
+      ],
+      "geometry_types": {
+        "MultiPolygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/FJI/preview/FJI_ADM0.preview.geojson",
+      "preview_bytes": 1759,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    },
+    {
+      "level": "ADM1",
+      "path": "data/earth/FJI/FJI_ADM1.geojson",
+      "bytes": 21592,
+      "sha256": "f741cd2f38bdcba259cb5f693dbc3b159b506ff9dc72369ce3a4e1cf83ec3fdd",
+      "features": 4,
+      "bbox": [
+        -180.0,
+        -19.199521,
+        180.0,
+        -16.112794
+      ],
+      "geometry_types": {
+        "MultiPolygon": 4
+      },
+      "properties": [
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/FJI/preview/FJI_ADM1.preview.geojson",
+      "preview_bytes": 1809,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-2.5",
+      "src_provider": "geoBoundaries, Wikimedia Commons",
+      "src_year": "2006"
+    },
+    {
+      "level": "ADM2",
+      "path": "data/earth/FJI/FJI_ADM2.geojson",
+      "bytes": 249323,
+      "sha256": "281f12aa94f9266d21422193de680702f13c45f4fc2eb7414b69a1c0d86d3563",
+      "features": 15,
+      "bbox": [
+        -180.0,
+        -20.672307,
+        180.0,
+        -12.479785
+      ],
+      "geometry_types": {
+        "MultiPolygon": 11,
+        "Polygon": 4
+      },
+      "properties": [
+        "adm1ISO",
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/FJI/preview/FJI_ADM2.preview.geojson",
+      "preview_bytes": 14574,
+      "split_by": "ADM1",
+      "parts": [
+        {
+          "path": "data/earth/FJI/ADM2/FJ-C.geojson",
+          "bytes": 55261,
+          "sha256": "cea04f156648fd997a4a0eff5d0eec3f8bf7e7a98927ffa78d3cf034c68a88c7",
+          "features": 5,
+          "bbox": [
+            177.766874,
+            -18.435967,
+            178.712772,
+            -17.55222
+          ],
+          "geometry_types": {
+            "MultiPolygon": 3,
+            "Polygon": 2
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "FJ-C"
+        },
+        {
+          "path": "data/earth/FJI/ADM2/FJ-E.geojson",
+          "bytes": 59150,
+          "sha256": "ff00fb2c2c6598a29b870f8258a87ca4922f2c7064295ad3b89efba9f5e4c5a1",
+          "features": 3,
+          "bbox": [
+            -179.886867,
+            -20.672307,
+            179.953455,
+            -16.745878
+          ],
+          "geometry_types": {
+            "MultiPolygon": 3
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "FJ-E"
+        },
+        {
+          "path": "data/earth/FJI/ADM2/FJ-N.geojson",
+          "bytes": 71370,
+          "sha256": "c9cc1711c7c6fb2fc6c0eee5bf6f0f93ae990f42ceeca7e7fb64c25740ddb314",
+          "features": 3,
+          "bbox": [
+            -180.0,
+            -17.269619,
+            180.0,
+            -15.708562
+          ],
+          "geometry_types": {
+            "MultiPolygon": 3
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "FJ-N"
+        },
+        {
+          "path": "data/earth/FJI/ADM2/FJ-W.geojson",
+          "bytes": 61504,
+          "sha256": "14510073b18430dde0eb70c77f3a6ae81f5315112ea38a144a14574403e802e7",
+          "features": 3,
+          "bbox": [
+            176.871395,
+            -18.601425,
+            178.452707,
+            -16.646127
+          ],
+          "geometry_types": {
+            "MultiPolygon": 2,
+            "Polygon": 1
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "FJ-W"
+        },
+        {
+          "path": "data/earth/FJI/ADM2/unassigned.geojson",
+          "bytes": 2418,
+          "sha256": "ab7d5d39123fe951db1559b8790eb29d7f186286bbd2c0b0292de66a98c48231",
+          "features": 1,
+          "bbox": [
+            177.005951,
+            -12.524561,
+            177.140015,
+            -12.479785
+          ],
+          "geometry_types": {
+            "Polygon": 1
+          },
+          "properties": [
+            "adm1ISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "unassigned"
+        }
+      ],
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-4.0",
+      "src_provider": "pacificdata.org",
+      "src_year": "2020",
+      "unassigned": 1
+    }
+  ]
+}

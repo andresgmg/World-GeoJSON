@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "TON",
+  "iso_a2": "TO",
+  "m49_region": "Polynesia",
+  "name": {
+    "en": "Tonga",
+    "es": "Tonga"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "ok",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "mixed",
+    "licenses": [
+      "CC-BY-4.0",
+      "public-domain"
+    ]
+  },
+  "notes": "Divisions (ADM1) are copyleft (ODbL) and not published, so the districts have no ADM1 above them.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/TON/TON_ADM0.geojson",
+      "bytes": 5540,
+      "sha256": "8d86412113df79e6a8d55207bdc6e0ae53fe8d704dd847fc5db47fec046ab7bc",
+      "features": 1,
+      "bbox": [
+        -176.219309,
+        -22.3388,
+        -173.914255,
+        -15.559503
+      ],
+      "geometry_types": {
+        "MultiPolygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/TON/preview/TON_ADM0.preview.geojson",
+      "preview_bytes": 594,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    },
+    {
+      "level": "ADM2",
+      "path": "data/earth/TON/TON_ADM2.geojson",
+      "bytes": 45422,
+      "sha256": "336b396ba81ffa0574f8bf17a028c1e57b57a7e6d8f8a7bc3cfafcce766d549f",
+      "features": 23,
+      "bbox": [
+        -175.641869,
+        -21.457423,
+        -173.736977,
+        -15.56868
+      ],
+      "geometry_types": {
+        "MultiPolygon": 15,
+        "Polygon": 8
+      },
+      "properties": [
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/TON/preview/TON_ADM2.preview.geojson",
+      "preview_bytes": 7489,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-4.0",
+      "src_provider": "Pacific Data Hub",
+      "src_year": "2020"
+    }
+  ]
+}

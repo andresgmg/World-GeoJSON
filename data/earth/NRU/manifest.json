@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "NRU",
+  "iso_a2": "NR",
+  "m49_region": "Micronesia",
+  "name": {
+    "en": "Nauru",
+    "es": "Nauru"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "ok",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "public-domain"
+  },
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/NRU/NRU_ADM0.geojson",
+      "bytes": 477,
+      "sha256": "1033366792b28d6e3bd7f59a605929b74bd95a18d79a8d69e3030b6dc1084934",
+      "features": 1,
+      "bbox": [
+        166.906993,
+        -0.551853,
+        166.958263,
+        -0.490411
+      ],
+      "geometry_types": {
+        "Polygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/NRU/preview/NRU_ADM0.preview.geojson",
+      "preview_bytes": 339,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    },
+    {
+      "level": "ADM1",
+      "path": "data/earth/NRU/NRU_ADM1.geojson",
+      "bytes": 8497,
+      "sha256": "7cbd3de772d00de7d87c6bbad68392966726bc424721ad8bcea23b9682478650",
+      "features": 14,
+      "bbox": [
+        166.909814,
+        -0.554508,
+        166.958909,
+        -0.503398
+      ],
+      "geometry_types": {
+        "Polygon": 14
+      },
+      "properties": [
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/NRU/preview/NRU_ADM1.preview.geojson",
+      "preview_bytes": 3939,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "geoBoundaries, FreeMapViewer",
+      "src_year": "2005"
+    }
+  ]
+}

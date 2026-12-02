@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "HMD",
+  "iso_a2": "HM",
+  "m49_region": "Australia and New Zealand",
+  "name": {
+    "en": "Heard Island and McDonald Islands",
+    "es": "Islas Heard y McDonald"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "ok",
+  "source": {
+    "name": "Natural Earth 10m Admin 0",
+    "url": "https://www.naturalearthdata.com/",
+    "retrieved": "2026-12-02",
+    "license": "public-domain"
+  },
+  "notes": "An uninhabited Australian external territory; geoBoundaries has no dataset for it.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/HMD/HMD_ADM0.geojson",
+      "bytes": 1520,
+      "sha256": "cc3c9e4d4af142494c2ce7a5ffed0fe22488a62a4745128c8efeda2ed0b16401",
+      "features": 1,
+      "bbox": [
+        73.236013,
+        -53.19256,
+        73.812185,
+        -52.961602
+      ],
+      "geometry_types": {
+        "Polygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/HMD/preview/HMD_ADM0.preview.geojson",
+      "preview_bytes": 363,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    }
+  ]
+}

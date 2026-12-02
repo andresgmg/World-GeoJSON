@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "UMI",
+  "iso_a2": "UM",
+  "m49_region": "Micronesia",
+  "name": {
+    "en": "United States Minor Outlying Islands",
+    "es": "Islas Ultramarinas Menores de los Estados Unidos"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "ok",
+  "source": {
+    "name": "Natural Earth 10m Admin 0",
+    "url": "https://www.naturalearthdata.com/",
+    "retrieved": "2026-12-02",
+    "license": "public-domain"
+  },
+  "notes": "Nine island areas of the United States spread across the Pacific (and Navassa in the Caribbean); geoBoundaries has no dataset for them.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/UMI/UMI_ADM0.geojson",
+      "bytes": 2824,
+      "sha256": "da9a8c7568fe530738c00d6d1895ae18f51b190e56721ac9cc5cfdc197d000c8",
+      "features": 1,
+      "bbox": [
+        -177.389597,
+        -0.388767,
+        166.652354,
+        28.215318
+      ],
+      "geometry_types": {
+        "MultiPolygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/UMI/preview/UMI_ADM0.preview.geojson",
+      "preview_bytes": 555,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    }
+  ]
+}

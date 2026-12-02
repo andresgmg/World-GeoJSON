@@ -211,6 +211,50 @@ Also outstanding for this continent:
       Philippines' 87 provinces, Bangladesh's 64 districts, Myanmar's
       districts and Cambodia's districts
 
+## Done — Oceania
+
+**26 territories, 46 datasets, 1,391 features.** The same pipeline and
+sources: outlines from Natural Earth, first-level and municipal tiers from
+geoBoundaries under permissive licences only, read from the same pinned
+commit. No licence was added: Australia's and New Zealand's data is CC BY 4.0,
+already on the allow-list.
+
+Six territories have both a first level and a municipal tier: Australia,
+Fiji, Micronesia, New Zealand, Papua New Guinea and the Solomon Islands. Niue
+and Nauru publish their first level, which is their local tier. American
+Samoa, Guam, the Northern Mariana Islands, Tonga, Vanuatu and Samoa have a
+municipal tier without an ADM1 above it. Twelve territories publish their
+outline only.
+
+Fiji, Kiribati, New Zealand and the US Minor Outlying Islands cross the
+antimeridian. Natural Earth and geoBoundaries deliver them already cut at
+180°, so `wgj finalize` had nothing to cut; it would have cut them otherwise,
+and `wgj validate` checks that no longitude leaves −180…180. Their bounding
+boxes span nearly the whole globe (see [CRS](../reference/crs.md#the-antimeridian)).
+
+**Three territories ship nothing.** Christmas Island and the Cocos (Keeling)
+Islands are one unit in Natural Earth with no ISO code, and Tokelau is not
+drawn at all; geoBoundaries has no subdivisions for any of them.
+
+### Coverage gaps
+
+**Seven territories have no first-level divisions here** because their
+geoBoundaries ADM1 is ODbL (Kiribati, the Marshall Islands, Palau, Tonga,
+Tuvalu, Vanuatu) or CC-BY-SA (Samoa). In the Marshall Islands, Palau
+and Tuvalu the first level is the local government, so nothing below the
+outline is published. New Caledonia, French Polynesia, Wallis and Futuna,
+the Cook Islands, Pitcairn, Norfolk Island, Heard and McDonald Islands and the
+US Minor Outlying Islands have nothing below the outline upstream.
+
+Also outstanding for this continent:
+
+- [ ] Fiji's tikina (copyleft) and the Solomon Islands' wards (direct
+      permission only) from a permissive source
+- [ ] New Zealand's ADM2 mixes territorial authorities with Auckland's 21
+      local board areas; a national source would give the 67 authorities
+- [ ] Intermediate levels the pipeline does not build yet, among them Papua
+      New Guinea's 87 districts
+
 ## Next — from data repository to platform
 
 The Americas proved the pipeline. The next releases turn the repository into
@@ -276,11 +320,6 @@ server involved — they fetch static files. See
       template and `CODEOWNERS`
 - [x] The `scripts/*.py` compatibility shims kept since Phase 2 are removed
 
-## Next — the other continents
-
-Oceania, reusing the pipeline. The pipeline already cuts polygons at the
-antimeridian for it.
-
 ## Later — global coverage
 
 - [ ] ADM0 for every country (Natural Earth is the obvious starting point)
@@ -342,7 +381,11 @@ Tracked, not hidden.
 | Upstream first-level codes and names were missing or wrong: China's provinces all carry `CHN` and Guangdong is named "Guangzhou Province"; Macao's county-level unit has no name; Côn Đảo is a 64th Vietnamese province sharing Bà Rịa–Vũng Tàu's code | CHN, VNM | Fixed in `shapeiso_fixes.json` and `name_fixes.json` |
 | Taiwan, Hong Kong and Macao are both territories of their own and units of China's first level | TWN, HKG, MAC, CHN ADM1 | By design, as ISO 3166-1 and 3166-2 list them; see [Disputed boundaries](disputed-boundaries.md) |
 | Municipal tier assignment unverified for 21 territories | ARM, BGD, CHN, GEO, IDN, KHM, KOR, LKA, MDV, MMR, MYS, NPL, PAK, PHL, PRK, PSE, SGP, SYR, TLS, UZB, VNM | Marked `verify` and shipped as `review` |
-| Legacy files still at the repository root | `comunas.geojson` and friends | Deprecated; stay through 1.x, removed in v2.0.0 |
+| 7 territories have no permissively licensed ADM1 | Oceania | Awaiting a permissive source |
+| Ten New Zealand names with macrons arrive double-encoded (`Å\u008ctorohanga`) | NZL ADM2 | Fixed in `name_fixes.json` |
+| 4 municipal units overlap no ADM1 parent | FJI ADM2 (Rotuma), FSM ADM2 (Eauripik), SLB ADM2 (2) | Kept in `unassigned` parts |
+| Christmas Island, the Cocos (Keeling) Islands and Tokelau ship nothing | CXR, CCK, TKL | No outline in Natural Earth under their codes, no subdivisions upstream |
+| Municipal tier assignment unverified for 9 territories | ASM, AUS, FJI, FSM, NZL, PNG, SLB, VUT, WSM | Marked `verify` and shipped as `review` || Legacy files still at the repository root | `comunas.geojson` and friends | Deprecated; stay through 1.x, removed in v2.0.0 |
 
 ## Not planned
 

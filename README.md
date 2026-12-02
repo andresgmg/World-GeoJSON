@@ -1,7 +1,7 @@
 # World GeoJSON
 
 Open, versioned GeoJSON administrative boundaries — the Americas, Europe,
-Africa and Asia today, growing toward every country on Earth, and eventually the Moon and Mars.
+Africa, Asia and Oceania today, growing toward every country on Earth, and eventually the Moon and Mars.
 
 **📖 Documentation: <https://andresgmg.github.io/World-GeoJSON/>**
 
@@ -46,7 +46,7 @@ const world = createClient({ version: "1.2.0" });
 
 | | |
 |---|---|
-| **Coverage** | 217 territories, 423 datasets, 95,793 features: the Americas (55 territories), Europe (51), Africa (60) and Asia (51) |
+| **Coverage** | 243 territories, 469 datasets, 97,184 features: the Americas (55 territories), Europe (51), Africa (60), Asia (51) and Oceania (26) |
 | **Layout** | `data/earth/{ISO3}/{ISO3}_{LEVEL}.geojson` with `LEVEL` from `ADM0` to `ADM5`, plus `manifest.json` (sizes, SHA-256, licence) and `preview/` (simplified, at most 2 MB) per country |
 | **Sizes** | Largest files 14.9 MB (`ESP_ADM3`, `CAN_ADM1`); nothing over 20 MB. Municipal tiers that would be bigger are split by ADM1 into `{LEVEL}/{code}.geojson` |
 | **Sources** | Natural Earth (every ADM0), geoBoundaries gbOpen under permissive licences only (ADM1 and municipal tiers, pinned to one commit), IDE Chile / SUBDERE DPA 2023 (Chile) |
@@ -94,7 +94,7 @@ All four stay unchanged through the 1.x series and are removed in v2.0.0. See
    one call, with feature state and sub-layers keyed by the stable feature
    `id`. Pages in `examples/` run them without a build step.
 
-Oceania will follow the same pipeline. There is no hosted API, tile
+Every UN M49 region is covered. There is no hosted API, tile
 service or geocoder, and no historical boundaries. The
 [Roadmap](https://andresgmg.github.io/World-GeoJSON/about/roadmap/) has the
 detail.
@@ -125,7 +125,7 @@ Code is [MIT](LICENSE). **Data is licensed per source** — see
 # World GeoJSON <sub>(español)</sub>
 
 Límites administrativos en GeoJSON, abiertos y versionados — hoy América,
-Europa, África y Asia, creciendo hacia todos los países del mundo y, más adelante, la Luna y Marte.
+Europa, África, Asia y Oceanía, creciendo hacia todos los países del mundo y, más adelante, la Luna y Marte.
 
 **📖 Documentación: <https://andresgmg.github.io/World-GeoJSON/es/>**
 
@@ -166,7 +166,7 @@ const world = createClient({ version: "1.2.0" });
 
 | | |
 |---|---|
-| **Cobertura** | 217 territorios, 423 datasets, 95.793 features: América (55 territorios), Europa (51), África (60) y Asia (51) |
+| **Cobertura** | 243 territorios, 469 datasets, 97.184 features: América (55 territorios), Europa (51), África (60), Asia (51) y Oceanía (26) |
 | **Estructura** | `data/earth/{ISO3}/{ISO3}_{LEVEL}.geojson` con `LEVEL` de `ADM0` a `ADM5`, más `manifest.json` (tamaños, SHA-256, licencia) y `preview/` (simplificados, como máximo 2 MB) por país |
 | **Tamaños** | Los archivos más grandes pesan 14,9 MB (`ESP_ADM3`, `CAN_ADM1`); ninguno supera 20 MB. Los niveles municipales que lo superarían se parten por ADM1 en `{LEVEL}/{código}.geojson` |
 | **Fuentes** | Natural Earth (todos los ADM0), geoBoundaries gbOpen solo con licencias permisivas (ADM1 y niveles municipales, fijado a un commit), IDE Chile / SUBDERE DPA 2023 (Chile) |
@@ -220,7 +220,7 @@ v2.0.0. Ver
    `id` estable de cada feature. Las páginas de `examples/` los ejecutan sin
    paso de build.
 
-Oceanía seguirá el mismo pipeline. No hay API alojada, servidor
+Todas las regiones M49 de la ONU están cubiertas. No hay API alojada, servidor
 de teselas ni geocodificador, y no hay límites históricos. La
 [Hoja de ruta](https://andresgmg.github.io/World-GeoJSON/es/about/roadmap/)
 tiene el detalle.

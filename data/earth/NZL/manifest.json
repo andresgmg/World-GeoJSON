@@ -1,0 +1,585 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "NZL",
+  "iso_a2": "NZ",
+  "m49_region": "Australia and New Zealand",
+  "name": {
+    "en": "New Zealand",
+    "es": "Nueva Zelanda"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "review",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "mixed",
+    "licenses": [
+      "CC-BY-4.0",
+      "public-domain"
+    ]
+  },
+  "notes": "geoBoundaries' ADM2 has 88 units: the territorial authorities, with Auckland split into its 21 local board areas, plus the area outside any territorial authority. Ten names with macrons arrive double-encoded upstream and are corrected in name_fixes.json. The Chatham Islands lie east of 180°; the outline crosses the antimeridian.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/NZL/NZL_ADM0.geojson",
+      "bytes": 107836,
+      "sha256": "0a0f6487a44a8c7ef9e71939428665d8fc447e9dda3c3fb33fcced8593a0f152",
+      "features": 1,
+      "bbox": [
+        -177.957997,
+        -52.600313,
+        178.843923,
+        -8.543227
+      ],
+      "geometry_types": {
+        "MultiPolygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/NZL/preview/NZL_ADM0.preview.geojson",
+      "preview_bytes": 4889,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    },
+    {
+      "level": "ADM1",
+      "path": "data/earth/NZL/NZL_ADM1.geojson",
+      "bytes": 1093682,
+      "sha256": "2092bae0678b4ec89483efa4e580a15a5dd3ec72dcace0cd4c5b721495a4dac9",
+      "features": 17,
+      "bbox": [
+        -176.893084,
+        -47.289993,
+        178.576753,
+        -34.39263
+      ],
+      "geometry_types": {
+        "MultiPolygon": 13,
+        "Polygon": 4
+      },
+      "properties": [
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/NZL/preview/NZL_ADM1.preview.geojson",
+      "preview_bytes": 55310,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-4.0",
+      "src_provider": "NZ Stats",
+      "src_year": "2017"
+    },
+    {
+      "level": "ADM2",
+      "path": "data/earth/NZL/NZL_ADM2.geojson",
+      "bytes": 1581729,
+      "sha256": "5448334603b9af25ca3d3652793a2d70d127d904ac40f45fd8e115786149c6e0",
+      "features": 88,
+      "bbox": [
+        -176.893084,
+        -47.289993,
+        178.576753,
+        -34.12977
+      ],
+      "geometry_types": {
+        "MultiPolygon": 29,
+        "Polygon": 59
+      },
+      "properties": [
+        "adm1ISO",
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/NZL/preview/NZL_ADM2.preview.geojson",
+      "preview_bytes": 100602,
+      "split_by": "ADM1",
+      "parts": [
+        {
+          "path": "data/earth/NZL/ADM2/NZ-AUK.geojson",
+          "bytes": 140723,
+          "sha256": "d5154bcc94718ab695bfc0f48739f2b4df8b6eeae60247aa8035bac27d4f553d",
+          "features": 21,
+          "bbox": [
+            174.161835,
+            -37.292432,
+            175.550242,
+            -35.900453
+          ],
+          "geometry_types": {
+            "MultiPolygon": 7,
+            "Polygon": 14
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "NZ-AUK"
+        },
+        {
+          "path": "data/earth/NZL/ADM2/NZ-BOP.geojson",
+          "bytes": 73418,
+          "sha256": "5de9af7f5545c6587afbe53033504ed08d950e9899fdd041e704b00b23b0fa40",
+          "features": 7,
+          "bbox": [
+            172.03003,
+            -39.834813,
+            178.107555,
+            -34.12977
+          ],
+          "geometry_types": {
+            "MultiPolygon": 4,
+            "Polygon": 3
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "NZ-BOP"
+        },
+        {
+          "path": "data/earth/NZL/ADM2/NZ-CAN.geojson",
+          "bytes": 191061,
+          "sha256": "6014eeeb6b785ec4ad809774ae83ce27234968d7ee3c09f6459650c6547a3f8e",
+          "features": 10,
+          "bbox": [
+            169.542498,
+            -45.575812,
+            174.06332,
+            -41.907373
+          ],
+          "geometry_types": {
+            "MultiPolygon": 1,
+            "Polygon": 9
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "NZ-CAN"
+        },
+        {
+          "path": "data/earth/NZL/ADM2/NZ-CIT.geojson",
+          "bytes": 20911,
+          "sha256": "06da21aa92dc78aa47ed78b8b0be3bf960a1feb74536880aa8cf26fe7e533e0d",
+          "features": 1,
+          "bbox": [
+            -176.893084,
+            -44.356218,
+            -176.154433,
+            -43.692913
+          ],
+          "geometry_types": {
+            "MultiPolygon": 1
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "NZ-CIT"
+        },
+        {
+          "path": "data/earth/NZL/ADM2/NZ-GIS.geojson",
+          "bytes": 25242,
+          "sha256": "bc9173bd84ed63e17d2a83a38d54dfcb19dea8c10f1e8d5fb2ffba0b21623802",
+          "features": 1,
+          "bbox": [
+            177.122171,
+            -38.972812,
+            178.576753,
+            -37.534436
+          ],
+          "geometry_types": {
+            "MultiPolygon": 1
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "NZ-GIS"
+        },
+        {
+          "path": "data/earth/NZL/ADM2/NZ-HKB.geojson",
+          "bytes": 55754,
+          "sha256": "37ea3dbafc248ab719634997910a5c85f1f369f98efb8d7b77544ecf9cb824c5",
+          "features": 4,
+          "bbox": [
+            176.093831,
+            -40.431111,
+            178.001674,
+            -38.583921
+          ],
+          "geometry_types": {
+            "MultiPolygon": 1,
+            "Polygon": 3
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "NZ-HKB"
+        },
+        {
+          "path": "data/earth/NZL/ADM2/NZ-MBH.geojson",
+          "bytes": 108161,
+          "sha256": "0fe5f006e26c404a38e4a437045f26722786cfbc3cf51e06aae0f5c49851a336",
+          "features": 1,
+          "bbox": [
+            172.71853,
+            -42.487745,
+            174.391983,
+            -40.663777
+          ],
+          "geometry_types": {
+            "MultiPolygon": 1
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "NZ-MBH"
+        },
+        {
+          "path": "data/earth/NZL/ADM2/NZ-MWT.geojson",
+          "bytes": 110989,
+          "sha256": "42c08b8d2af38f00ee32414849fa7e3d80b00cf6916a64593b83da2943aedf04",
+          "features": 7,
+          "bbox": [
+            174.7663,
+            -40.782402,
+            176.632958,
+            -38.550805
+          ],
+          "geometry_types": {
+            "Polygon": 7
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "NZ-MWT"
+        },
+        {
+          "path": "data/earth/NZL/ADM2/NZ-NLS.geojson",
+          "bytes": 7250,
+          "sha256": "f473810e4d43e28b34f0022f9ccab423354c39133bc441d136cc7e184c622ffb",
+          "features": 1,
+          "bbox": [
+            173.198887,
+            -41.39339,
+            173.598722,
+            -41.05112
+          ],
+          "geometry_types": {
+            "Polygon": 1
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "NZ-NLS"
+        },
+        {
+          "path": "data/earth/NZL/ADM2/NZ-NTL.geojson",
+          "bytes": 160496,
+          "sha256": "8147cf034e74a77852b7dc077eeca925e1c59d1ba48ba94147ab4b8be2dc683e",
+          "features": 3,
+          "bbox": [
+            172.635279,
+            -36.396343,
+            174.783576,
+            -34.39263
+          ],
+          "geometry_types": {
+            "MultiPolygon": 2,
+            "Polygon": 1
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "NZ-NTL"
+        },
+        {
+          "path": "data/earth/NZL/ADM2/NZ-OTA.geojson",
+          "bytes": 98516,
+          "sha256": "37fdcadb46958b468e5bbd89c73bf334ed78375c7185944c6272990b62b5a405",
+          "features": 4,
+          "bbox": [
+            168.116393,
+            -46.638124,
+            170.750745,
+            -43.955425
+          ],
+          "geometry_types": {
+            "Polygon": 4
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "NZ-OTA"
+        },
+        {
+          "path": "data/earth/NZL/ADM2/NZ-STL.geojson",
+          "bytes": 170123,
+          "sha256": "fa09a67689112fd91b5d51523128f834f9fe38e0ae69d67b9bd8da3b41aec0fe",
+          "features": 3,
+          "bbox": [
+            166.426303,
+            -47.289993,
+            169.279166,
+            -44.255121
+          ],
+          "geometry_types": {
+            "MultiPolygon": 2,
+            "Polygon": 1
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "NZ-STL"
+        },
+        {
+          "path": "data/earth/NZL/ADM2/NZ-TAS.geojson",
+          "bytes": 45241,
+          "sha256": "2634dff24b3199b319dc2b734208f542a1839bee8701682f41f360a053535f59",
+          "features": 1,
+          "bbox": [
+            172.050587,
+            -42.305574,
+            173.30415,
+            -40.498755
+          ],
+          "geometry_types": {
+            "MultiPolygon": 1
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "NZ-TAS"
+        },
+        {
+          "path": "data/earth/NZL/ADM2/NZ-TKI.geojson",
+          "bytes": 50817,
+          "sha256": "5bd41ee77ccf3a43b852107a275976815fd668fa452828cc0841cac3e451385e",
+          "features": 3,
+          "bbox": [
+            173.751585,
+            -39.86877,
+            175.069479,
+            -38.706648
+          ],
+          "geometry_types": {
+            "Polygon": 3
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "NZ-TKI"
+        },
+        {
+          "path": "data/earth/NZL/ADM2/NZ-WGN.geojson",
+          "bytes": 73747,
+          "sha256": "0f6d50529d80bf89a2c2d9c2e1b5318ede59b576e561e188f54832aa9a270a02",
+          "features": 8,
+          "bbox": [
+            174.613314,
+            -41.613549,
+            176.271483,
+            -40.672919
+          ],
+          "geometry_types": {
+            "MultiPolygon": 3,
+            "Polygon": 5
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "NZ-WGN"
+        },
+        {
+          "path": "data/earth/NZL/ADM2/NZ-WKO.geojson",
+          "bytes": 152105,
+          "sha256": "b786b7164484e1d02af1a2087ea0d209e897982fefde71943a35fea2db60cd81",
+          "features": 10,
+          "bbox": [
+            174.613411,
+            -39.300326,
+            176.697713,
+            -36.429044
+          ],
+          "geometry_types": {
+            "MultiPolygon": 3,
+            "Polygon": 7
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "NZ-WKO"
+        },
+        {
+          "path": "data/earth/NZL/ADM2/NZ-WTC.geojson",
+          "bytes": 98685,
+          "sha256": "821ee1e7c84da4259c8526100996ca65f17cf5c4c3a42878eea856adda151c3f",
+          "features": 3,
+          "bbox": [
+            168.05208,
+            -44.499026,
+            172.692082,
+            -40.774548
+          ],
+          "geometry_types": {
+            "MultiPolygon": 2,
+            "Polygon": 1
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "NZ-WTC"
+        }
+      ],
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-4.0",
+      "src_provider": "Stats NZ",
+      "src_year": "2021"
+    }
+  ]
+}

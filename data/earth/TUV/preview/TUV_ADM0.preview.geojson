@@ -1,0 +1,3 @@
+{"type":"FeatureCollection","bbox":[178.668,-8.5421,179.2175,-7.4636],"features":[
+{"type":"Feature","id":"TUV:ADM0:TUV","properties":{"shapeName":"Tuvalu","shapeISO":"TUV","shapeType":"ADM0"},"geometry":{"type":"MultiPolygon","coordinates":[[[[179.1913,-8.5421],[179.2175,-8.5206],[179.2041,-8.519],[179.1913,-8.5421]]],[[[178.6828,-7.4915],[178.6911,-7.4754],[178.668,-7.4636],[178.6828,-7.4915]]]]}}
+]}

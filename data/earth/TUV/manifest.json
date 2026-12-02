@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "TUV",
+  "iso_a2": "TV",
+  "m49_region": "Polynesia",
+  "name": {
+    "en": "Tuvalu",
+    "es": "Tuvalu"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "ok",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "public-domain"
+  },
+  "notes": "The islands, each with its local council (kaupule), are copyleft (ODbL); only the Natural Earth outline is published. geoBoundaries' ADM2 is below them, and its ADM3 is redistributed by direct permission, which is not a licence.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/TUV/TUV_ADM0.geojson",
+      "bytes": 1680,
+      "sha256": "c53e2f28de4405bc5eada24bacc348c4620352b25df74bd00c52d1fdb4115eba",
+      "features": 1,
+      "bbox": [
+        176.125255,
+        -9.420668,
+        179.906749,
+        -5.677504
+      ],
+      "geometry_types": {
+        "MultiPolygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/TUV/preview/TUV_ADM0.preview.geojson",
+      "preview_bytes": 405,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    }
+  ]
+}

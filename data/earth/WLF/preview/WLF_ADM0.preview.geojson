@@ -1,0 +1,3 @@
+{"type":"FeatureCollection","bbox":[-178.1469,-14.3194,-178.0467,-14.2436],"features":[
+{"type":"Feature","id":"WLF:ADM0:WLF","properties":{"shapeName":"Wallis and Futuna Islands","shapeISO":"WLF","shapeType":"ADM0"},"geometry":{"type":"Polygon","coordinates":[[[-178.1423,-14.2436],[-178.1469,-14.3102],[-178.0467,-14.3194],[-178.1423,-14.2436]]]}}
+]}

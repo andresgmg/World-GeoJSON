@@ -29,13 +29,13 @@ convenciones, porque
 
 | | |
 |---|---|
-| Territorios | 217 (América 55, Europa 51, África 60, Asia 51) |
-| Datasets | 423 |
-| Features | 95.793 |
+| Territorios | 243 (América 55, Europa 51, África 60, Asia 51, Oceanía 26) |
+| Datasets | 469 |
+| Features | 97.184 |
 | Cuerpos | 1 de 3 previstos |
 | Licencia de datos | Solo permisivas, registrada por dataset |
 
-Oceanía viene en el próximo release. Ver
+Todas las regiones M49 de la ONU están cubiertas. Ver
 [Hoja de ruta](roadmap.md).
 
 Los cuatro archivos heredados en la raíz del repositorio son anteriores a las

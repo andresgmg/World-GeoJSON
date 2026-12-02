@@ -6,6 +6,25 @@ datos según [Versionado y estabilidad](versioning.md).
 
 ## Sin publicar
 
+### Añadido — Oceanía
+
+- **26 territorios, 46 datasets, 1.391 features**, con lo que el
+  repositorio llega a 243 territorios, 469 datasets y 97.184 features: todas
+  las regiones M49 de la ONU. Seis territorios tienen ambos niveles; Niue y
+  Nauru solo el primero; seis nivel municipal sin ADM1 encima; doce solo el
+  contorno. La Isla de Navidad, las Islas Cocos (Keeling) y Tokelau no
+  publican nada.
+- Fiyi, Kiribati, Nueva Zelanda y las Islas Ultramarinas Menores de EE. UU.
+  cruzan el antimeridiano; el origen ya los entrega cortados en los 180°.
+- `name_fixes.json` repara diez nombres de Nueva Zelanda con doble
+  codificación (`Ōtorohanga`, `Kaipātiki`…).
+
+### Corregido — pipeline
+
+- `wgj build` ya no deja un directorio vacío para un territorio del que no
+  produjo nada (Tokelau), que `wgj manifest` convertía en un manifiesto
+  inválido.
+
 ### Añadido — Asia
 
 - **51 territorios, 106 datasets, 12.399 features**, con lo que el

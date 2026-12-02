@@ -4,10 +4,10 @@
     "earth"
   ],
   "totals": {
-    "countries": 217,
-    "datasets": 423,
-    "features": 95793,
-    "bytes": 336845791
+    "countries": 243,
+    "datasets": 469,
+    "features": 97184,
+    "bytes": 355479374
   },
   "countries": [
     {
@@ -3362,6 +3362,112 @@
     },
     {
       "body": "earth",
+      "iso_a3": "ASM",
+      "iso_a2": "AS",
+      "m49_region": "Polynesia",
+      "name": {
+        "en": "American Samoa",
+        "es": "Samoa Americana"
+      },
+      "status": "review",
+      "manifest": "data/earth/ASM/manifest.json",
+      "license": "public-domain",
+      "licenses": [
+        "public-domain"
+      ],
+      "levels": [
+        "ADM0",
+        "ADM3"
+      ],
+      "municipal_level": "ADM3",
+      "terms": {
+        "municipal": {
+          "en": "County",
+          "es": "Condado"
+        }
+      },
+      "crs": {
+        "authority": "OGC",
+        "code": "CRS84",
+        "epsg": 4326
+      },
+      "source": {
+        "name": "geoBoundaries (gbOpen)",
+        "url": "https://www.geoboundaries.org/",
+        "retrieved": "2026-12-02",
+        "license": "public-domain"
+      },
+      "notes": "An unincorporated territory of the United States. geoBoundaries has its counties (ADM3) only, published without an ADM1 above them.",
+      "datasets": [
+        {
+          "level": "ADM0",
+          "path": "data/earth/ASM/ASM_ADM0.geojson",
+          "bytes": 1819,
+          "sha256": "aca90a29c4707eb76f2530337ffb43afa72968fe536c109f99bbd25014f36e5c",
+          "features": 1,
+          "bbox": [
+            -171.086537,
+            -14.532892,
+            -168.160471,
+            -11.051365
+          ],
+          "geometry_types": {
+            "MultiPolygon": 1
+          },
+          "properties": [
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType"
+          ],
+          "preview": "data/earth/ASM/preview/ASM_ADM0.preview.geojson",
+          "preview_bytes": 359,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "public-domain",
+          "src_provider": "Natural Earth"
+        },
+        {
+          "level": "ADM3",
+          "path": "data/earth/ASM/ASM_ADM3.geojson",
+          "bytes": 21703,
+          "sha256": "dc66f37e82870588cda633298b14f9293e486e54cf8aacb85c8578ae0243fb2f",
+          "features": 16,
+          "bbox": [
+            -171.089874,
+            -14.547906,
+            -168.1433,
+            -11.046934
+          ],
+          "geometry_types": {
+            "MultiPolygon": 4,
+            "Polygon": 12
+          },
+          "properties": [
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "preview": "data/earth/ASM/preview/ASM_ADM3.preview.geojson",
+          "preview_bytes": 5017,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "public-domain",
+          "src_provider": "United States Census Bureau, MAF/TIGER",
+          "src_year": "2021"
+        }
+      ]
+    },
+    {
+      "body": "earth",
       "iso_a3": "ATF",
       "iso_a2": "TF",
       "m49_region": "Eastern Africa",
@@ -3526,6 +3632,403 @@
           "license": "public-domain",
           "src_provider": "geoBoundaries, Wikimedia",
           "src_year": "2009"
+        }
+      ]
+    },
+    {
+      "body": "earth",
+      "iso_a3": "AUS",
+      "iso_a2": "AU",
+      "m49_region": "Australia and New Zealand",
+      "name": {
+        "en": "Australia",
+        "es": "Australia"
+      },
+      "status": "review",
+      "manifest": "data/earth/AUS/manifest.json",
+      "license": "mixed",
+      "licenses": [
+        "CC-BY-4.0",
+        "public-domain"
+      ],
+      "levels": [
+        "ADM0",
+        "ADM1",
+        "ADM2"
+      ],
+      "municipal_level": "ADM2",
+      "terms": {
+        "adm1": {
+          "en": "State or territory",
+          "es": "Estado o territorio"
+        },
+        "municipal": {
+          "en": "Local government area",
+          "es": "Área de gobierno local"
+        }
+      },
+      "crs": {
+        "authority": "OGC",
+        "code": "CRS84",
+        "epsg": 4326
+      },
+      "source": {
+        "name": "geoBoundaries (gbOpen)",
+        "url": "https://www.geoboundaries.org/",
+        "retrieved": "2026-12-02",
+        "license": "mixed",
+        "licenses": [
+          "CC-BY-4.0",
+          "public-domain"
+        ]
+      },
+      "notes": "Christmas Island, the Cocos (Keeling) Islands, Norfolk Island and Heard Island and McDonald Islands are territories of their own (CXR, CCK, NFK, HMD). Natural Earth draws the Coral Sea Islands and Ashmore and Cartier Islands as units of their own; they are not published.",
+      "datasets": [
+        {
+          "level": "ADM0",
+          "path": "data/earth/AUS/AUS_ADM0.geojson",
+          "bytes": 324224,
+          "sha256": "1b6938618c62e0f6292a0fe9735830b9be5f6765ff9b8cd82a04343e3ef64b63",
+          "features": 1,
+          "bbox": [
+            112.919444,
+            -54.750421,
+            159.106456,
+            -9.240167
+          ],
+          "geometry_types": {
+            "MultiPolygon": 1
+          },
+          "properties": [
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType"
+          ],
+          "preview": "data/earth/AUS/preview/AUS_ADM0.preview.geojson",
+          "preview_bytes": 14107,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "public-domain",
+          "src_provider": "Natural Earth"
+        },
+        {
+          "level": "ADM1",
+          "path": "data/earth/AUS/AUS_ADM1.geojson",
+          "bytes": 3117286,
+          "sha256": "f0cdccb199bbdddbbc01c3a0c9fdf1020203052692935a14d86680bd00359a24",
+          "features": 9,
+          "bbox": [
+            96.816958,
+            -43.740365,
+            167.996855,
+            -9.219923
+          ],
+          "geometry_types": {
+            "MultiPolygon": 8,
+            "Polygon": 1
+          },
+          "properties": [
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "preview": "data/earth/AUS/preview/AUS_ADM1.preview.geojson",
+          "preview_bytes": 135407,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "CC-BY-4.0",
+          "src_provider": "Australian Bureau of Statistics",
+          "src_year": "2021"
+        },
+        {
+          "level": "ADM2",
+          "path": "data/earth/AUS/AUS_ADM2.geojson",
+          "bytes": 7701950,
+          "sha256": "51b796b02eb05248a6a62026fe28f9115a8aa5d4acbde982f366cfb2d5a96e5e",
+          "features": 547,
+          "bbox": [
+            96.816958,
+            -43.740365,
+            167.996855,
+            -9.219923
+          ],
+          "geometry_types": {
+            "MultiPolygon": 111,
+            "Polygon": 436
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "preview": "data/earth/AUS/preview/AUS_ADM2.preview.geojson",
+          "preview_bytes": 527466,
+          "split_by": "ADM1",
+          "parts": [
+            {
+              "path": "data/earth/AUS/ADM2/AU-ACT.geojson",
+              "bytes": 14015,
+              "sha256": "9aa7a69e2c362823c3706d577d520c8f6739d61543e745d843858f9ce12c2a8b",
+              "features": 1,
+              "bbox": [
+                148.762796,
+                -35.920517,
+                149.399293,
+                -35.124403
+              ],
+              "geometry_types": {
+                "Polygon": 1
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "AU-ACT"
+            },
+            {
+              "path": "data/earth/AUS/ADM2/AU-NSW.geojson",
+              "bytes": 1962857,
+              "sha256": "22257862b5fff1503f02fb17c4fc8ab5ededaefab32da66c5ded1b3541af8d76",
+              "features": 129,
+              "bbox": [
+                140.999272,
+                -37.505147,
+                159.10543,
+                -28.156879
+              ],
+              "geometry_types": {
+                "MultiPolygon": 14,
+                "Polygon": 115
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "AU-NSW"
+            },
+            {
+              "path": "data/earth/AUS/ADM2/AU-NT.geojson",
+              "bytes": 590167,
+              "sha256": "27c129885b57aa7d4564d1e05518a62f476721ee0dc2117e43de33b0381b0d85",
+              "features": 19,
+              "bbox": [
+                129.000448,
+                -25.998599,
+                137.999061,
+                -10.906486
+              ],
+              "geometry_types": {
+                "MultiPolygon": 9,
+                "Polygon": 10
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "AU-NT"
+            },
+            {
+              "path": "data/earth/AUS/ADM2/AU-QLD.geojson",
+              "bytes": 1821610,
+              "sha256": "215a938ba04d36da800e891c9dbdde9cf563edb8a053c1e3af68da421c3c8080",
+              "features": 78,
+              "bbox": [
+                137.994654,
+                -29.179223,
+                153.552177,
+                -9.219923
+              ],
+              "geometry_types": {
+                "MultiPolygon": 30,
+                "Polygon": 48
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "AU-QLD"
+            },
+            {
+              "path": "data/earth/AUS/ADM2/AU-SA.geojson",
+              "bytes": 492324,
+              "sha256": "d416d2301aa19385bab62b180aac88684757b659227c628a35dc13d614feef50",
+              "features": 71,
+              "bbox": [
+                129.001847,
+                -38.060029,
+                141.002963,
+                -25.996378
+              ],
+              "geometry_types": {
+                "MultiPolygon": 13,
+                "Polygon": 58
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "AU-SA"
+            },
+            {
+              "path": "data/earth/AUS/ADM2/AU-TAS.geojson",
+              "bytes": 452170,
+              "sha256": "ab9c8cba6b30e713b8e8e217702504f4dc4425d8fd7c8419c577ff51f721a4a6",
+              "features": 29,
+              "bbox": [
+                143.819111,
+                -43.740365,
+                148.481874,
+                -39.20649
+              ],
+              "geometry_types": {
+                "MultiPolygon": 16,
+                "Polygon": 13
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "AU-TAS"
+            },
+            {
+              "path": "data/earth/AUS/ADM2/AU-VIC.geojson",
+              "bytes": 805477,
+              "sha256": "60f51171fd0d6351c09fc21f8640a3ac3822b5b3036a830ab5438b97a7c36062",
+              "features": 80,
+              "bbox": [
+                140.961866,
+                -39.15838,
+                149.976198,
+                -33.980636
+              ],
+              "geometry_types": {
+                "MultiPolygon": 4,
+                "Polygon": 76
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "AU-VIC"
+            },
+            {
+              "path": "data/earth/AUS/ADM2/AU-WA.geojson",
+              "bytes": 1550215,
+              "sha256": "f04880ff84acc68a1064ee091de13a229b3ceb02b27afa16da0f147732866d2c",
+              "features": 137,
+              "bbox": [
+                112.921135,
+                -35.191079,
+                129.001928,
+                -13.688774
+              ],
+              "geometry_types": {
+                "MultiPolygon": 23,
+                "Polygon": 114
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "AU-WA"
+            },
+            {
+              "path": "data/earth/AUS/ADM2/other-territories.geojson",
+              "bytes": 13872,
+              "sha256": "c2593d519e74be10c1d65c1b8bd8c94bc80f9dcf84563bfdacffa8c0946bd4dc",
+              "features": 3,
+              "bbox": [
+                96.816958,
+                -35.200843,
+                167.996855,
+                -10.412343
+              ],
+              "geometry_types": {
+                "MultiPolygon": 2,
+                "Polygon": 1
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "other-territories"
+            }
+          ],
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "CC-BY-4.0",
+          "src_provider": "Australian Bureau of Statistics",
+          "src_year": "2022"
         }
       ]
     },
@@ -13725,6 +14228,70 @@
     },
     {
       "body": "earth",
+      "iso_a3": "COK",
+      "iso_a2": "CK",
+      "m49_region": "Polynesia",
+      "name": {
+        "en": "Cook Islands",
+        "es": "Islas Cook"
+      },
+      "status": "ok",
+      "manifest": "data/earth/COK/manifest.json",
+      "license": "public-domain",
+      "licenses": [
+        "public-domain"
+      ],
+      "levels": [
+        "ADM0"
+      ],
+      "municipal_level": null,
+      "crs": {
+        "authority": "OGC",
+        "code": "CRS84",
+        "epsg": 4326
+      },
+      "source": {
+        "name": "geoBoundaries (gbOpen)",
+        "url": "https://www.geoboundaries.org/",
+        "retrieved": "2026-12-02",
+        "license": "public-domain"
+      },
+      "notes": "Self-governing in free association with New Zealand; geoBoundaries publishes ADM0 only.",
+      "datasets": [
+        {
+          "level": "ADM0",
+          "path": "data/earth/COK/COK_ADM0.geojson",
+          "bytes": 3564,
+          "sha256": "31aeb2cfc04d06d34da9fac80d0884f3239f31dbd4eea4b5157d82887fb9465b",
+          "features": 1,
+          "bbox": [
+            -165.824534,
+            -21.938897,
+            -157.312815,
+            -8.94671
+          ],
+          "geometry_types": {
+            "MultiPolygon": 1
+          },
+          "properties": [
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType"
+          ],
+          "preview": "data/earth/COK/preview/COK_ADM0.preview.geojson",
+          "preview_bytes": 476,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "public-domain",
+          "src_provider": "Natural Earth"
+        }
+      ]
+    },
+    {
+      "body": "earth",
       "iso_a3": "COL",
       "iso_a2": "CO",
       "m49_region": "South America",
@@ -18853,6 +19420,293 @@
     },
     {
       "body": "earth",
+      "iso_a3": "FJI",
+      "iso_a2": "FJ",
+      "m49_region": "Melanesia",
+      "name": {
+        "en": "Fiji",
+        "es": "Fiyi"
+      },
+      "status": "review",
+      "manifest": "data/earth/FJI/manifest.json",
+      "license": "mixed",
+      "licenses": [
+        "CC-BY-2.5",
+        "CC-BY-4.0",
+        "public-domain"
+      ],
+      "levels": [
+        "ADM0",
+        "ADM1",
+        "ADM2"
+      ],
+      "municipal_level": "ADM2",
+      "terms": {
+        "adm1": {
+          "en": "Division",
+          "es": "División"
+        },
+        "municipal": {
+          "en": "Province",
+          "es": "Provincia"
+        }
+      },
+      "crs": {
+        "authority": "OGC",
+        "code": "CRS84",
+        "epsg": 4326
+      },
+      "source": {
+        "name": "geoBoundaries (gbOpen)",
+        "url": "https://www.geoboundaries.org/",
+        "retrieved": "2026-12-02",
+        "license": "mixed",
+        "licenses": [
+          "CC-BY-2.5",
+          "CC-BY-4.0",
+          "public-domain"
+        ]
+      },
+      "notes": "The fourteen provinces and the dependency of Rotuma. The tikina (ADM3) are copyleft (ODbL). The outline crosses the antimeridian and is cut at 180°.",
+      "datasets": [
+        {
+          "level": "ADM0",
+          "path": "data/earth/FJI/FJI_ADM0.geojson",
+          "bytes": 35332,
+          "sha256": "b756adc5e14f0cd252e7a6ca5ae6d2c3fac8049d57a3dbae753f94723b8b0612",
+          "features": 1,
+          "bbox": [
+            -180.0,
+            -21.711114,
+            180.0,
+            -12.475274
+          ],
+          "geometry_types": {
+            "MultiPolygon": 1
+          },
+          "properties": [
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType"
+          ],
+          "preview": "data/earth/FJI/preview/FJI_ADM0.preview.geojson",
+          "preview_bytes": 1759,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "public-domain",
+          "src_provider": "Natural Earth"
+        },
+        {
+          "level": "ADM1",
+          "path": "data/earth/FJI/FJI_ADM1.geojson",
+          "bytes": 21592,
+          "sha256": "f741cd2f38bdcba259cb5f693dbc3b159b506ff9dc72369ce3a4e1cf83ec3fdd",
+          "features": 4,
+          "bbox": [
+            -180.0,
+            -19.199521,
+            180.0,
+            -16.112794
+          ],
+          "geometry_types": {
+            "MultiPolygon": 4
+          },
+          "properties": [
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "preview": "data/earth/FJI/preview/FJI_ADM1.preview.geojson",
+          "preview_bytes": 1809,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "CC-BY-2.5",
+          "src_provider": "geoBoundaries, Wikimedia Commons",
+          "src_year": "2006"
+        },
+        {
+          "level": "ADM2",
+          "path": "data/earth/FJI/FJI_ADM2.geojson",
+          "bytes": 249323,
+          "sha256": "281f12aa94f9266d21422193de680702f13c45f4fc2eb7414b69a1c0d86d3563",
+          "features": 15,
+          "bbox": [
+            -180.0,
+            -20.672307,
+            180.0,
+            -12.479785
+          ],
+          "geometry_types": {
+            "MultiPolygon": 11,
+            "Polygon": 4
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "preview": "data/earth/FJI/preview/FJI_ADM2.preview.geojson",
+          "preview_bytes": 14574,
+          "split_by": "ADM1",
+          "parts": [
+            {
+              "path": "data/earth/FJI/ADM2/FJ-C.geojson",
+              "bytes": 55261,
+              "sha256": "cea04f156648fd997a4a0eff5d0eec3f8bf7e7a98927ffa78d3cf034c68a88c7",
+              "features": 5,
+              "bbox": [
+                177.766874,
+                -18.435967,
+                178.712772,
+                -17.55222
+              ],
+              "geometry_types": {
+                "MultiPolygon": 3,
+                "Polygon": 2
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "FJ-C"
+            },
+            {
+              "path": "data/earth/FJI/ADM2/FJ-E.geojson",
+              "bytes": 59150,
+              "sha256": "ff00fb2c2c6598a29b870f8258a87ca4922f2c7064295ad3b89efba9f5e4c5a1",
+              "features": 3,
+              "bbox": [
+                -179.886867,
+                -20.672307,
+                179.953455,
+                -16.745878
+              ],
+              "geometry_types": {
+                "MultiPolygon": 3
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "FJ-E"
+            },
+            {
+              "path": "data/earth/FJI/ADM2/FJ-N.geojson",
+              "bytes": 71370,
+              "sha256": "c9cc1711c7c6fb2fc6c0eee5bf6f0f93ae990f42ceeca7e7fb64c25740ddb314",
+              "features": 3,
+              "bbox": [
+                -180.0,
+                -17.269619,
+                180.0,
+                -15.708562
+              ],
+              "geometry_types": {
+                "MultiPolygon": 3
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "FJ-N"
+            },
+            {
+              "path": "data/earth/FJI/ADM2/FJ-W.geojson",
+              "bytes": 61504,
+              "sha256": "14510073b18430dde0eb70c77f3a6ae81f5315112ea38a144a14574403e802e7",
+              "features": 3,
+              "bbox": [
+                176.871395,
+                -18.601425,
+                178.452707,
+                -16.646127
+              ],
+              "geometry_types": {
+                "MultiPolygon": 2,
+                "Polygon": 1
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "FJ-W"
+            },
+            {
+              "path": "data/earth/FJI/ADM2/unassigned.geojson",
+              "bytes": 2418,
+              "sha256": "ab7d5d39123fe951db1559b8790eb29d7f186286bbd2c0b0292de66a98c48231",
+              "features": 1,
+              "bbox": [
+                177.005951,
+                -12.524561,
+                177.140015,
+                -12.479785
+              ],
+              "geometry_types": {
+                "Polygon": 1
+              },
+              "properties": [
+                "adm1ISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "unassigned"
+            }
+          ],
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "CC-BY-4.0",
+          "src_provider": "pacificdata.org",
+          "src_year": "2020",
+          "unassigned": 1
+        }
+      ]
+    },
+    {
+      "body": "earth",
       "iso_a3": "FLK",
       "iso_a2": "FK",
       "m49_region": "South America",
@@ -19506,6 +20360,292 @@
           },
           "license": "public-domain",
           "src_provider": "Natural Earth"
+        }
+      ]
+    },
+    {
+      "body": "earth",
+      "iso_a3": "FSM",
+      "iso_a2": "FM",
+      "m49_region": "Micronesia",
+      "name": {
+        "en": "Micronesia",
+        "es": "Micronesia"
+      },
+      "status": "review",
+      "manifest": "data/earth/FSM/manifest.json",
+      "license": "mixed",
+      "licenses": [
+        "CC-BY-3.0-IGO",
+        "public-domain"
+      ],
+      "levels": [
+        "ADM0",
+        "ADM1",
+        "ADM2"
+      ],
+      "municipal_level": "ADM2",
+      "terms": {
+        "adm1": {
+          "en": "State",
+          "es": "Estado"
+        },
+        "municipal": {
+          "en": "Municipality",
+          "es": "Municipio"
+        }
+      },
+      "crs": {
+        "authority": "OGC",
+        "code": "CRS84",
+        "epsg": 4326
+      },
+      "source": {
+        "name": "geoBoundaries (gbOpen)",
+        "url": "https://www.geoboundaries.org/",
+        "retrieved": "2026-12-02",
+        "license": "mixed",
+        "licenses": [
+          "CC-BY-3.0-IGO",
+          "public-domain"
+        ]
+      },
+      "datasets": [
+        {
+          "level": "ADM0",
+          "path": "data/earth/FSM/FSM_ADM0.geojson",
+          "bytes": 5815,
+          "sha256": "15a2bbe039620a9fa3b65e458a0b592650d54c878f57453aa8d53042d87c24b4",
+          "features": 1,
+          "bbox": [
+            138.063813,
+            0.918158,
+            163.04656,
+            9.77558
+          ],
+          "geometry_types": {
+            "MultiPolygon": 1
+          },
+          "properties": [
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType"
+          ],
+          "preview": "data/earth/FSM/preview/FSM_ADM0.preview.geojson",
+          "preview_bytes": 602,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "public-domain",
+          "src_provider": "Natural Earth"
+        },
+        {
+          "level": "ADM1",
+          "path": "data/earth/FSM/FSM_ADM1.geojson",
+          "bytes": 43254,
+          "sha256": "38941d958e7a7631e40d7c917379fa11838754ff991b52ba44c44dae516b07fe",
+          "features": 4,
+          "bbox": [
+            137.48608,
+            1.032167,
+            163.035443,
+            10.090335
+          ],
+          "geometry_types": {
+            "MultiPolygon": 4
+          },
+          "properties": [
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "preview": "data/earth/FSM/preview/FSM_ADM1.preview.geojson",
+          "preview_bytes": 2631,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "CC-BY-3.0-IGO",
+          "src_provider": "OCHA ROP, Federated States of Micronesia Division of Statistics, 2010 Census of Population and Housing and Secretariat of the Pacific Community, Statistics for Development Division",
+          "src_year": "2019"
+        },
+        {
+          "level": "ADM2",
+          "path": "data/earth/FSM/FSM_ADM2.geojson",
+          "bytes": 75191,
+          "sha256": "09bf5206fe19aa3195c41fd8573a1628c5105f8ccce93d0a03f8307e0d3385fb",
+          "features": 75,
+          "bbox": [
+            137.48608,
+            1.032167,
+            163.03544,
+            10.090335
+          ],
+          "geometry_types": {
+            "MultiPolygon": 18,
+            "Polygon": 57
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "preview": "data/earth/FSM/preview/FSM_ADM2.preview.geojson",
+          "preview_bytes": 21182,
+          "split_by": "ADM1",
+          "parts": [
+            {
+              "path": "data/earth/FSM/ADM2/FM-KSA.geojson",
+              "bytes": 6994,
+              "sha256": "86bc32e4472ad8a319db16e614a2b60ba0c075521a264871d86e82926f9ca88e",
+              "features": 4,
+              "bbox": [
+                162.900765,
+                5.258925,
+                163.03544,
+                5.369995
+              ],
+              "geometry_types": {
+                "MultiPolygon": 1,
+                "Polygon": 3
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "FM-KSA"
+            },
+            {
+              "path": "data/earth/FSM/ADM2/FM-PNI.geojson",
+              "bytes": 21636,
+              "sha256": "de6c9cb5e38eeb3e0b6bd70a69cf055a44a4820574434076d45b29bb055e258c",
+              "features": 11,
+              "bbox": [
+                154.79492,
+                1.032167,
+                160.715443,
+                7.623431
+              ],
+              "geometry_types": {
+                "MultiPolygon": 9,
+                "Polygon": 2
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "FM-PNI"
+            },
+            {
+              "path": "data/earth/FSM/ADM2/FM-TRK.geojson",
+              "bytes": 27810,
+              "sha256": "3aac94f3bff259f93f6a6bce80ab5544b9624612afeff841e6154f352ce8ef0f",
+              "features": 40,
+              "bbox": [
+                149.193075,
+                5.28309,
+                153.822393,
+                8.985965
+              ],
+              "geometry_types": {
+                "MultiPolygon": 5,
+                "Polygon": 35
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "FM-TRK"
+            },
+            {
+              "path": "data/earth/FSM/ADM2/FM-YAP.geojson",
+              "bytes": 18677,
+              "sha256": "d078c05df628cab05ec30902256c55ebf0fe8cdc633432f3efd8aacbe642934b",
+              "features": 19,
+              "bbox": [
+                137.48608,
+                7.238724,
+                147.040178,
+                10.090335
+              ],
+              "geometry_types": {
+                "MultiPolygon": 3,
+                "Polygon": 16
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "FM-YAP"
+            },
+            {
+              "path": "data/earth/FSM/ADM2/unassigned.geojson",
+              "bytes": 436,
+              "sha256": "ec9dce340f6ee5966840be2b5ca6c339926ab76d98e297ef6307dc34582249ac",
+              "features": 1,
+              "bbox": [
+                143.074848,
+                6.681759,
+                143.078388,
+                6.684021
+              ],
+              "geometry_types": {
+                "Polygon": 1
+              },
+              "properties": [
+                "adm1ISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "unassigned"
+            }
+          ],
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "CC-BY-3.0-IGO",
+          "src_provider": "OCHA ROP, Federated States of Micronesia Division of Statistics, 2010 Census of Population and Housing and Secretariat of the Pacific Community, Statistics for Development Division",
+          "src_year": "2019",
+          "unassigned": 1
         }
       ]
     },
@@ -22284,6 +23424,112 @@
     },
     {
       "body": "earth",
+      "iso_a3": "GUM",
+      "iso_a2": "GU",
+      "m49_region": "Micronesia",
+      "name": {
+        "en": "Guam",
+        "es": "Guam"
+      },
+      "status": "ok",
+      "manifest": "data/earth/GUM/manifest.json",
+      "license": "public-domain",
+      "licenses": [
+        "public-domain"
+      ],
+      "levels": [
+        "ADM0",
+        "ADM2"
+      ],
+      "municipal_level": "ADM2",
+      "terms": {
+        "municipal": {
+          "en": "Village",
+          "es": "Aldea"
+        }
+      },
+      "crs": {
+        "authority": "OGC",
+        "code": "CRS84",
+        "epsg": 4326
+      },
+      "source": {
+        "name": "geoBoundaries (gbOpen)",
+        "url": "https://www.geoboundaries.org/",
+        "retrieved": "2026-12-02",
+        "license": "public-domain"
+      },
+      "notes": "An unincorporated territory of the United States, with no first level: geoBoundaries' ADM2 holds its 19 villages.",
+      "datasets": [
+        {
+          "level": "ADM0",
+          "path": "data/earth/GUM/GUM_ADM0.geojson",
+          "bytes": 1385,
+          "sha256": "77da74d033fde7d09459380bcf3e32da43a35e2600bf0c69665b70f60c0d13eb",
+          "features": 1,
+          "bbox": [
+            144.624197,
+            13.241034,
+            144.952159,
+            13.65412
+          ],
+          "geometry_types": {
+            "Polygon": 1
+          },
+          "properties": [
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType"
+          ],
+          "preview": "data/earth/GUM/preview/GUM_ADM0.preview.geojson",
+          "preview_bytes": 336,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "public-domain",
+          "src_provider": "Natural Earth"
+        },
+        {
+          "level": "ADM2",
+          "path": "data/earth/GUM/GUM_ADM2.geojson",
+          "bytes": 24012,
+          "sha256": "c2a4b36f3e0533dc0218ca201cadf2bc97e35bd7e7b17616359c102e6297a1a7",
+          "features": 19,
+          "bbox": [
+            144.618068,
+            13.234189,
+            144.956622,
+            13.654383
+          ],
+          "geometry_types": {
+            "MultiPolygon": 1,
+            "Polygon": 18
+          },
+          "properties": [
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "preview": "data/earth/GUM/preview/GUM_ADM2.preview.geojson",
+          "preview_bytes": 5918,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "public-domain",
+          "src_provider": "United States Census Bureau, MAF/TIGER",
+          "src_year": "2021"
+        }
+      ]
+    },
+    {
+      "body": "earth",
       "iso_a3": "GUY",
       "iso_a2": "GY",
       "m49_region": "South America",
@@ -22447,6 +23693,70 @@
           ],
           "preview": "data/earth/HKG/preview/HKG_ADM0.preview.geojson",
           "preview_bytes": 732,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "public-domain",
+          "src_provider": "Natural Earth"
+        }
+      ]
+    },
+    {
+      "body": "earth",
+      "iso_a3": "HMD",
+      "iso_a2": "HM",
+      "m49_region": "Australia and New Zealand",
+      "name": {
+        "en": "Heard Island and McDonald Islands",
+        "es": "Islas Heard y McDonald"
+      },
+      "status": "ok",
+      "manifest": "data/earth/HMD/manifest.json",
+      "license": "public-domain",
+      "licenses": [
+        "public-domain"
+      ],
+      "levels": [
+        "ADM0"
+      ],
+      "municipal_level": null,
+      "crs": {
+        "authority": "OGC",
+        "code": "CRS84",
+        "epsg": 4326
+      },
+      "source": {
+        "name": "Natural Earth 10m Admin 0",
+        "url": "https://www.naturalearthdata.com/",
+        "retrieved": "2026-12-02",
+        "license": "public-domain"
+      },
+      "notes": "An uninhabited Australian external territory; geoBoundaries has no dataset for it.",
+      "datasets": [
+        {
+          "level": "ADM0",
+          "path": "data/earth/HMD/HMD_ADM0.geojson",
+          "bytes": 1520,
+          "sha256": "cc3c9e4d4af142494c2ce7a5ffed0fe22488a62a4745128c8efeda2ed0b16401",
+          "features": 1,
+          "bbox": [
+            73.236013,
+            -53.19256,
+            73.812185,
+            -52.961602
+          ],
+          "geometry_types": {
+            "Polygon": 1
+          },
+          "properties": [
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType"
+          ],
+          "preview": "data/earth/HMD/preview/HMD_ADM0.preview.geojson",
+          "preview_bytes": 363,
           "simplification": {
             "method": "visvalingam",
             "tolerance_m": 100
@@ -25925,6 +27235,80 @@
           "license": "CC-BY-4.0",
           "src_provider": "Open Development Mekong, Open Development Cambodia",
           "src_year": "2014"
+        }
+      ]
+    },
+    {
+      "body": "earth",
+      "iso_a3": "KIR",
+      "iso_a2": "KI",
+      "m49_region": "Micronesia",
+      "name": {
+        "en": "Kiribati",
+        "es": "Kiribati"
+      },
+      "status": "ok",
+      "manifest": "data/earth/KIR/manifest.json",
+      "license": "public-domain",
+      "licenses": [
+        "public-domain"
+      ],
+      "levels": [
+        "ADM0"
+      ],
+      "municipal_level": "ADM2",
+      "terms": {
+        "adm1": {
+          "en": "Island group",
+          "es": "Grupo de islas"
+        },
+        "municipal": {
+          "en": "Island council",
+          "es": "Consejo insular"
+        }
+      },
+      "crs": {
+        "authority": "OGC",
+        "code": "CRS84",
+        "epsg": 4326
+      },
+      "source": {
+        "name": "geoBoundaries (gbOpen)",
+        "url": "https://www.geoboundaries.org/",
+        "retrieved": "2026-12-02",
+        "license": "public-domain"
+      },
+      "notes": "geoBoundaries' subdivisions for Kiribati are copyleft (ODbL); only the Natural Earth outline is published. The outline crosses the antimeridian and is cut at 180°.",
+      "datasets": [
+        {
+          "level": "ADM0",
+          "path": "data/earth/KIR/KIR_ADM0.geojson",
+          "bytes": 15520,
+          "sha256": "b40eed06a8e9ee4767ece8f17eef900f864c3d9fb05949f0d4e67c5a47825042",
+          "features": 1,
+          "bbox": [
+            -174.543406,
+            -11.461114,
+            176.850922,
+            4.72309
+          ],
+          "geometry_types": {
+            "MultiPolygon": 1
+          },
+          "properties": [
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType"
+          ],
+          "preview": "data/earth/KIR/preview/KIR_ADM0.preview.geojson",
+          "preview_bytes": 967,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "public-domain",
+          "src_provider": "Natural Earth"
         }
       ]
     },
@@ -30145,6 +31529,76 @@
     },
     {
       "body": "earth",
+      "iso_a3": "MHL",
+      "iso_a2": "MH",
+      "m49_region": "Micronesia",
+      "name": {
+        "en": "Marshall Islands",
+        "es": "Islas Marshall"
+      },
+      "status": "ok",
+      "manifest": "data/earth/MHL/manifest.json",
+      "license": "public-domain",
+      "licenses": [
+        "public-domain"
+      ],
+      "levels": [
+        "ADM0"
+      ],
+      "municipal_level": "ADM1",
+      "terms": {
+        "adm1": {
+          "en": "Municipality",
+          "es": "Municipio"
+        }
+      },
+      "crs": {
+        "authority": "OGC",
+        "code": "CRS84",
+        "epsg": 4326
+      },
+      "source": {
+        "name": "geoBoundaries (gbOpen)",
+        "url": "https://www.geoboundaries.org/",
+        "retrieved": "2026-12-02",
+        "license": "public-domain"
+      },
+      "notes": "geoBoundaries' municipalities are copyleft (ODbL); only the Natural Earth outline is published.",
+      "datasets": [
+        {
+          "level": "ADM0",
+          "path": "data/earth/MHL/MHL_ADM0.geojson",
+          "bytes": 4765,
+          "sha256": "e486983aada468db8b257946a5073ead1bd463629fa1e84c633cd6868ff0e7e5",
+          "features": 1,
+          "bbox": [
+            165.282237,
+            4.573798,
+            172.029796,
+            14.6105
+          ],
+          "geometry_types": {
+            "MultiPolygon": 1
+          },
+          "properties": [
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType"
+          ],
+          "preview": "data/earth/MHL/preview/MHL_ADM0.preview.geojson",
+          "preview_bytes": 516,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "public-domain",
+          "src_provider": "Natural Earth"
+        }
+      ]
+    },
+    {
+      "body": "earth",
       "iso_a3": "MKD",
       "iso_a2": "MK",
       "m49_region": "Southern Europe",
@@ -31716,6 +33170,112 @@
     },
     {
       "body": "earth",
+      "iso_a3": "MNP",
+      "iso_a2": "MP",
+      "m49_region": "Micronesia",
+      "name": {
+        "en": "Northern Mariana Islands",
+        "es": "Islas Marianas del Norte"
+      },
+      "status": "ok",
+      "manifest": "data/earth/MNP/manifest.json",
+      "license": "public-domain",
+      "licenses": [
+        "public-domain"
+      ],
+      "levels": [
+        "ADM0",
+        "ADM2"
+      ],
+      "municipal_level": "ADM2",
+      "terms": {
+        "municipal": {
+          "en": "Municipality",
+          "es": "Municipio"
+        }
+      },
+      "crs": {
+        "authority": "OGC",
+        "code": "CRS84",
+        "epsg": 4326
+      },
+      "source": {
+        "name": "geoBoundaries (gbOpen)",
+        "url": "https://www.geoboundaries.org/",
+        "retrieved": "2026-12-02",
+        "license": "public-domain"
+      },
+      "notes": "A commonwealth of the United States, with no first level: geoBoundaries' ADM2 holds its four municipalities.",
+      "datasets": [
+        {
+          "level": "ADM0",
+          "path": "data/earth/MNP/MNP_ADM0.geojson",
+          "bytes": 4507,
+          "sha256": "cc91fccea0b3e17d285a833496d324949be5c056b8926abbaecc905745c99927",
+          "features": 1,
+          "bbox": [
+            144.90211,
+            14.110663,
+            145.868907,
+            20.555406
+          ],
+          "geometry_types": {
+            "MultiPolygon": 1
+          },
+          "properties": [
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType"
+          ],
+          "preview": "data/earth/MNP/preview/MNP_ADM0.preview.geojson",
+          "preview_bytes": 543,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "public-domain",
+          "src_provider": "Natural Earth"
+        },
+        {
+          "level": "ADM2",
+          "path": "data/earth/MNP/MNP_ADM2.geojson",
+          "bytes": 17309,
+          "sha256": "8cbf21a09c3ca3a2c43eb381e61b95135224de94e3d91b136265a4470deb6e2c",
+          "features": 4,
+          "bbox": [
+            144.886331,
+            14.110571,
+            146.064525,
+            20.553802
+          ],
+          "geometry_types": {
+            "MultiPolygon": 2,
+            "Polygon": 2
+          },
+          "properties": [
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "preview": "data/earth/MNP/preview/MNP_ADM2.preview.geojson",
+          "preview_bytes": 1602,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "public-domain",
+          "src_provider": "United States Census Bureau, MAF/TIGER",
+          "src_year": "2021"
+        }
+      ]
+    },
+    {
+      "body": "earth",
       "iso_a3": "MOZ",
       "iso_a2": "MZ",
       "m49_region": "Eastern Africa",
@@ -32559,6 +34119,70 @@
     },
     {
       "body": "earth",
+      "iso_a3": "NCL",
+      "iso_a2": "NC",
+      "m49_region": "Melanesia",
+      "name": {
+        "en": "New Caledonia",
+        "es": "Nueva Caledonia"
+      },
+      "status": "ok",
+      "manifest": "data/earth/NCL/manifest.json",
+      "license": "public-domain",
+      "licenses": [
+        "public-domain"
+      ],
+      "levels": [
+        "ADM0"
+      ],
+      "municipal_level": null,
+      "crs": {
+        "authority": "OGC",
+        "code": "CRS84",
+        "epsg": 4326
+      },
+      "source": {
+        "name": "geoBoundaries (gbOpen)",
+        "url": "https://www.geoboundaries.org/",
+        "retrieved": "2026-12-02",
+        "license": "public-domain"
+      },
+      "notes": "A French sui generis collectivity; geoBoundaries publishes ADM0 only.",
+      "datasets": [
+        {
+          "level": "ADM0",
+          "path": "data/earth/NCL/NCL_ADM0.geojson",
+          "bytes": 23608,
+          "sha256": "d7dd5fbeaecb723031a89d83fbf934e4264e20fc736f93d99096d02aa459e44c",
+          "features": 1,
+          "bbox": [
+            163.615733,
+            -22.670668,
+            171.343765,
+            -19.623712
+          ],
+          "geometry_types": {
+            "MultiPolygon": 1
+          },
+          "properties": [
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType"
+          ],
+          "preview": "data/earth/NCL/preview/NCL_ADM0.preview.geojson",
+          "preview_bytes": 1339,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "public-domain",
+          "src_provider": "Natural Earth"
+        }
+      ]
+    },
+    {
+      "body": "earth",
       "iso_a3": "NER",
       "iso_a2": "NE",
       "m49_region": "Western Africa",
@@ -32669,6 +34293,70 @@
           "license": "CC-BY-3.0",
           "src_provider": "OCHA ROWCA, Open Street Map",
           "src_year": "2012"
+        }
+      ]
+    },
+    {
+      "body": "earth",
+      "iso_a3": "NFK",
+      "iso_a2": "NF",
+      "m49_region": "Australia and New Zealand",
+      "name": {
+        "en": "Norfolk Island",
+        "es": "Isla Norfolk"
+      },
+      "status": "ok",
+      "manifest": "data/earth/NFK/manifest.json",
+      "license": "public-domain",
+      "licenses": [
+        "public-domain"
+      ],
+      "levels": [
+        "ADM0"
+      ],
+      "municipal_level": null,
+      "crs": {
+        "authority": "OGC",
+        "code": "CRS84",
+        "epsg": 4326
+      },
+      "source": {
+        "name": "Natural Earth 10m Admin 0",
+        "url": "https://www.naturalearthdata.com/",
+        "retrieved": "2026-12-02",
+        "license": "public-domain"
+      },
+      "notes": "An Australian external territory; geoBoundaries has no dataset for it.",
+      "datasets": [
+        {
+          "level": "ADM0",
+          "path": "data/earth/NFK/NFK_ADM0.geojson",
+          "bytes": 901,
+          "sha256": "14c1aa97f1f729375a4caada161355979ee5c42aa24c580e444c66613a8b618e",
+          "features": 1,
+          "bbox": [
+            167.91212,
+            -29.080011,
+            167.996349,
+            -28.997491
+          ],
+          "geometry_types": {
+            "Polygon": 1
+          },
+          "properties": [
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType"
+          ],
+          "preview": "data/earth/NFK/preview/NFK_ADM0.preview.geojson",
+          "preview_bytes": 353,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "public-domain",
+          "src_provider": "Natural Earth"
         }
       ]
     },
@@ -33872,6 +35560,116 @@
           },
           "license": "public-domain",
           "src_provider": "Natural Earth"
+        }
+      ]
+    },
+    {
+      "body": "earth",
+      "iso_a3": "NIU",
+      "iso_a2": "NU",
+      "m49_region": "Polynesia",
+      "name": {
+        "en": "Niue",
+        "es": "Niue"
+      },
+      "status": "ok",
+      "manifest": "data/earth/NIU/manifest.json",
+      "license": "mixed",
+      "licenses": [
+        "CC-BY-4.0",
+        "public-domain"
+      ],
+      "levels": [
+        "ADM0",
+        "ADM1"
+      ],
+      "municipal_level": "ADM1",
+      "terms": {
+        "adm1": {
+          "en": "Village",
+          "es": "Aldea"
+        }
+      },
+      "crs": {
+        "authority": "OGC",
+        "code": "CRS84",
+        "epsg": 4326
+      },
+      "source": {
+        "name": "geoBoundaries (gbOpen)",
+        "url": "https://www.geoboundaries.org/",
+        "retrieved": "2026-12-02",
+        "license": "mixed",
+        "licenses": [
+          "CC-BY-4.0",
+          "public-domain"
+        ]
+      },
+      "notes": "Self-governing in free association with New Zealand; its first level is its 14 villages.",
+      "datasets": [
+        {
+          "level": "ADM0",
+          "path": "data/earth/NIU/NIU_ADM0.geojson",
+          "bytes": 1170,
+          "sha256": "efcefec235cfb30908cb47f4c262258a5fbd37b49bfa28c9869092f9c967f3a3",
+          "features": 1,
+          "bbox": [
+            -169.950429,
+            -19.142755,
+            -169.782908,
+            -18.964044
+          ],
+          "geometry_types": {
+            "Polygon": 1
+          },
+          "properties": [
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType"
+          ],
+          "preview": "data/earth/NIU/preview/NIU_ADM0.preview.geojson",
+          "preview_bytes": 352,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "public-domain",
+          "src_provider": "Natural Earth"
+        },
+        {
+          "level": "ADM1",
+          "path": "data/earth/NIU/NIU_ADM1.geojson",
+          "bytes": 11773,
+          "sha256": "1b1dadc338eccc32bf2ae86cd0fc629c0636f8f02ebeb73f558fb90ba2948dbb",
+          "features": 14,
+          "bbox": [
+            -169.949769,
+            -19.155431,
+            -169.773682,
+            -18.95248
+          ],
+          "geometry_types": {
+            "Polygon": 14
+          },
+          "properties": [
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "preview": "data/earth/NIU/preview/NIU_ADM1.preview.geojson",
+          "preview_bytes": 4363,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "CC-BY-4.0",
+          "src_provider": "Pacific Data Hub",
+          "src_year": "2020"
         }
       ]
     },
@@ -35124,6 +36922,716 @@
     },
     {
       "body": "earth",
+      "iso_a3": "NRU",
+      "iso_a2": "NR",
+      "m49_region": "Micronesia",
+      "name": {
+        "en": "Nauru",
+        "es": "Nauru"
+      },
+      "status": "ok",
+      "manifest": "data/earth/NRU/manifest.json",
+      "license": "public-domain",
+      "licenses": [
+        "public-domain"
+      ],
+      "levels": [
+        "ADM0",
+        "ADM1"
+      ],
+      "municipal_level": "ADM1",
+      "terms": {
+        "adm1": {
+          "en": "District",
+          "es": "Distrito"
+        }
+      },
+      "crs": {
+        "authority": "OGC",
+        "code": "CRS84",
+        "epsg": 4326
+      },
+      "source": {
+        "name": "geoBoundaries (gbOpen)",
+        "url": "https://www.geoboundaries.org/",
+        "retrieved": "2026-12-02",
+        "license": "public-domain"
+      },
+      "datasets": [
+        {
+          "level": "ADM0",
+          "path": "data/earth/NRU/NRU_ADM0.geojson",
+          "bytes": 477,
+          "sha256": "1033366792b28d6e3bd7f59a605929b74bd95a18d79a8d69e3030b6dc1084934",
+          "features": 1,
+          "bbox": [
+            166.906993,
+            -0.551853,
+            166.958263,
+            -0.490411
+          ],
+          "geometry_types": {
+            "Polygon": 1
+          },
+          "properties": [
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType"
+          ],
+          "preview": "data/earth/NRU/preview/NRU_ADM0.preview.geojson",
+          "preview_bytes": 339,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "public-domain",
+          "src_provider": "Natural Earth"
+        },
+        {
+          "level": "ADM1",
+          "path": "data/earth/NRU/NRU_ADM1.geojson",
+          "bytes": 8497,
+          "sha256": "7cbd3de772d00de7d87c6bbad68392966726bc424721ad8bcea23b9682478650",
+          "features": 14,
+          "bbox": [
+            166.909814,
+            -0.554508,
+            166.958909,
+            -0.503398
+          ],
+          "geometry_types": {
+            "Polygon": 14
+          },
+          "properties": [
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "preview": "data/earth/NRU/preview/NRU_ADM1.preview.geojson",
+          "preview_bytes": 3939,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "public-domain",
+          "src_provider": "geoBoundaries, FreeMapViewer",
+          "src_year": "2005"
+        }
+      ]
+    },
+    {
+      "body": "earth",
+      "iso_a3": "NZL",
+      "iso_a2": "NZ",
+      "m49_region": "Australia and New Zealand",
+      "name": {
+        "en": "New Zealand",
+        "es": "Nueva Zelanda"
+      },
+      "status": "review",
+      "manifest": "data/earth/NZL/manifest.json",
+      "license": "mixed",
+      "licenses": [
+        "CC-BY-4.0",
+        "public-domain"
+      ],
+      "levels": [
+        "ADM0",
+        "ADM1",
+        "ADM2"
+      ],
+      "municipal_level": "ADM2",
+      "terms": {
+        "adm1": {
+          "en": "Region",
+          "es": "Región"
+        },
+        "municipal": {
+          "en": "Territorial authority",
+          "es": "Autoridad territorial"
+        }
+      },
+      "crs": {
+        "authority": "OGC",
+        "code": "CRS84",
+        "epsg": 4326
+      },
+      "source": {
+        "name": "geoBoundaries (gbOpen)",
+        "url": "https://www.geoboundaries.org/",
+        "retrieved": "2026-12-02",
+        "license": "mixed",
+        "licenses": [
+          "CC-BY-4.0",
+          "public-domain"
+        ]
+      },
+      "notes": "geoBoundaries' ADM2 has 88 units: the territorial authorities, with Auckland split into its 21 local board areas, plus the area outside any territorial authority. Ten names with macrons arrive double-encoded upstream and are corrected in name_fixes.json. The Chatham Islands lie east of 180°; the outline crosses the antimeridian.",
+      "datasets": [
+        {
+          "level": "ADM0",
+          "path": "data/earth/NZL/NZL_ADM0.geojson",
+          "bytes": 107836,
+          "sha256": "0a0f6487a44a8c7ef9e71939428665d8fc447e9dda3c3fb33fcced8593a0f152",
+          "features": 1,
+          "bbox": [
+            -177.957997,
+            -52.600313,
+            178.843923,
+            -8.543227
+          ],
+          "geometry_types": {
+            "MultiPolygon": 1
+          },
+          "properties": [
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType"
+          ],
+          "preview": "data/earth/NZL/preview/NZL_ADM0.preview.geojson",
+          "preview_bytes": 4889,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "public-domain",
+          "src_provider": "Natural Earth"
+        },
+        {
+          "level": "ADM1",
+          "path": "data/earth/NZL/NZL_ADM1.geojson",
+          "bytes": 1093682,
+          "sha256": "2092bae0678b4ec89483efa4e580a15a5dd3ec72dcace0cd4c5b721495a4dac9",
+          "features": 17,
+          "bbox": [
+            -176.893084,
+            -47.289993,
+            178.576753,
+            -34.39263
+          ],
+          "geometry_types": {
+            "MultiPolygon": 13,
+            "Polygon": 4
+          },
+          "properties": [
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "preview": "data/earth/NZL/preview/NZL_ADM1.preview.geojson",
+          "preview_bytes": 55310,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "CC-BY-4.0",
+          "src_provider": "NZ Stats",
+          "src_year": "2017"
+        },
+        {
+          "level": "ADM2",
+          "path": "data/earth/NZL/NZL_ADM2.geojson",
+          "bytes": 1581729,
+          "sha256": "5448334603b9af25ca3d3652793a2d70d127d904ac40f45fd8e115786149c6e0",
+          "features": 88,
+          "bbox": [
+            -176.893084,
+            -47.289993,
+            178.576753,
+            -34.12977
+          ],
+          "geometry_types": {
+            "MultiPolygon": 29,
+            "Polygon": 59
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "preview": "data/earth/NZL/preview/NZL_ADM2.preview.geojson",
+          "preview_bytes": 100602,
+          "split_by": "ADM1",
+          "parts": [
+            {
+              "path": "data/earth/NZL/ADM2/NZ-AUK.geojson",
+              "bytes": 140723,
+              "sha256": "d5154bcc94718ab695bfc0f48739f2b4df8b6eeae60247aa8035bac27d4f553d",
+              "features": 21,
+              "bbox": [
+                174.161835,
+                -37.292432,
+                175.550242,
+                -35.900453
+              ],
+              "geometry_types": {
+                "MultiPolygon": 7,
+                "Polygon": 14
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "NZ-AUK"
+            },
+            {
+              "path": "data/earth/NZL/ADM2/NZ-BOP.geojson",
+              "bytes": 73418,
+              "sha256": "5de9af7f5545c6587afbe53033504ed08d950e9899fdd041e704b00b23b0fa40",
+              "features": 7,
+              "bbox": [
+                172.03003,
+                -39.834813,
+                178.107555,
+                -34.12977
+              ],
+              "geometry_types": {
+                "MultiPolygon": 4,
+                "Polygon": 3
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "NZ-BOP"
+            },
+            {
+              "path": "data/earth/NZL/ADM2/NZ-CAN.geojson",
+              "bytes": 191061,
+              "sha256": "6014eeeb6b785ec4ad809774ae83ce27234968d7ee3c09f6459650c6547a3f8e",
+              "features": 10,
+              "bbox": [
+                169.542498,
+                -45.575812,
+                174.06332,
+                -41.907373
+              ],
+              "geometry_types": {
+                "MultiPolygon": 1,
+                "Polygon": 9
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "NZ-CAN"
+            },
+            {
+              "path": "data/earth/NZL/ADM2/NZ-CIT.geojson",
+              "bytes": 20911,
+              "sha256": "06da21aa92dc78aa47ed78b8b0be3bf960a1feb74536880aa8cf26fe7e533e0d",
+              "features": 1,
+              "bbox": [
+                -176.893084,
+                -44.356218,
+                -176.154433,
+                -43.692913
+              ],
+              "geometry_types": {
+                "MultiPolygon": 1
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "NZ-CIT"
+            },
+            {
+              "path": "data/earth/NZL/ADM2/NZ-GIS.geojson",
+              "bytes": 25242,
+              "sha256": "bc9173bd84ed63e17d2a83a38d54dfcb19dea8c10f1e8d5fb2ffba0b21623802",
+              "features": 1,
+              "bbox": [
+                177.122171,
+                -38.972812,
+                178.576753,
+                -37.534436
+              ],
+              "geometry_types": {
+                "MultiPolygon": 1
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "NZ-GIS"
+            },
+            {
+              "path": "data/earth/NZL/ADM2/NZ-HKB.geojson",
+              "bytes": 55754,
+              "sha256": "37ea3dbafc248ab719634997910a5c85f1f369f98efb8d7b77544ecf9cb824c5",
+              "features": 4,
+              "bbox": [
+                176.093831,
+                -40.431111,
+                178.001674,
+                -38.583921
+              ],
+              "geometry_types": {
+                "MultiPolygon": 1,
+                "Polygon": 3
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "NZ-HKB"
+            },
+            {
+              "path": "data/earth/NZL/ADM2/NZ-MBH.geojson",
+              "bytes": 108161,
+              "sha256": "0fe5f006e26c404a38e4a437045f26722786cfbc3cf51e06aae0f5c49851a336",
+              "features": 1,
+              "bbox": [
+                172.71853,
+                -42.487745,
+                174.391983,
+                -40.663777
+              ],
+              "geometry_types": {
+                "MultiPolygon": 1
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "NZ-MBH"
+            },
+            {
+              "path": "data/earth/NZL/ADM2/NZ-MWT.geojson",
+              "bytes": 110989,
+              "sha256": "42c08b8d2af38f00ee32414849fa7e3d80b00cf6916a64593b83da2943aedf04",
+              "features": 7,
+              "bbox": [
+                174.7663,
+                -40.782402,
+                176.632958,
+                -38.550805
+              ],
+              "geometry_types": {
+                "Polygon": 7
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "NZ-MWT"
+            },
+            {
+              "path": "data/earth/NZL/ADM2/NZ-NLS.geojson",
+              "bytes": 7250,
+              "sha256": "f473810e4d43e28b34f0022f9ccab423354c39133bc441d136cc7e184c622ffb",
+              "features": 1,
+              "bbox": [
+                173.198887,
+                -41.39339,
+                173.598722,
+                -41.05112
+              ],
+              "geometry_types": {
+                "Polygon": 1
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "NZ-NLS"
+            },
+            {
+              "path": "data/earth/NZL/ADM2/NZ-NTL.geojson",
+              "bytes": 160496,
+              "sha256": "8147cf034e74a77852b7dc077eeca925e1c59d1ba48ba94147ab4b8be2dc683e",
+              "features": 3,
+              "bbox": [
+                172.635279,
+                -36.396343,
+                174.783576,
+                -34.39263
+              ],
+              "geometry_types": {
+                "MultiPolygon": 2,
+                "Polygon": 1
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "NZ-NTL"
+            },
+            {
+              "path": "data/earth/NZL/ADM2/NZ-OTA.geojson",
+              "bytes": 98516,
+              "sha256": "37fdcadb46958b468e5bbd89c73bf334ed78375c7185944c6272990b62b5a405",
+              "features": 4,
+              "bbox": [
+                168.116393,
+                -46.638124,
+                170.750745,
+                -43.955425
+              ],
+              "geometry_types": {
+                "Polygon": 4
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "NZ-OTA"
+            },
+            {
+              "path": "data/earth/NZL/ADM2/NZ-STL.geojson",
+              "bytes": 170123,
+              "sha256": "fa09a67689112fd91b5d51523128f834f9fe38e0ae69d67b9bd8da3b41aec0fe",
+              "features": 3,
+              "bbox": [
+                166.426303,
+                -47.289993,
+                169.279166,
+                -44.255121
+              ],
+              "geometry_types": {
+                "MultiPolygon": 2,
+                "Polygon": 1
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "NZ-STL"
+            },
+            {
+              "path": "data/earth/NZL/ADM2/NZ-TAS.geojson",
+              "bytes": 45241,
+              "sha256": "2634dff24b3199b319dc2b734208f542a1839bee8701682f41f360a053535f59",
+              "features": 1,
+              "bbox": [
+                172.050587,
+                -42.305574,
+                173.30415,
+                -40.498755
+              ],
+              "geometry_types": {
+                "MultiPolygon": 1
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "NZ-TAS"
+            },
+            {
+              "path": "data/earth/NZL/ADM2/NZ-TKI.geojson",
+              "bytes": 50817,
+              "sha256": "5bd41ee77ccf3a43b852107a275976815fd668fa452828cc0841cac3e451385e",
+              "features": 3,
+              "bbox": [
+                173.751585,
+                -39.86877,
+                175.069479,
+                -38.706648
+              ],
+              "geometry_types": {
+                "Polygon": 3
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "NZ-TKI"
+            },
+            {
+              "path": "data/earth/NZL/ADM2/NZ-WGN.geojson",
+              "bytes": 73747,
+              "sha256": "0f6d50529d80bf89a2c2d9c2e1b5318ede59b576e561e188f54832aa9a270a02",
+              "features": 8,
+              "bbox": [
+                174.613314,
+                -41.613549,
+                176.271483,
+                -40.672919
+              ],
+              "geometry_types": {
+                "MultiPolygon": 3,
+                "Polygon": 5
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "NZ-WGN"
+            },
+            {
+              "path": "data/earth/NZL/ADM2/NZ-WKO.geojson",
+              "bytes": 152105,
+              "sha256": "b786b7164484e1d02af1a2087ea0d209e897982fefde71943a35fea2db60cd81",
+              "features": 10,
+              "bbox": [
+                174.613411,
+                -39.300326,
+                176.697713,
+                -36.429044
+              ],
+              "geometry_types": {
+                "MultiPolygon": 3,
+                "Polygon": 7
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "NZ-WKO"
+            },
+            {
+              "path": "data/earth/NZL/ADM2/NZ-WTC.geojson",
+              "bytes": 98685,
+              "sha256": "821ee1e7c84da4259c8526100996ca65f17cf5c4c3a42878eea856adda151c3f",
+              "features": 3,
+              "bbox": [
+                168.05208,
+                -44.499026,
+                172.692082,
+                -40.774548
+              ],
+              "geometry_types": {
+                "MultiPolygon": 2,
+                "Polygon": 1
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "NZ-WTC"
+            }
+          ],
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "CC-BY-4.0",
+          "src_provider": "Stats NZ",
+          "src_year": "2021"
+        }
+      ]
+    },
+    {
+      "body": "earth",
       "iso_a3": "OMN",
       "iso_a2": "OM",
       "m49_region": "Western Asia",
@@ -35639,6 +38147,70 @@
           "license": "CC-BY-4.0",
           "src_provider": "Milton Solano, of the Smithsonian Tropical Research Institute, on ArcGIS online, GIS Laboratory. Smithsonian Tropical Research Institute, Panama, 2012",
           "src_year": "2012"
+        }
+      ]
+    },
+    {
+      "body": "earth",
+      "iso_a3": "PCN",
+      "iso_a2": "PN",
+      "m49_region": "Polynesia",
+      "name": {
+        "en": "Pitcairn Islands",
+        "es": "Islas Pitcairn"
+      },
+      "status": "ok",
+      "manifest": "data/earth/PCN/manifest.json",
+      "license": "public-domain",
+      "licenses": [
+        "public-domain"
+      ],
+      "levels": [
+        "ADM0"
+      ],
+      "municipal_level": null,
+      "crs": {
+        "authority": "OGC",
+        "code": "CRS84",
+        "epsg": 4326
+      },
+      "source": {
+        "name": "geoBoundaries (gbOpen)",
+        "url": "https://www.geoboundaries.org/",
+        "retrieved": "2026-12-02",
+        "license": "public-domain"
+      },
+      "notes": "British Overseas Territory; geoBoundaries publishes ADM0 only.",
+      "datasets": [
+        {
+          "level": "ADM0",
+          "path": "data/earth/PCN/PCN_ADM0.geojson",
+          "bytes": 1142,
+          "sha256": "07b7ce9cc2734913ac6602d6fd61e209d0631e4ab756cbac7287f0b3f0700f73",
+          "features": 1,
+          "bbox": [
+            -130.753082,
+            -25.077081,
+            -124.77892,
+            -23.924412
+          ],
+          "geometry_types": {
+            "MultiPolygon": 1
+          },
+          "properties": [
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType"
+          ],
+          "preview": "data/earth/PCN/preview/PCN_ADM0.preview.geojson",
+          "preview_bytes": 385,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "public-domain",
+          "src_provider": "Natural Earth"
         }
       ]
     },
@@ -36362,6 +38934,817 @@
           "license": "CC-BY-3.0-IGO",
           "src_provider": "National Mapping and Resource Information Authority (NAMRIA), Philippines Statistics Authority (PSA), OCHA Philippines",
           "src_year": "2020"
+        }
+      ]
+    },
+    {
+      "body": "earth",
+      "iso_a3": "PLW",
+      "iso_a2": "PW",
+      "m49_region": "Micronesia",
+      "name": {
+        "en": "Palau",
+        "es": "Palaos"
+      },
+      "status": "ok",
+      "manifest": "data/earth/PLW/manifest.json",
+      "license": "public-domain",
+      "licenses": [
+        "public-domain"
+      ],
+      "levels": [
+        "ADM0"
+      ],
+      "municipal_level": "ADM1",
+      "terms": {
+        "adm1": {
+          "en": "State",
+          "es": "Estado"
+        }
+      },
+      "crs": {
+        "authority": "OGC",
+        "code": "CRS84",
+        "epsg": 4326
+      },
+      "source": {
+        "name": "geoBoundaries (gbOpen)",
+        "url": "https://www.geoboundaries.org/",
+        "retrieved": "2026-12-02",
+        "license": "public-domain"
+      },
+      "notes": "The states, Palau's local governments, are copyleft (ODbL); only the Natural Earth outline is published. geoBoundaries' ADM2 (77 units) is below them.",
+      "datasets": [
+        {
+          "level": "ADM0",
+          "path": "data/earth/PLW/PLW_ADM0.geojson",
+          "bytes": 3910,
+          "sha256": "ea47eaa7830af1493e1fab84b9f26c7e53a5187d34b8968c1d58287b8596c65a",
+          "features": 1,
+          "bbox": [
+            131.131114,
+            2.949042,
+            134.727343,
+            8.096618
+          ],
+          "geometry_types": {
+            "MultiPolygon": 1
+          },
+          "properties": [
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType"
+          ],
+          "preview": "data/earth/PLW/preview/PLW_ADM0.preview.geojson",
+          "preview_bytes": 401,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "public-domain",
+          "src_provider": "Natural Earth"
+        }
+      ]
+    },
+    {
+      "body": "earth",
+      "iso_a3": "PNG",
+      "iso_a2": "PG",
+      "m49_region": "Melanesia",
+      "name": {
+        "en": "Papua New Guinea",
+        "es": "Papúa Nueva Guinea"
+      },
+      "status": "review",
+      "manifest": "data/earth/PNG/manifest.json",
+      "license": "mixed",
+      "licenses": [
+        "CC-BY-3.0-IGO",
+        "public-domain"
+      ],
+      "levels": [
+        "ADM0",
+        "ADM1",
+        "ADM3"
+      ],
+      "municipal_level": "ADM3",
+      "terms": {
+        "adm1": {
+          "en": "Province",
+          "es": "Provincia"
+        },
+        "municipal": {
+          "en": "Local-level government",
+          "es": "Gobierno de nivel local"
+        }
+      },
+      "crs": {
+        "authority": "OGC",
+        "code": "CRS84",
+        "epsg": 4326
+      },
+      "source": {
+        "name": "geoBoundaries (gbOpen)",
+        "url": "https://www.geoboundaries.org/",
+        "retrieved": "2026-12-02",
+        "license": "mixed",
+        "licenses": [
+          "CC-BY-3.0-IGO",
+          "public-domain"
+        ]
+      },
+      "notes": "The districts (ADM2) are an intermediate level this pipeline does not build yet.",
+      "datasets": [
+        {
+          "level": "ADM0",
+          "path": "data/earth/PNG/PNG_ADM0.geojson",
+          "bytes": 109868,
+          "sha256": "04a781997b847e0b16c947a567dfb8b386baa3453917d5f4cd7d313b6715452d",
+          "features": 1,
+          "bbox": [
+            140.849211,
+            -11.636326,
+            155.96754,
+            -1.346368
+          ],
+          "geometry_types": {
+            "MultiPolygon": 1
+          },
+          "properties": [
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType"
+          ],
+          "preview": "data/earth/PNG/preview/PNG_ADM0.preview.geojson",
+          "preview_bytes": 5215,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "public-domain",
+          "src_provider": "Natural Earth"
+        },
+        {
+          "level": "ADM1",
+          "path": "data/earth/PNG/PNG_ADM1.geojson",
+          "bytes": 1175999,
+          "sha256": "bdd598c5b7e5bc1b43f5dff0922325dd86d8c0b216d51121b9e9b4547b8d9106",
+          "features": 22,
+          "bbox": [
+            140.840641,
+            -11.656135,
+            159.481793,
+            -0.757596
+          ],
+          "geometry_types": {
+            "MultiPolygon": 15,
+            "Polygon": 7
+          },
+          "properties": [
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "preview": "data/earth/PNG/preview/PNG_ADM1.preview.geojson",
+          "preview_bytes": 60208,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "CC-BY-3.0-IGO",
+          "src_provider": "Papua New Guinea National Statistics Office, OCHA ROAP",
+          "src_year": "2019"
+        },
+        {
+          "level": "ADM3",
+          "path": "data/earth/PNG/PNG_ADM3.geojson",
+          "bytes": 1766948,
+          "sha256": "5c4e2fba892cf4af8899a15ab67905af0a61d051d387c32b1309f878862bc698",
+          "features": 326,
+          "bbox": [
+            140.840641,
+            -11.656135,
+            159.481793,
+            -0.757596
+          ],
+          "geometry_types": {
+            "MultiPolygon": 89,
+            "Polygon": 237
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "preview": "data/earth/PNG/preview/PNG_ADM3.preview.geojson",
+          "preview_bytes": 180485,
+          "split_by": "ADM1",
+          "parts": [
+            {
+              "path": "data/earth/PNG/ADM3/PG-CPK.geojson",
+              "bytes": 51589,
+              "sha256": "35657174a3a740cbf3748faabd445665ad62ad94e61e91d2e6b9933da5d5846d",
+              "features": 20,
+              "bbox": [
+                144.417706,
+                -6.873143,
+                145.351089,
+                -5.773599
+              ],
+              "geometry_types": {
+                "Polygon": 20
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "PG-CPK"
+            },
+            {
+              "path": "data/earth/PNG/ADM3/PG-CPM.geojson",
+              "bytes": 81003,
+              "sha256": "5a307b10c01a998c821f390dfa1a7f3eb7bc131c848cab5f04317f586a53b884",
+              "features": 13,
+              "bbox": [
+                146.385811,
+                -10.408506,
+                149.667712,
+                -7.765509
+              ],
+              "geometry_types": {
+                "MultiPolygon": 5,
+                "Polygon": 8
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "PG-CPM"
+            },
+            {
+              "path": "data/earth/PNG/ADM3/PG-EBR.geojson",
+              "bytes": 68392,
+              "sha256": "bf673842323f46c02267c33c9a9b84182d065250b593445c3bc83af7a0e43b12",
+              "features": 18,
+              "bbox": [
+                150.600948,
+                -6.074028,
+                152.496971,
+                -4.086842
+              ],
+              "geometry_types": {
+                "MultiPolygon": 7,
+                "Polygon": 11
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "PG-EBR"
+            },
+            {
+              "path": "data/earth/PNG/ADM3/PG-EHG.geojson",
+              "bytes": 37524,
+              "sha256": "7e4ba1edbaf59ef416ee78e1ec7c9876a1ea92a7b83d32b1412bf56b92cf430f",
+              "features": 24,
+              "bbox": [
+                144.984421,
+                -7.143985,
+                146.13969,
+                -5.847257
+              ],
+              "geometry_types": {
+                "Polygon": 24
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "PG-EHG"
+            },
+            {
+              "path": "data/earth/PNG/ADM3/PG-EPW.geojson",
+              "bytes": 75134,
+              "sha256": "9d87b1b7729ab1218909f80308c1ac67b55de755746fd01b8facfc67ed987347",
+              "features": 15,
+              "bbox": [
+                142.751079,
+                -5.977772,
+                144.251202,
+                -5.007224
+              ],
+              "geometry_types": {
+                "Polygon": 15
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "PG-EPW"
+            },
+            {
+              "path": "data/earth/PNG/ADM3/PG-ESW.geojson",
+              "bytes": 67372,
+              "sha256": "57c03833b36dbf09382ce4276265089f906a0fd4c5cb5f8b1a80d90c667bc36c",
+              "features": 26,
+              "bbox": [
+                141.342739,
+                -5.155766,
+                144.833855,
+                -3.190287
+              ],
+              "geometry_types": {
+                "MultiPolygon": 4,
+                "Polygon": 22
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "PG-ESW"
+            },
+            {
+              "path": "data/earth/PNG/ADM3/PG-GPK.geojson",
+              "bytes": 190262,
+              "sha256": "dd5adc71dce9a777c4268309976eac2a5a71d5f4be6ed0d5357afe7cbd4df7cc",
+              "features": 10,
+              "bbox": [
+                143.001094,
+                -8.588959,
+                146.648864,
+                -6.705573
+              ],
+              "geometry_types": {
+                "MultiPolygon": 6,
+                "Polygon": 4
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "PG-GPK"
+            },
+            {
+              "path": "data/earth/PNG/ADM3/PG-HLA.geojson",
+              "bytes": 13919,
+              "sha256": "218d5214192539df63a89c7e302e5674390e4556e4cf5bda8d1d2f2544ad295f",
+              "features": 12,
+              "bbox": [
+                142.065031,
+                -6.37149,
+                143.433842,
+                -4.952039
+              ],
+              "geometry_types": {
+                "Polygon": 12
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "PG-HLA"
+            },
+            {
+              "path": "data/earth/PNG/ADM3/PG-JWK.geojson",
+              "bytes": 22415,
+              "sha256": "938c5f3c16223733869724b20b68f5d28750e4fddc84a8b50e75859bcfcb5aa2",
+              "features": 6,
+              "bbox": [
+                144.27695,
+                -6.403053,
+                145.029104,
+                -5.231985
+              ],
+              "geometry_types": {
+                "Polygon": 6
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "PG-JWK"
+            },
+            {
+              "path": "data/earth/PNG/ADM3/PG-MBA.geojson",
+              "bytes": 220481,
+              "sha256": "6989dddf1a5abbd9c00015c269cc9b60c7a8d527905b0b723eee1d748fe6aa25",
+              "features": 16,
+              "bbox": [
+                148.971929,
+                -11.656135,
+                154.398839,
+                -8.301921
+              ],
+              "geometry_types": {
+                "MultiPolygon": 12,
+                "Polygon": 4
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "PG-MBA"
+            },
+            {
+              "path": "data/earth/PNG/ADM3/PG-MPL.geojson",
+              "bytes": 117889,
+              "sha256": "c821e82ff0d2252569c3bc8150a701568f2a701e72f2a1d62e54f95ee5bf582e",
+              "features": 33,
+              "bbox": [
+                145.711462,
+                -8.040231,
+                148.116742,
+                -5.281617
+              ],
+              "geometry_types": {
+                "MultiPolygon": 6,
+                "Polygon": 27
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "PG-MPL"
+            },
+            {
+              "path": "data/earth/PNG/ADM3/PG-MPM.geojson",
+              "bytes": 102237,
+              "sha256": "ba9e9dc160f53d110dc282dca65092a7752f7a3e03f06f633280769bce4598e7",
+              "features": 19,
+              "bbox": [
+                143.972524,
+                -5.998635,
+                147.219305,
+                -3.991533
+              ],
+              "geometry_types": {
+                "MultiPolygon": 6,
+                "Polygon": 13
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "PG-MPM"
+            },
+            {
+              "path": "data/earth/PNG/ADM3/PG-MRL.geojson",
+              "bytes": 58754,
+              "sha256": "e5fbdab88a03b121323dc14433eaa0b0cc95dab7ab18ba57c7b1c0b560d48b93",
+              "features": 12,
+              "bbox": [
+                142.824814,
+                -2.575818,
+                148.206175,
+                -0.757596
+              ],
+              "geometry_types": {
+                "MultiPolygon": 9,
+                "Polygon": 3
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "PG-MRL"
+            },
+            {
+              "path": "data/earth/PNG/ADM3/PG-NCD.geojson",
+              "bytes": 7643,
+              "sha256": "81f6fbb54b4de6ee7e78e72179b763f768a3c1c9c1bf12e6085af40ddfa941fb",
+              "features": 1,
+              "bbox": [
+                147.041072,
+                -9.54097,
+                147.296835,
+                -9.351941
+              ],
+              "geometry_types": {
+                "MultiPolygon": 1
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "PG-NCD"
+            },
+            {
+              "path": "data/earth/PNG/ADM3/PG-NIK.geojson",
+              "bytes": 122166,
+              "sha256": "fd710ed28fd4a5a5ee2d0cec6d8206fe74cda7074160ddd8d536a64600e639b5",
+              "features": 9,
+              "bbox": [
+                149.505068,
+                -4.848463,
+                153.742023,
+                -1.314505
+              ],
+              "geometry_types": {
+                "MultiPolygon": 8,
+                "Polygon": 1
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "PG-NIK"
+            },
+            {
+              "path": "data/earth/PNG/ADM3/PG-NPP.geojson",
+              "bytes": 63870,
+              "sha256": "814bcdb5276ef15e3d6241700ed222b80327ed5c301b10d8ce2b16a98ae14592",
+              "features": 9,
+              "bbox": [
+                147.001083,
+                -9.976964,
+                149.440771,
+                -7.998562
+              ],
+              "geometry_types": {
+                "MultiPolygon": 3,
+                "Polygon": 6
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "PG-NPP"
+            },
+            {
+              "path": "data/earth/PNG/ADM3/PG-NSB.geojson",
+              "bytes": 57804,
+              "sha256": "006cca484ef38e8b2d7bcd42599f2b9ca4a539704d167fad81fa630641566304",
+              "features": 12,
+              "bbox": [
+                154.050649,
+                -6.878184,
+                159.481793,
+                -3.16333
+              ],
+              "geometry_types": {
+                "MultiPolygon": 9,
+                "Polygon": 3
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "PG-NSB"
+            },
+            {
+              "path": "data/earth/PNG/ADM3/PG-SAN.geojson",
+              "bytes": 53048,
+              "sha256": "89698a4956b7a36ac8cff8dc79b8069ce5d0d7c4166f0b0e796395cb3f7e958f",
+              "features": 17,
+              "bbox": [
+                141.001067,
+                -5.375434,
+                143.0844,
+                -2.604706
+              ],
+              "geometry_types": {
+                "MultiPolygon": 1,
+                "Polygon": 16
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "PG-SAN"
+            },
+            {
+              "path": "data/earth/PNG/ADM3/PG-SHM.geojson",
+              "bytes": 47347,
+              "sha256": "e12e4e2059e88c9459a288a14336606482f8f87975b3b15eeebd1add48ec3afb",
+              "features": 20,
+              "bbox": [
+                142.631215,
+                -6.818013,
+                144.713147,
+                -5.900071
+              ],
+              "geometry_types": {
+                "Polygon": 20
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "PG-SHM"
+            },
+            {
+              "path": "data/earth/PNG/ADM3/PG-WBK.geojson",
+              "bytes": 117973,
+              "sha256": "7a19be888d811eb99c312ee86860a2acede94df5648f1f66caed7a70a033c4a1",
+              "features": 11,
+              "bbox": [
+                148.309436,
+                -6.328774,
+                151.700819,
+                -4.543272
+              ],
+              "geometry_types": {
+                "MultiPolygon": 7,
+                "Polygon": 4
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "PG-WBK"
+            },
+            {
+              "path": "data/earth/PNG/ADM3/PG-WHM.geojson",
+              "bytes": 165264,
+              "sha256": "99346cd6ad91970cdb7f504bbe30f51fc3a823cf3e873c4565a6f1200283fc99",
+              "features": 14,
+              "bbox": [
+                140.840641,
+                -9.330799,
+                143.926536,
+                -4.998647
+              ],
+              "geometry_types": {
+                "MultiPolygon": 5,
+                "Polygon": 9
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "PG-WHM"
+            },
+            {
+              "path": "data/earth/PNG/ADM3/PG-WPD.geojson",
+              "bytes": 26808,
+              "sha256": "939c522da34de91999980517043cca10b399a0da6a5d177f1e2c82232af8f9f7",
+              "features": 9,
+              "bbox": [
+                143.78581,
+                -6.245195,
+                144.518727,
+                -5.212685
+              ],
+              "geometry_types": {
+                "Polygon": 9
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "PG-WPD"
+            }
+          ],
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "CC-BY-3.0-IGO",
+          "src_provider": "Papua New Guinea National Statistics Office, OCHA ROAP",
+          "src_year": "2019"
         }
       ]
     },
@@ -37926,6 +41309,70 @@
           "license": "CC-BY-4.0",
           "src_provider": "Open Data Watch",
           "src_year": "2017"
+        }
+      ]
+    },
+    {
+      "body": "earth",
+      "iso_a3": "PYF",
+      "iso_a2": "PF",
+      "m49_region": "Polynesia",
+      "name": {
+        "en": "French Polynesia",
+        "es": "Polinesia Francesa"
+      },
+      "status": "ok",
+      "manifest": "data/earth/PYF/manifest.json",
+      "license": "public-domain",
+      "licenses": [
+        "public-domain"
+      ],
+      "levels": [
+        "ADM0"
+      ],
+      "municipal_level": null,
+      "crs": {
+        "authority": "OGC",
+        "code": "CRS84",
+        "epsg": 4326
+      },
+      "source": {
+        "name": "geoBoundaries (gbOpen)",
+        "url": "https://www.geoboundaries.org/",
+        "retrieved": "2026-12-02",
+        "license": "public-domain"
+      },
+      "notes": "A French overseas collectivity; geoBoundaries publishes ADM0 only.",
+      "datasets": [
+        {
+          "level": "ADM0",
+          "path": "data/earth/PYF/PYF_ADM0.geojson",
+          "bytes": 25968,
+          "sha256": "238ccc630539d845bc3d7af1bbffa32e0283f4fb8057d7d16d08b884d3f1131e",
+          "features": 1,
+          "bbox": [
+            -154.536977,
+            -27.641209,
+            -134.942983,
+            -7.950128
+          ],
+          "geometry_types": {
+            "MultiPolygon": 1
+          },
+          "properties": [
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType"
+          ],
+          "preview": "data/earth/PYF/preview/PYF_ADM0.preview.geojson",
+          "preview_bytes": 1478,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "public-domain",
+          "src_provider": "Natural Earth"
         }
       ]
     },
@@ -41195,6 +44642,448 @@
           },
           "license": "public-domain",
           "src_provider": "Natural Earth"
+        }
+      ]
+    },
+    {
+      "body": "earth",
+      "iso_a3": "SLB",
+      "iso_a2": "SB",
+      "m49_region": "Melanesia",
+      "name": {
+        "en": "Solomon Islands",
+        "es": "Islas Salomón"
+      },
+      "status": "review",
+      "manifest": "data/earth/SLB/manifest.json",
+      "license": "mixed",
+      "licenses": [
+        "CC-BY-3.0-IGO",
+        "public-domain"
+      ],
+      "levels": [
+        "ADM0",
+        "ADM1",
+        "ADM2"
+      ],
+      "municipal_level": "ADM2",
+      "terms": {
+        "adm1": {
+          "en": "Province",
+          "es": "Provincia"
+        },
+        "municipal": {
+          "en": "Constituency",
+          "es": "Circunscripción"
+        }
+      },
+      "crs": {
+        "authority": "OGC",
+        "code": "CRS84",
+        "epsg": 4326
+      },
+      "source": {
+        "name": "geoBoundaries (gbOpen)",
+        "url": "https://www.geoboundaries.org/",
+        "retrieved": "2026-12-02",
+        "license": "mixed",
+        "licenses": [
+          "CC-BY-3.0-IGO",
+          "public-domain"
+        ]
+      },
+      "notes": "The wards (ADM3) are redistributed by direct permission, which is not a licence on the allow-list; the constituencies are published as the municipal tier.",
+      "datasets": [
+        {
+          "level": "ADM0",
+          "path": "data/earth/SLB/SLB_ADM0.geojson",
+          "bytes": 50402,
+          "sha256": "630f74a0227552e2d0af068528532db4daad59d774e5d662c034eb1f5985e57d",
+          "features": 1,
+          "bbox": [
+            155.507986,
+            -12.290623,
+            168.825857,
+            -6.599867
+          ],
+          "geometry_types": {
+            "MultiPolygon": 1
+          },
+          "properties": [
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType"
+          ],
+          "preview": "data/earth/SLB/preview/SLB_ADM0.preview.geojson",
+          "preview_bytes": 2797,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "public-domain",
+          "src_provider": "Natural Earth"
+        },
+        {
+          "level": "ADM1",
+          "path": "data/earth/SLB/SLB_ADM1.geojson",
+          "bytes": 53341,
+          "sha256": "6141ce0d4b08b10cf1a10794fba5a60da9354eab5b746acba8329527b5d668e4",
+          "features": 10,
+          "bbox": [
+            155.507986,
+            -12.290623,
+            168.825857,
+            -6.599867
+          ],
+          "geometry_types": {
+            "MultiPolygon": 8,
+            "Polygon": 2
+          },
+          "properties": [
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "preview": "data/earth/SLB/preview/SLB_ADM1.preview.geojson",
+          "preview_bytes": 4419,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "public-domain",
+          "src_provider": "Natural Earth",
+          "src_year": "2021"
+        },
+        {
+          "level": "ADM2",
+          "path": "data/earth/SLB/SLB_ADM2.geojson",
+          "bytes": 531470,
+          "sha256": "34c3467fb2e5c3e89f41f94a4cf7d929f8420cd7a56c9b39b4c6070cd320d98f",
+          "features": 50,
+          "bbox": [
+            155.512275,
+            -12.307936,
+            169.852553,
+            -5.092126
+          ],
+          "geometry_types": {
+            "MultiPolygon": 35,
+            "Polygon": 15
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "preview": "data/earth/SLB/preview/SLB_ADM2.preview.geojson",
+          "preview_bytes": 35848,
+          "split_by": "ADM1",
+          "parts": [
+            {
+              "path": "data/earth/SLB/ADM2/SB-CE.geojson",
+              "bytes": 39990,
+              "sha256": "39fbaa6ab81236873ddf0ecd67137f12587fea2bf52e1dd1b667a51a50ecb854",
+              "features": 2,
+              "bbox": [
+                158.728984,
+                -9.198047,
+                160.412359,
+                -8.846846
+              ],
+              "geometry_types": {
+                "MultiPolygon": 2
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "SB-CE"
+            },
+            {
+              "path": "data/earth/SLB/ADM2/SB-CH.geojson",
+              "bytes": 50290,
+              "sha256": "641eabcb44c490d5390e9cbd499ec0aaf12e95212f55306c605c28d5063930b2",
+              "features": 3,
+              "bbox": [
+                156.384998,
+                -7.496679,
+                157.826232,
+                -6.588974
+              ],
+              "geometry_types": {
+                "MultiPolygon": 3
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "SB-CH"
+            },
+            {
+              "path": "data/earth/SLB/ADM2/SB-CT.geojson",
+              "bytes": 1839,
+              "sha256": "201585389aab3b207536f72f02f15774f0efc111b0bfc70145339f40535bf1fb",
+              "features": 2,
+              "bbox": [
+                159.948157,
+                -9.458317,
+                160.022749,
+                -9.415989
+              ],
+              "geometry_types": {
+                "Polygon": 2
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "SB-CT"
+            },
+            {
+              "path": "data/earth/SLB/ADM2/SB-GU.geojson",
+              "bytes": 40522,
+              "sha256": "e9c0f91a190c18867e336365e802e63ee10e5899a60f8c85b970abeab4e93cd6",
+              "features": 9,
+              "bbox": [
+                159.584578,
+                -9.946066,
+                160.887353,
+                -9.250122
+              ],
+              "geometry_types": {
+                "MultiPolygon": 1,
+                "Polygon": 8
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "SB-GU"
+            },
+            {
+              "path": "data/earth/SLB/ADM2/SB-IS.geojson",
+              "bytes": 89172,
+              "sha256": "642422ddbf1771844cdeee7f3bd1f10192d0558ccb0e7995c76aa9ef5dc713dd",
+              "features": 3,
+              "bbox": [
+                158.019595,
+                -8.578789,
+                159.923296,
+                -7.359406
+              ],
+              "geometry_types": {
+                "MultiPolygon": 3
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "SB-IS"
+            },
+            {
+              "path": "data/earth/SLB/ADM2/SB-MK.geojson",
+              "bytes": 37197,
+              "sha256": "f12715f4b672c94ec14d11f911f6c58a315693509d514022808561396af1df91",
+              "features": 3,
+              "bbox": [
+                161.266973,
+                -10.90078,
+                162.486989,
+                -10.127456
+              ],
+              "geometry_types": {
+                "MultiPolygon": 3
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "SB-MK"
+            },
+            {
+              "path": "data/earth/SLB/ADM2/SB-ML.geojson",
+              "bytes": 71819,
+              "sha256": "3113f47a1f51f0618eeb39ad0e7a1bdbfad70f22dec2ecc3efa94d5037135fef",
+              "features": 14,
+              "bbox": [
+                160.558602,
+                -10.303757,
+                162.006847,
+                -7.904029
+              ],
+              "geometry_types": {
+                "MultiPolygon": 9,
+                "Polygon": 5
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "SB-ML"
+            },
+            {
+              "path": "data/earth/SLB/ADM2/SB-RB.geojson",
+              "bytes": 9284,
+              "sha256": "6e16aa52d58bf2b13b606e160d8c6c635d550c39afa58f12897335dc900ad060",
+              "features": 1,
+              "bbox": [
+                159.75252,
+                -11.881397,
+                160.657413,
+                -11.273269
+              ],
+              "geometry_types": {
+                "MultiPolygon": 1
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "SB-RB"
+            },
+            {
+              "path": "data/earth/SLB/ADM2/SB-TE.geojson",
+              "bytes": 26009,
+              "sha256": "1cae876442948965c31cf3fbd7fb3f98b9cbefb34864b1a27a6104fd02837747",
+              "features": 2,
+              "bbox": [
+                165.750007,
+                -12.307936,
+                169.852553,
+                -9.762455
+              ],
+              "geometry_types": {
+                "MultiPolygon": 2
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "SB-TE"
+            },
+            {
+              "path": "data/earth/SLB/ADM2/SB-WE.geojson",
+              "bytes": 157035,
+              "sha256": "5f05b5c859c5e2f6189f3944591d3171bb3806322fad755de2a466de0a7ec48d",
+              "features": 9,
+              "bbox": [
+                155.512275,
+                -8.832453,
+                158.255185,
+                -6.671573
+              ],
+              "geometry_types": {
+                "MultiPolygon": 9
+              },
+              "properties": [
+                "adm1ISO",
+                "parentID",
+                "parentISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "SB-WE"
+            },
+            {
+              "path": "data/earth/SLB/ADM2/unassigned.geojson",
+              "bytes": 9247,
+              "sha256": "4b7da43f22cf6a21f588ed12ab7a1d562b83fe8271702f6d1a544f8ee109742c",
+              "features": 2,
+              "bbox": [
+                159.190017,
+                -10.325094,
+                166.380885,
+                -5.092126
+              ],
+              "geometry_types": {
+                "MultiPolygon": 2
+              },
+              "properties": [
+                "adm1ISO",
+                "shapeGroup",
+                "shapeISO",
+                "shapeName",
+                "shapeType",
+                "src_shape_id"
+              ],
+              "code": "unassigned"
+            }
+          ],
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "CC-BY-3.0-IGO",
+          "src_provider": "Solomon Islands National Statistics Office (SINSO), OCHA ROAP",
+          "src_year": "2018",
+          "unassigned": 2
         }
       ]
     },
@@ -44823,6 +48712,121 @@
     },
     {
       "body": "earth",
+      "iso_a3": "TON",
+      "iso_a2": "TO",
+      "m49_region": "Polynesia",
+      "name": {
+        "en": "Tonga",
+        "es": "Tonga"
+      },
+      "status": "ok",
+      "manifest": "data/earth/TON/manifest.json",
+      "license": "mixed",
+      "licenses": [
+        "CC-BY-4.0",
+        "public-domain"
+      ],
+      "levels": [
+        "ADM0",
+        "ADM2"
+      ],
+      "municipal_level": "ADM2",
+      "terms": {
+        "adm1": {
+          "en": "Division",
+          "es": "División"
+        },
+        "municipal": {
+          "en": "District",
+          "es": "Distrito"
+        }
+      },
+      "crs": {
+        "authority": "OGC",
+        "code": "CRS84",
+        "epsg": 4326
+      },
+      "source": {
+        "name": "geoBoundaries (gbOpen)",
+        "url": "https://www.geoboundaries.org/",
+        "retrieved": "2026-12-02",
+        "license": "mixed",
+        "licenses": [
+          "CC-BY-4.0",
+          "public-domain"
+        ]
+      },
+      "notes": "Divisions (ADM1) are copyleft (ODbL) and not published, so the districts have no ADM1 above them.",
+      "datasets": [
+        {
+          "level": "ADM0",
+          "path": "data/earth/TON/TON_ADM0.geojson",
+          "bytes": 5540,
+          "sha256": "8d86412113df79e6a8d55207bdc6e0ae53fe8d704dd847fc5db47fec046ab7bc",
+          "features": 1,
+          "bbox": [
+            -176.219309,
+            -22.3388,
+            -173.914255,
+            -15.559503
+          ],
+          "geometry_types": {
+            "MultiPolygon": 1
+          },
+          "properties": [
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType"
+          ],
+          "preview": "data/earth/TON/preview/TON_ADM0.preview.geojson",
+          "preview_bytes": 594,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "public-domain",
+          "src_provider": "Natural Earth"
+        },
+        {
+          "level": "ADM2",
+          "path": "data/earth/TON/TON_ADM2.geojson",
+          "bytes": 45422,
+          "sha256": "336b396ba81ffa0574f8bf17a028c1e57b57a7e6d8f8a7bc3cfafcce766d549f",
+          "features": 23,
+          "bbox": [
+            -175.641869,
+            -21.457423,
+            -173.736977,
+            -15.56868
+          ],
+          "geometry_types": {
+            "MultiPolygon": 15,
+            "Polygon": 8
+          },
+          "properties": [
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "preview": "data/earth/TON/preview/TON_ADM2.preview.geojson",
+          "preview_bytes": 7489,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "CC-BY-4.0",
+          "src_provider": "Pacific Data Hub",
+          "src_year": "2020"
+        }
+      ]
+    },
+    {
+      "body": "earth",
       "iso_a3": "TTO",
       "iso_a2": "TT",
       "m49_region": "Caribbean",
@@ -45029,6 +49033,76 @@
           ],
           "preview": "data/earth/TUR/preview/TUR_ADM0.preview.geojson",
           "preview_bytes": 3483,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "public-domain",
+          "src_provider": "Natural Earth"
+        }
+      ]
+    },
+    {
+      "body": "earth",
+      "iso_a3": "TUV",
+      "iso_a2": "TV",
+      "m49_region": "Polynesia",
+      "name": {
+        "en": "Tuvalu",
+        "es": "Tuvalu"
+      },
+      "status": "ok",
+      "manifest": "data/earth/TUV/manifest.json",
+      "license": "public-domain",
+      "licenses": [
+        "public-domain"
+      ],
+      "levels": [
+        "ADM0"
+      ],
+      "municipal_level": "ADM1",
+      "terms": {
+        "adm1": {
+          "en": "Island",
+          "es": "Isla"
+        }
+      },
+      "crs": {
+        "authority": "OGC",
+        "code": "CRS84",
+        "epsg": 4326
+      },
+      "source": {
+        "name": "geoBoundaries (gbOpen)",
+        "url": "https://www.geoboundaries.org/",
+        "retrieved": "2026-12-02",
+        "license": "public-domain"
+      },
+      "notes": "The islands, each with its local council (kaupule), are copyleft (ODbL); only the Natural Earth outline is published. geoBoundaries' ADM2 is below them, and its ADM3 is redistributed by direct permission, which is not a licence.",
+      "datasets": [
+        {
+          "level": "ADM0",
+          "path": "data/earth/TUV/TUV_ADM0.geojson",
+          "bytes": 1680,
+          "sha256": "c53e2f28de4405bc5eada24bacc348c4620352b25df74bd00c52d1fdb4115eba",
+          "features": 1,
+          "bbox": [
+            176.125255,
+            -9.420668,
+            179.906749,
+            -5.677504
+          ],
+          "geometry_types": {
+            "MultiPolygon": 1
+          },
+          "properties": [
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType"
+          ],
+          "preview": "data/earth/TUV/preview/TUV_ADM0.preview.geojson",
+          "preview_bytes": 405,
           "simplification": {
             "method": "visvalingam",
             "tolerance_m": 100
@@ -45443,6 +49517,70 @@
           "license": "public-domain",
           "src_provider": "geoBoundaries, Wikimedia Commons",
           "src_year": "2006"
+        }
+      ]
+    },
+    {
+      "body": "earth",
+      "iso_a3": "UMI",
+      "iso_a2": "UM",
+      "m49_region": "Micronesia",
+      "name": {
+        "en": "United States Minor Outlying Islands",
+        "es": "Islas Ultramarinas Menores de los Estados Unidos"
+      },
+      "status": "ok",
+      "manifest": "data/earth/UMI/manifest.json",
+      "license": "public-domain",
+      "licenses": [
+        "public-domain"
+      ],
+      "levels": [
+        "ADM0"
+      ],
+      "municipal_level": null,
+      "crs": {
+        "authority": "OGC",
+        "code": "CRS84",
+        "epsg": 4326
+      },
+      "source": {
+        "name": "Natural Earth 10m Admin 0",
+        "url": "https://www.naturalearthdata.com/",
+        "retrieved": "2026-12-02",
+        "license": "public-domain"
+      },
+      "notes": "Nine island areas of the United States spread across the Pacific (and Navassa in the Caribbean); geoBoundaries has no dataset for them.",
+      "datasets": [
+        {
+          "level": "ADM0",
+          "path": "data/earth/UMI/UMI_ADM0.geojson",
+          "bytes": 2824,
+          "sha256": "da9a8c7568fe530738c00d6d1895ae18f51b190e56721ac9cc5cfdc197d000c8",
+          "features": 1,
+          "bbox": [
+            -177.389597,
+            -0.388767,
+            166.652354,
+            28.215318
+          ],
+          "geometry_types": {
+            "MultiPolygon": 1
+          },
+          "properties": [
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType"
+          ],
+          "preview": "data/earth/UMI/preview/UMI_ADM0.preview.geojson",
+          "preview_bytes": 555,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "public-domain",
+          "src_provider": "Natural Earth"
         }
       ]
     },
@@ -49565,6 +53703,300 @@
           "src_provider": "OCHA ROAP, Government of Viet Nam",
           "src_year": "2020",
           "unassigned": 5
+        }
+      ]
+    },
+    {
+      "body": "earth",
+      "iso_a3": "VUT",
+      "iso_a2": "VU",
+      "m49_region": "Melanesia",
+      "name": {
+        "en": "Vanuatu",
+        "es": "Vanuatu"
+      },
+      "status": "review",
+      "manifest": "data/earth/VUT/manifest.json",
+      "license": "mixed",
+      "licenses": [
+        "CC-BY-3.0-IGO",
+        "public-domain"
+      ],
+      "levels": [
+        "ADM0",
+        "ADM2"
+      ],
+      "municipal_level": "ADM2",
+      "terms": {
+        "adm1": {
+          "en": "Province",
+          "es": "Provincia"
+        },
+        "municipal": {
+          "en": "Area council",
+          "es": "Consejo de área"
+        }
+      },
+      "crs": {
+        "authority": "OGC",
+        "code": "CRS84",
+        "epsg": 4326
+      },
+      "source": {
+        "name": "geoBoundaries (gbOpen)",
+        "url": "https://www.geoboundaries.org/",
+        "retrieved": "2026-12-02",
+        "license": "mixed",
+        "licenses": [
+          "CC-BY-3.0-IGO",
+          "public-domain"
+        ]
+      },
+      "notes": "Provinces (ADM1) are copyleft (ODbL) and not published, so the area councils have no ADM1 above them.",
+      "datasets": [
+        {
+          "level": "ADM0",
+          "path": "data/earth/VUT/VUT_ADM0.geojson",
+          "bytes": 24440,
+          "sha256": "eec8fc54a7d3ffe3c23a518370db8ae20e48ed91094442acfc5403daf7faf838",
+          "features": 1,
+          "bbox": [
+            166.520518,
+            -20.253106,
+            169.898936,
+            -13.064874
+          ],
+          "geometry_types": {
+            "MultiPolygon": 1
+          },
+          "properties": [
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType"
+          ],
+          "preview": "data/earth/VUT/preview/VUT_ADM0.preview.geojson",
+          "preview_bytes": 1631,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "public-domain",
+          "src_provider": "Natural Earth"
+        },
+        {
+          "level": "ADM2",
+          "path": "data/earth/VUT/VUT_ADM2.geojson",
+          "bytes": 265454,
+          "sha256": "053e4553e4157d5b0d123a17cdad536142ad66290d38d00d2e2b96af61220dc7",
+          "features": 65,
+          "bbox": [
+            166.541564,
+            -20.252274,
+            170.238284,
+            -13.503098
+          ],
+          "geometry_types": {
+            "MultiPolygon": 22,
+            "Polygon": 43
+          },
+          "properties": [
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "preview": "data/earth/VUT/preview/VUT_ADM2.preview.geojson",
+          "preview_bytes": 26612,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "CC-BY-3.0-IGO",
+          "src_provider": "Secretarial of the Pacific Community (SPC), Statistics for Development Division, OCHA ROP",
+          "src_year": "2019"
+        }
+      ]
+    },
+    {
+      "body": "earth",
+      "iso_a3": "WLF",
+      "iso_a2": "WF",
+      "m49_region": "Polynesia",
+      "name": {
+        "en": "Wallis and Futuna",
+        "es": "Wallis y Futuna"
+      },
+      "status": "ok",
+      "manifest": "data/earth/WLF/manifest.json",
+      "license": "public-domain",
+      "licenses": [
+        "public-domain"
+      ],
+      "levels": [
+        "ADM0"
+      ],
+      "municipal_level": null,
+      "crs": {
+        "authority": "OGC",
+        "code": "CRS84",
+        "epsg": 4326
+      },
+      "source": {
+        "name": "geoBoundaries (gbOpen)",
+        "url": "https://www.geoboundaries.org/",
+        "retrieved": "2026-12-02",
+        "license": "public-domain"
+      },
+      "notes": "A French overseas collectivity; geoBoundaries publishes ADM0 only.",
+      "datasets": [
+        {
+          "level": "ADM0",
+          "path": "data/earth/WLF/WLF_ADM0.geojson",
+          "bytes": 1243,
+          "sha256": "18268299edb049426dd9ee8b97feb12ba99e7423c86d58e61bcc6e2c225cba16",
+          "features": 1,
+          "bbox": [
+            -178.18574,
+            -14.319431,
+            -176.1256,
+            -13.208917
+          ],
+          "geometry_types": {
+            "MultiPolygon": 1
+          },
+          "properties": [
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType"
+          ],
+          "preview": "data/earth/WLF/preview/WLF_ADM0.preview.geojson",
+          "preview_bytes": 352,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "public-domain",
+          "src_provider": "Natural Earth"
+        }
+      ]
+    },
+    {
+      "body": "earth",
+      "iso_a3": "WSM",
+      "iso_a2": "WS",
+      "m49_region": "Polynesia",
+      "name": {
+        "en": "Samoa",
+        "es": "Samoa"
+      },
+      "status": "review",
+      "manifest": "data/earth/WSM/manifest.json",
+      "license": "mixed",
+      "licenses": [
+        "CC-BY-4.0",
+        "public-domain"
+      ],
+      "levels": [
+        "ADM0",
+        "ADM2"
+      ],
+      "municipal_level": "ADM2",
+      "terms": {
+        "adm1": {
+          "en": "District",
+          "es": "Distrito"
+        },
+        "municipal": {
+          "en": "Electoral district",
+          "es": "Distrito electoral"
+        }
+      },
+      "crs": {
+        "authority": "OGC",
+        "code": "CRS84",
+        "epsg": 4326
+      },
+      "source": {
+        "name": "geoBoundaries (gbOpen)",
+        "url": "https://www.geoboundaries.org/",
+        "retrieved": "2026-12-02",
+        "license": "mixed",
+        "licenses": [
+          "CC-BY-4.0",
+          "public-domain"
+        ]
+      },
+      "notes": "Districts (ADM1) are copyleft (CC-BY-SA) and not published, so the electoral districts have no ADM1 above them.",
+      "datasets": [
+        {
+          "level": "ADM0",
+          "path": "data/earth/WSM/WSM_ADM0.geojson",
+          "bytes": 3557,
+          "sha256": "2f17a482897d241a751b584e3d837e60f9cad4c9d9a85226e68c79e2fe6c9225",
+          "features": 1,
+          "bbox": [
+            -172.782582,
+            -14.05283,
+            -171.437693,
+            -13.462823
+          ],
+          "geometry_types": {
+            "MultiPolygon": 1
+          },
+          "properties": [
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType"
+          ],
+          "preview": "data/earth/WSM/preview/WSM_ADM0.preview.geojson",
+          "preview_bytes": 486,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "public-domain",
+          "src_provider": "Natural Earth"
+        },
+        {
+          "level": "ADM2",
+          "path": "data/earth/WSM/WSM_ADM2.geojson",
+          "bytes": 64631,
+          "sha256": "9473bfe0c8aed50b6a74738e9aa6a336568eb8e05e25b345125c2a2af49bdf36",
+          "features": 43,
+          "bbox": [
+            -172.802764,
+            -14.048691,
+            -171.423996,
+            -13.440336
+          ],
+          "geometry_types": {
+            "MultiPolygon": 4,
+            "Polygon": 39
+          },
+          "properties": [
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "preview": "data/earth/WSM/preview/WSM_ADM2.preview.geojson",
+          "preview_bytes": 15206,
+          "simplification": {
+            "method": "visvalingam",
+            "tolerance_m": 100
+          },
+          "license": "CC-BY-4.0",
+          "src_provider": "Pacific Data Hub, SPC Statistics for Development Division (SDD)",
+          "src_year": "2011"
         }
       ]
     },

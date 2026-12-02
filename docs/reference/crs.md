@@ -96,8 +96,10 @@ the antimeridian rather than using coordinates outside the −180…180 range.
 The pipeline does this: `wgj finalize` cuts every polygon that runs past 180°,
 or jumps from about +180° to −180° between two vertices, into pieces on either
 side, and `wgj validate` fails on any longitude outside −180…180. Natural
-Earth and geoBoundaries already deliver most files cut, so the step changes
-none of the data published before Oceania.
+Earth and geoBoundaries already deliver their files cut, so the step has
+changed no published file so far, Oceania's included. Besides the United
+States and Russia, the files that span 180° are Fiji's, Kiribati's, New
+Zealand's (the Chatham Islands) and the US Minor Outlying Islands'.
 
 This is not hypothetical:
 

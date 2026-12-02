@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "MNP",
+  "iso_a2": "MP",
+  "m49_region": "Micronesia",
+  "name": {
+    "en": "Northern Mariana Islands",
+    "es": "Islas Marianas del Norte"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "ok",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "public-domain"
+  },
+  "notes": "A commonwealth of the United States, with no first level: geoBoundaries' ADM2 holds its four municipalities.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/MNP/MNP_ADM0.geojson",
+      "bytes": 4507,
+      "sha256": "cc91fccea0b3e17d285a833496d324949be5c056b8926abbaecc905745c99927",
+      "features": 1,
+      "bbox": [
+        144.90211,
+        14.110663,
+        145.868907,
+        20.555406
+      ],
+      "geometry_types": {
+        "MultiPolygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/MNP/preview/MNP_ADM0.preview.geojson",
+      "preview_bytes": 543,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    },
+    {
+      "level": "ADM2",
+      "path": "data/earth/MNP/MNP_ADM2.geojson",
+      "bytes": 17309,
+      "sha256": "8cbf21a09c3ca3a2c43eb381e61b95135224de94e3d91b136265a4470deb6e2c",
+      "features": 4,
+      "bbox": [
+        144.886331,
+        14.110571,
+        146.064525,
+        20.553802
+      ],
+      "geometry_types": {
+        "MultiPolygon": 2,
+        "Polygon": 2
+      },
+      "properties": [
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/MNP/preview/MNP_ADM2.preview.geojson",
+      "preview_bytes": 1602,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "United States Census Bureau, MAF/TIGER",
+      "src_year": "2021"
+    }
+  ]
+}

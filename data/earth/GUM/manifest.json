@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "GUM",
+  "iso_a2": "GU",
+  "m49_region": "Micronesia",
+  "name": {
+    "en": "Guam",
+    "es": "Guam"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "ok",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "public-domain"
+  },
+  "notes": "An unincorporated territory of the United States, with no first level: geoBoundaries' ADM2 holds its 19 villages.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/GUM/GUM_ADM0.geojson",
+      "bytes": 1385,
+      "sha256": "77da74d033fde7d09459380bcf3e32da43a35e2600bf0c69665b70f60c0d13eb",
+      "features": 1,
+      "bbox": [
+        144.624197,
+        13.241034,
+        144.952159,
+        13.65412
+      ],
+      "geometry_types": {
+        "Polygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/GUM/preview/GUM_ADM0.preview.geojson",
+      "preview_bytes": 336,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    },
+    {
+      "level": "ADM2",
+      "path": "data/earth/GUM/GUM_ADM2.geojson",
+      "bytes": 24012,
+      "sha256": "c2a4b36f3e0533dc0218ca201cadf2bc97e35bd7e7b17616359c102e6297a1a7",
+      "features": 19,
+      "bbox": [
+        144.618068,
+        13.234189,
+        144.956622,
+        13.654383
+      ],
+      "geometry_types": {
+        "MultiPolygon": 1,
+        "Polygon": 18
+      },
+      "properties": [
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/GUM/preview/GUM_ADM2.preview.geojson",
+      "preview_bytes": 5918,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "United States Census Bureau, MAF/TIGER",
+      "src_year": "2021"
+    }
+  ]
+}

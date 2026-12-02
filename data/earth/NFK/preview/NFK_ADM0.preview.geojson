@@ -1,0 +1,3 @@
+{"type":"FeatureCollection","bbox":[167.9264,-29.0663,167.985,-28.9975],"features":[
+{"type":"Feature","id":"NFK:ADM0:NFK","properties":{"shapeName":"Norfolk Island","shapeISO":"NFK","shapeType":"ADM0"},"geometry":{"type":"Polygon","coordinates":[[[167.9841,-29.0178],[167.9265,-28.9975],[167.9264,-29.0663],[167.985,-29.0593],[167.9841,-29.0178]]]}}
+]}

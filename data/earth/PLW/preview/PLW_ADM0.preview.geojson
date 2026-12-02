@@ -1,0 +1,3 @@
+{"type":"FeatureCollection","bbox":[134.4876,7.361,134.6582,7.7194],"features":[
+{"type":"Feature","id":"PLW:ADM0:PLW","properties":{"shapeName":"Palau","shapeISO":"PLW","shapeType":"ADM0"},"geometry":{"type":"Polygon","coordinates":[[[134.6482,7.7194],[134.635,7.6293],[134.5691,7.6137],[134.4876,7.4699],[134.5238,7.361],[134.6011,7.3836],[134.5942,7.4211],[134.6582,7.5911],[134.6482,7.7194]]]}}
+]}

@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "COK",
+  "iso_a2": "CK",
+  "m49_region": "Polynesia",
+  "name": {
+    "en": "Cook Islands",
+    "es": "Islas Cook"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "ok",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "public-domain"
+  },
+  "notes": "Self-governing in free association with New Zealand; geoBoundaries publishes ADM0 only.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/COK/COK_ADM0.geojson",
+      "bytes": 3564,
+      "sha256": "31aeb2cfc04d06d34da9fac80d0884f3239f31dbd4eea4b5157d82887fb9465b",
+      "features": 1,
+      "bbox": [
+        -165.824534,
+        -21.938897,
+        -157.312815,
+        -8.94671
+      ],
+      "geometry_types": {
+        "MultiPolygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/COK/preview/COK_ADM0.preview.geojson",
+      "preview_bytes": 476,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    }
+  ]
+}

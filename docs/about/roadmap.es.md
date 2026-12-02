@@ -216,6 +216,51 @@ También pendiente en este continente:
       87 provincias de Filipinas, los 64 distritos de Bangladés y los
       distritos de Myanmar y de Camboya
 
+## Hecho — Oceanía
+
+**26 territorios, 46 datasets, 1.391 features.** El mismo pipeline y las
+mismas fuentes: contornos de Natural Earth, primer nivel y nivel municipal de
+geoBoundaries solo con licencias permisivas, leídos del mismo commit fijado.
+No se sumó ninguna licencia: los datos de Australia y Nueva Zelanda son CC BY
+4.0, que ya estaba en la lista permitida.
+
+Seis territorios tienen primer nivel y nivel municipal: Australia, Fiyi,
+Micronesia, Nueva Zelanda, Papúa Nueva Guinea y las Islas Salomón. Niue y
+Nauru publican su primer nivel, que es su nivel local. Samoa Americana, Guam,
+las Islas Marianas del Norte, Tonga, Vanuatu y Samoa tienen nivel municipal
+sin un ADM1 encima. Doce territorios publican solo su contorno.
+
+Fiyi, Kiribati, Nueva Zelanda y las Islas Ultramarinas Menores de EE. UU.
+cruzan el antimeridiano. Natural Earth y geoBoundaries los entregan ya
+cortados en los 180°, así que `wgj finalize` no tuvo nada que cortar; de lo
+contrario los habría cortado, y `wgj validate` comprueba que ninguna longitud
+salga de −180…180. Sus bounding boxes abarcan casi todo el globo (ver
+[CRS](../reference/crs.md#el-antimeridiano)).
+
+**Tres territorios no publican nada.** La Isla de Navidad y las Islas Cocos
+(Keeling) son una sola unidad sin código ISO en Natural Earth, y Tokelau no
+aparece; geoBoundaries no tiene subdivisiones de ninguno.
+
+### Huecos de cobertura
+
+**Siete territorios no tienen aquí divisiones de primer nivel** porque su
+ADM1 en geoBoundaries es ODbL (Kiribati, Islas Marshall, Palaos, Tonga,
+Tuvalu, Vanuatu) o CC-BY-SA (Samoa). En Islas Marshall, Palaos y Tuvalu el
+primer nivel es el gobierno local, así que no se publica nada bajo el
+contorno. Nueva Caledonia, Polinesia Francesa, Wallis y Futuna, las Islas
+Cook, Pitcairn, la Isla Norfolk, las Islas Heard y McDonald y las Islas
+Ultramarinas Menores de EE. UU. no tienen nada bajo el contorno en origen.
+
+También pendiente en este continente:
+
+- [ ] Los tikina de Fiyi (copyleft) y los wards de las Islas Salomón (solo
+      con permiso directo) desde una fuente permisiva
+- [ ] El ADM2 de Nueva Zelanda mezcla autoridades territoriales con las 21
+      áreas de juntas locales de Auckland; una fuente nacional daría las 67
+      autoridades
+- [ ] Niveles intermedios que el pipeline aún no construye, entre ellos los
+      87 distritos de Papúa Nueva Guinea
+
 ## Siguiente — de repositorio de datos a plataforma
 
 América demostró el pipeline. Las próximas releases convierten el repositorio en
@@ -285,11 +330,6 @@ por `id`. Sin servidor de por medio — descargan archivos estáticos. Ver
 - [x] Retirados los shims de compatibilidad `scripts/*.py` que quedaron de la
       Fase 2
 
-## Siguiente — los demás continentes
-
-Oceanía, reutilizando el pipeline. El pipeline ya corta los polígonos en el
-antimeridiano para ella.
-
 ## Más adelante — cobertura global
 
 - [ ] ADM0 de todos los países (Natural Earth es el punto de partida obvio)
@@ -352,7 +392,11 @@ Registrados, no escondidos.
 | Códigos y nombres de primer nivel ausentes o erróneos en origen: todas las provincias de China llevan `CHN` y Guangdong se llama «Guangzhou Province»; la unidad de nivel de condado de Macao no tiene nombre; Côn Đảo aparece como una 64.ª provincia de Vietnam con el código de Bà Rịa–Vũng Tàu | CHN, VNM | Corregido en `shapeiso_fixes.json` y `name_fixes.json` |
 | Taiwán, Hong Kong y Macao son territorios propios y también unidades del primer nivel de China | TWN, HKG, MAC, CHN ADM1 | Por diseño, como los listan ISO 3166-1 y 3166-2; ver [Fronteras disputadas](disputed-boundaries.md) |
 | Asignación del nivel municipal sin verificar en 21 territorios | ARM, BGD, CHN, GEO, IDN, KHM, KOR, LKA, MDV, MMR, MYS, NPL, PAK, PHL, PRK, PSE, SGP, SYR, TLS, UZB, VNM | Marcados `verify` y publicados como `review` |
-| Archivos heredados aún en la raíz | `comunas.geojson` y compañía | Obsoletos; se mantienen durante la serie 1.x y se retiran en v2.0.0 |
+| 7 territorios sin ADM1 con licencia permisiva | Oceanía | Pendiente de fuente permisiva |
+| Diez nombres de Nueva Zelanda con macrones llegan con doble codificación (`Å\u008ctorohanga`) | NZL ADM2 | Corregido en `name_fixes.json` |
+| 4 unidades municipales no se solapan con ningún ADM1 | FJI ADM2 (Rotuma), FSM ADM2 (Eauripik), SLB ADM2 (2) | Se conservan en partes `unassigned` |
+| Isla de Navidad, Islas Cocos (Keeling) y Tokelau no publican nada | CXR, CCK, TKL | Sin contorno en Natural Earth con sus códigos, sin subdivisiones en origen |
+| Asignación del nivel municipal sin verificar en 9 territorios | ASM, AUS, FJI, FSM, NZL, PNG, SLB, VUT, WSM | Marcados `verify` y publicados como `review` || Archivos heredados aún en la raíz | `comunas.geojson` y compañía | Obsoletos; se mantienen durante la serie 1.x y se retiran en v2.0.0 |
 
 ## No previsto
 
