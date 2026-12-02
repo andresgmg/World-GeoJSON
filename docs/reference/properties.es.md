@@ -58,7 +58,7 @@ países, no solo en Chile:
 | Clave | Tipo | Significado | Presente en |
 |---|---|---|---|
 | `adm1ISO` | cadena | Clave de la unidad ADM1 a la que pertenece la feature — el código que da nombre a su parte partida | Cada feature por debajo de ADM1 en un país que publica ADM1 (13.181 features), tanto en los archivos combinados de nivel como en las partes. `"unassigned"` en las 12 features cuyo padre no se pudo determinar (ARG 8, BRA 3, USA 1). No en el propio ADM1 |
-| `parentISO` | cadena | Clave del padre en el **nivel publicado anterior** | Cada feature que tiene un nivel padre en el catálogo: el ISO3 en ADM1 (`"CHL"`), la región en las provincias de Chile (`"CL-MA"`), la provincia en las comunas de Chile (`"014"`), el estado en los condados de EE.UU. (`"US-SD"`) |
+| `parentISO` | cadena | Clave del padre en el **nivel publicado anterior**, saltando los niveles intermedios: estos y el tier municipal de abajo apuntan a ADM1 (ver [Niveles administrativos](admin-levels.md#niveles-intermedios)) | Cada feature que tiene un nivel padre en el catálogo: el ISO3 en ADM1 (`"CHL"`), la región en las provincias de Chile (`"CL-MA"`), la provincia en las comunas de Chile (`"014"`), el estado en los condados de EE.UU. (`"US-SD"`) |
 | `parentID` | cadena | El `id` de la feature padre, listo para un join | 82.983 features. Ausente en ADM0, en las features `"unassigned"` y donde no se publica ningún nivel padre — el ADM4 de Guadalupe, Martinica, Reunión y Mayotte y el ADM3 de la Guayana Francesa, territorios sin ADM0 en el catálogo |
 
 La comuna chilena de Camiña lleva las tres a la vez: `adm1ISO` es su región

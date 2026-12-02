@@ -68,6 +68,8 @@
           "properties": {
             "adm1": { "$ref": "manifest.schema.json#/$defs/localised" },
             "adm2": { "$ref": "manifest.schema.json#/$defs/localised" },
+            "adm3": { "$ref": "manifest.schema.json#/$defs/localised" },
+            "adm4": { "$ref": "manifest.schema.json#/$defs/localised" },
             "municipal": { "$ref": "manifest.schema.json#/$defs/localised" }
           }
         },

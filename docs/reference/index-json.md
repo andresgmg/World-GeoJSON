@@ -74,7 +74,7 @@ Chile's entry, with the datasets abridged:
 | `license`, `licenses` | Roll-up of `datasets[].license`: the single value, or `"mixed"`, and the sorted distinct values |
 | `levels` | The published levels, in order |
 | `municipal_level` | Which level is the municipal tier, or `null` when none is published |
-| `terms` | Local names of the tiers in both languages — `adm1`, `adm2` where one exists, `municipal` — from `pipeline/src/wgj/tables/countries.json`. Present when the registry defines them |
+| `terms` | Local names of the tiers in both languages — `adm1`, `adm2`/`adm3`/`adm4` for each published intermediate level (and Chile's provinces), `municipal` — from `pipeline/src/wgj/tables/countries.json`. Present when the registry defines them |
 | `crs`, `source`, `notes` | As in the manifest; `notes` only where the manifest has one |
 | `datasets` | The manifest's `datasets` array, **verbatim** — paths, `bytes`, `sha256`, `features`, `bbox`, `properties`, previews and split `parts`, exactly as [Manifest format](manifest.md#per-dataset-datasets) describes |
 

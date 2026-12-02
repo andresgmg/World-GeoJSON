@@ -198,6 +198,15 @@ wgj finalize data/earth/USA
 y después previews, manifiesto, índice y validación como siempre. Así es como
 `USA/ADM2/SU-SD.geojson` pasó a ser `US-SD.geojson`.
 
+Para agregar los niveles intermedios de un país (`intermediate_levels` en
+`countries.json`) sin reconstruir sus otros niveles, `--intermediate` construye
+solo esos, uniéndolos al ADM1 commiteado, y finaliza el país:
+
+```bash
+wgj fetch --iso3 ITA
+wgj build --intermediate ITA
+```
+
 ## 3. Previews
 
 ```bash

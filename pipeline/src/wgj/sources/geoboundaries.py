@@ -1,4 +1,4 @@
-"""geoBoundaries gbOpen — first-level and municipal tiers, permissive licences only."""
+"""geoBoundaries gbOpen — ADM1, intermediate and municipal tiers, permissive licences only."""
 
 from __future__ import annotations
 
@@ -12,7 +12,7 @@ from pathlib import Path
 from wgj.geojson_io import feature_count
 from wgj.mapshaper import js_expr, run_mapshaper
 from wgj.paths import CACHE, earth
-from wgj.registry import shapeiso_fixes
+from wgj.registry import intermediate_levels, shapeiso_fixes
 from wgj.simplify import SIZE_BUDGET, simplify
 from wgj.text import slug
 
@@ -239,6 +239,96 @@ def build_gb_municipal(
     return result
 
 
+def build_gb_intermediate(
+    iso3: str, level: str, out_dir: Path, adm1_path: Path | None
+) -> dict | None:
+    """Build one level between ADM1 and the municipal tier as a single file.
+
+    These levels are small (Italy's 107 provinces, France's 96 departments),
+    so they are never split. Each feature gets its ADM1 parent from the same
+    largest-overlap join as the municipal tier, written as `adm1ISO`; wgj.finalize
+    turns it into `parentISO`/`parentID`. Features that overlap no ADM1 are
+    kept with `adm1ISO: "unassigned"`.
+    """
+    src = gb_source(iso3, level)
+    if not src:
+        return None
+
+    dest = out_dir / f"{iso3}_{level}.geojson"
+    simp = simplify(
+        src,
+        dest,
+        extra=[
+            "-each",
+            js_expr(
+                {
+                    "shapeISO": "shapeISO && shapeISO !== 'None' ? shapeISO : ''",
+                    "shapeGroup": f"'{iso3}'",
+                    "shapeType": f"'{level}'",
+                    "src_shape_id": "shapeID",
+                }
+            ),
+            "-filter-fields",
+            "shapeName,shapeISO,shapeGroup,shapeType,src_shape_id",
+        ],
+    )
+    result: dict = {"level": level, "simplification": simp}
+    if adm1_path:
+        with tempfile.TemporaryDirectory() as tmp:
+            joined = Path(tmp) / "joined.geojson"
+            unmatched = assign_parents(dest, adm1_path, joined)
+            shutil.copyfile(joined, dest)
+        if unmatched:
+            result["unassigned"] = unmatched
+            print(f"      {unmatched} of {feature_count(dest)} features have no ADM1 parent")
+    if dest.stat().st_size > SIZE_BUDGET:
+        raise SystemExit(
+            f"{dest.name}: over the per-file ceiling and intermediate levels are not split"
+        )
+    return result
+
+
+def build_gb_intermediates(
+    iso3: str, entry: dict, out_dir: Path, adm1_path: Path | None
+) -> list[dict]:
+    results = []
+    for level in intermediate_levels(entry):
+        print(f"  {level} (intermediate)")
+        r = build_gb_intermediate(iso3, level, out_dir, adm1_path)
+        if r:
+            results.append(r)
+        else:
+            print("      not available under a permissive licence")
+    return results
+
+
+def build_intermediate_only(iso3: str, entry: dict) -> list[dict]:
+    """Build only the intermediate levels, against the committed ADM1.
+
+        wgj build --intermediate ITA FRA
+
+    ADM0, ADM1 and the municipal tier are left exactly as committed, so adding
+    a level does not churn every other file of the country. The join key is
+    taken from each committed ADM1 feature's id, which is what wgj.finalize
+    resolves `parentISO` against.
+    """
+    out_dir = earth() / iso3
+    if not intermediate_levels(entry):
+        raise SystemExit(f"{iso3}: no intermediate_levels in the registry")
+    if not out_dir.exists():
+        raise SystemExit(f"{iso3}: not built yet; run a full `wgj build {iso3}`")
+    adm1 = out_dir / f"{iso3}_ADM1.geojson"
+    with tempfile.TemporaryDirectory() as tmp:
+        keyed: Path | None = None
+        if adm1.exists():
+            keyed = Path(tmp) / "adm1.geojson"
+            data = json.loads(adm1.read_text("utf-8"))
+            for f in data["features"]:
+                f["properties"] = {"shapeISO": f["id"].split(":", 2)[2]}
+            keyed.write_text(json.dumps(data), "utf-8")
+        return build_gb_intermediates(iso3, entry, out_dir, keyed)
+
+
 def split_by_adm1(iso3: str, level: str, combined: Path, adm1_path: Path, split_dir: Path) -> int:
     """Attach ADM1 parents to `combined` and write one part per parent.
 
@@ -391,6 +481,8 @@ def build_geoboundaries(iso3: str, entry: dict) -> list[dict]:
             print(f"      {fixed} shapeISO value(s) corrected from shapeiso_fixes.json")
     else:
         print("      not available under a permissive licence")
+
+    results += build_gb_intermediates(iso3, entry, out_dir, adm1_path)
 
     level = entry.get("municipal_level")
     if level and level != "ADM1":

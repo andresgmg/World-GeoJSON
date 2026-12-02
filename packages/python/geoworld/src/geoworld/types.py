@@ -84,6 +84,8 @@ class Dataset(TypedDict):
 class Terms(TypedDict, total=False):
     adm1: Localised
     adm2: Localised
+    adm3: Localised
+    adm4: Localised
     municipal: Localised
 
 

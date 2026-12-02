@@ -45,6 +45,8 @@ geoBoundaries publica sus comunas.
 ## El nivel municipal va partido por ADM1, cuando existe un ADM1
 
 El nivel más profundo que publica este proyecto es el **tier municipal**.
+(Los niveles intermedios de arriba son pequeños y siempre van en un solo
+archivo para todo el país.)
 Siempre que el país también tenga un ADM1 en este repositorio, ese tier va
 partido en un archivo por cada padre ADM1:
 

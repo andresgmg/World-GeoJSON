@@ -51,7 +51,8 @@ multipaís que agrupe por nivel.
 
 Este proyecto publica tres cosas por país: el contorno (ADM0), las divisiones de
 primer nivel (ADM1) y el **tier municipal** — el nivel de gobierno local en el
-que la gente vive de verdad. Ahí se detiene.
+que la gente vive de verdad — y, donde la fuente los tiene con licencia
+abierta, los **niveles intermedios** entre ambos (ver abajo).
 
 El tier municipal es un objetivo *semántico*, no un número de nivel, y su número
 varía:
@@ -79,6 +80,25 @@ Los niveles más profundos — los *corregimientos* de Panamá, los *distritos* 
 Costa Rica — quedan fuera de alcance. Existen en pocos países, los tamaños de
 archivo crecen mucho y casi nadie los necesita.
 
+## Niveles intermedios
+
+Entre ADM1 y el tier municipal muchos países tienen uno o dos niveles más: los
+*départements* y *arrondissements* de Francia, las *regioni* y *province* de
+Italia, los *okresy* de Chequia. Desde la v1.4.0 se publican donde
+geoBoundaries los tiene con licencia permisiva. Qué niveles se construyen, y
+cómo se llaman, figura por país como `intermediate_levels` en
+`pipeline/src/wgj/tables/countries.json`.
+
+- **Un archivo por nivel para todo el país** (`ITA_ADM3.geojson`), nunca
+  partido: el más grande tiene unos cientos de unidades.
+- **Cada feature apunta a su ADM1**, no al nivel intermedio de arriba:
+  geoBoundaries no trae referencia al padre, así que se deriva con el mismo
+  join espacial de mayor solapamiento que el tier municipal. El tier municipal
+  también mantiene ADM1 como padre: el `parentID` de un *comune* italiano es
+  su macrorregión, no su provincia.
+- Los niveles con licencia copyleft o no comercial (los cantones de Francia,
+  las provincias de España, los *powiaty* de Polonia…) no se publican.
+
 El nivel municipal va **partido en un archivo por padre ADM1 siempre que exista
 un ADM1**. Cuarenta territorios tienen tier municipal pero ningún ADM1 aquí
 (sobre todo porque su ADM1 en geoBoundaries es copyleft), así que publican un
@@ -91,6 +111,7 @@ un ADM1**. Cuarenta territorios tienen tier municipal pero ningún ADM1 aquí
   necesitan y los que están disponibles con licencia abierta de forma más
   fiable.
 - **El tier municipal donde exista una fuente con licencia abierta.**
+- **Los niveles intermedios** donde la misma fuente los tenga con licencia abierta.
 
 Una entrada de país con solo ADM1 es bienvenida. La cobertura parcial es normal
 y el catálogo muestra exactamente qué niveles existen para cada entrada.
@@ -110,7 +131,8 @@ Cuando se aportan varios niveles de un país:
 - La unión de las features ADM1 **debería** igualar el contorno ADM0, dentro de
   la tolerancia de la geometría de origen.
 - Las features **deben** llevar una referencia a su padre, y la llevan, en
-  todas partes: `parentID` — el `id` de la feature padre — y `parentISO` en
+  todas partes (los niveles intermedios y el tier municipal apuntan a ADM1):
+  `parentID` — el `id` de la feature padre — y `parentISO` en
   cada feature que tiene un nivel padre en el catálogo, y `adm1ISO` en cada
   feature por debajo de un ADM1. En los datos de geoBoundaries el padre se
   deriva por unión espacial de mayor solapamiento, porque la fuente no entrega

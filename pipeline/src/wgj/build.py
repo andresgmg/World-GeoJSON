@@ -31,7 +31,12 @@ from wgj.licensing import spdx
 from wgj.paths import earth
 from wgj.registry import CONTINENTS, countries, resolve_targets
 from wgj.sources import SOURCE_INFO
-from wgj.sources.geoboundaries import build_geoboundaries, gb_metadata, resplit_municipal
+from wgj.sources.geoboundaries import (
+    build_geoboundaries,
+    build_intermediate_only,
+    gb_metadata,
+    resplit_municipal,
+)
 from wgj.sources.ide_chile import build_chile
 from wgj.sources.natural_earth import build_adm0
 
@@ -57,6 +62,11 @@ def main(argv: list[str] | None = None) -> int:
         action="store_true",
         help="re-derive municipal parts from the committed files instead of building",
     )
+    ap.add_argument(
+        "--intermediate",
+        action="store_true",
+        help="build only the registry's intermediate levels, against the committed ADM1",
+    )
     args = ap.parse_args(argv)
     targets = resolve_targets(args.iso3, args.continent)
 
@@ -78,6 +88,25 @@ def main(argv: list[str] | None = None) -> int:
 
         if args.skip_existing and (earth() / iso3).exists():
             skipped.append(iso3)
+            continue
+
+        if args.intermediate:
+            if entry.get("source") != "geoboundaries":
+                raise SystemExit(f"{iso3}: --intermediate only applies to geoBoundaries countries")
+            print(f"\n{iso3} — {entry['name']['en']}: intermediate levels only")
+            results = build_intermediate_only(iso3, entry)
+            if not results:
+                failed.append(iso3)
+                continue
+            built.append(iso3)
+            record_provenance(iso3, results, retrieved)
+            from wgj.finalize import Country
+
+            country = Country(earth() / iso3)
+            country.finalize()
+            for w in country.warnings:
+                print(f"      ! {w}")
+            country.write()
             continue
 
         print(f"\n{iso3} — {entry['name']['en']} ({entry.get('source')})")

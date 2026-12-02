@@ -49,9 +49,16 @@ def country_entry(mpath: Path) -> dict:
     entry["municipal_level"] = reg.get("municipal_level")
 
     terms = {}
-    for key, out in (("adm1_term", "adm1"), ("adm2_term", "adm2"), ("municipal_term", "municipal")):
-        if reg.get(key):
-            terms[out] = reg[key]
+    if reg.get("adm1_term"):
+        terms["adm1"] = reg["adm1_term"]
+    if reg.get("adm2_term"):
+        terms["adm2"] = reg["adm2_term"]
+    # Only levels actually published, so a term never names a missing file.
+    for level, term in (reg.get("intermediate_levels") or {}).items():
+        if level in entry["levels"]:
+            terms[level.lower()] = term
+    if reg.get("municipal_term"):
+        terms["municipal"] = reg["municipal_term"]
     if terms:
         entry["terms"] = terms
 
