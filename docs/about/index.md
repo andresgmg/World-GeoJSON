@@ -27,13 +27,13 @@ over](../reference/planetary.md).
 
 | | |
 |---|---|
-| Territories | 166 (the Americas 55, Europe 51, Africa 60) |
-| Datasets | 317 |
-| Features | 83,394 |
+| Territories | 217 (the Americas 55, Europe 51, Africa 60, Asia 51) |
+| Datasets | 423 |
+| Features | 95,793 |
 | Bodies | 1 of 3 planned |
 | Data licence | Permissive only, recorded per dataset |
 
-Asia and Oceania follow, one continent per release. See
+Oceania follows in the next release. See
 [Roadmap](roadmap.md).
 
 The four legacy files in the repository root predate the conventions and are

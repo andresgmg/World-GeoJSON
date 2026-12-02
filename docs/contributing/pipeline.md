@@ -166,6 +166,7 @@ hand:
 | Registry | What goes in it |
 |---|---|
 | `pipeline/src/wgj/tables/shapeiso_fixes.json` | Corrections to upstream `shapeISO` values, keyed by ISO3, level and the feature's `src_shape_id` (`"*"` addresses every feature of a level; a value of `""` clears the code). Only documented upstream errors: the corrected value is the ISO 3166-2 code of the unit named in `shapeName`. Four entries today — `SU-SD` → `US-SD`, `MX-MEX` → `MX-CMX`, `EC-H` → `EC-X`, and Belize's ADM2 codes cleared |
+| `pipeline/src/wgj/tables/name_fixes.json` | Corrections to upstream `shapeName` values, addressed the same way. Only documented upstream errors: a missing name, or a name that is not the unit's (China's Guangdong, upstream "Guangzhou Province") |
 | `pipeline/src/wgj/tables/id_overrides.json` | Manual `id` keys, addressed the same way, the value being the part after `{ISO3}:{LEVEL}:`. For when the automatic rule would collide or mislead. Empty today |
 
 Do not use either to invent a code: a unit without an ISO 3166-2 code keeps
@@ -332,7 +333,7 @@ The pipeline is the Python package `wgj` under `pipeline/` —
 |---|---|
 | `wgj.cli` | The `wgj` command: one subcommand per step, plus `all` |
 | `wgj.paths` | Where things live; `WGJ_DATA` points the package at another data tree |
-| `wgj.registry` | Loads the tables in `pipeline/src/wgj/tables/` — `countries.json`, `shapeiso_fixes.json`, `id_overrides.json`, `iso3166_2.json` |
+| `wgj.registry` | Loads the tables in `pipeline/src/wgj/tables/` — `countries.json`, `shapeiso_fixes.json`, `name_fixes.json`, `id_overrides.json`, `iso3166_2.json` |
 | `wgj.licensing` | Upstream licence text mapped onto SPDX ids, and the allow-list |
 | `wgj.levels`, `wgj.text` | The ADM levels and the file names built on them; small text helpers |
 | `wgj.geojson_io` | Streaming scan, SHA-256, the canonical writer |

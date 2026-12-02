@@ -6,6 +6,24 @@ data in [Versioning & stability](versioning.md).
 
 ## Unreleased
 
+### Added — Asia
+
+- **51 territories, 106 datasets, 12,399 features**, bringing the repository
+  to 217 territories, 423 datasets and 95,793 features. Same sources and the
+  same pinned geoBoundaries commit. Twenty territories have both tiers; India
+  and Turkmenistan a first level only; Qatar's municipalities are its first
+  level; twelve a municipal tier without an ADM1 above it; sixteen the
+  outline only.
+- **Cyprus** is Natural Earth's Cyprus, Northern Cyprus and the UN buffer
+  zone dissolved into one, and **Kazakhstan** includes Baikonur (`NE_MERGE`).
+  Taiwan is `TWN`. Kashmir, Palestine, the Golan Heights, Abkhazia, South
+  Ossetia and the South China Sea follow Natural Earth's default view; all
+  are new cases in [Disputed boundaries](disputed-boundaries.md).
+- `SG-ODL-1.0`, the Singapore Open Data Licence, joins the allow-list.
+- `name_fixes.json` corrects upstream `shapeName` values, as
+  `shapeiso_fixes.json` does codes: China's Guangdong and Ningxia, and
+  Macao's unnamed county-level unit.
+
 ### Added — pipeline
 
 - `wgj finalize` cuts polygons that cross the antimeridian at 180°

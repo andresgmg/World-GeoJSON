@@ -6,6 +6,25 @@ datos según [Versionado y estabilidad](versioning.md).
 
 ## Sin publicar
 
+### Añadido — Asia
+
+- **51 territorios, 106 datasets, 12.399 features**, con lo que el
+  repositorio llega a 217 territorios, 423 datasets y 95.793 features. Mismas
+  fuentes y mismo commit fijado de geoBoundaries. Veinte territorios tienen
+  ambos niveles; India y Turkmenistán solo el primero; los municipios de Catar
+  son su primer nivel; doce tienen nivel municipal sin ADM1 encima; dieciséis
+  solo el contorno.
+- **Chipre** es la unión de Chipre, Chipre del Norte y la zona de
+  amortiguación de la ONU de Natural Earth, y **Kazajistán** incluye Baikonur
+  (`NE_MERGE`). Taiwán es `TWN`. Cachemira, Palestina, los Altos del Golán,
+  Abjasia, Osetia del Sur y el mar de China Meridional siguen la vista por
+  defecto de Natural Earth; todos son casos nuevos en
+  [Fronteras disputadas](disputed-boundaries.md).
+- `SG-ODL-1.0`, la Singapore Open Data Licence, entra en la lista permitida.
+- `name_fixes.json` corrige valores `shapeName` del origen, como
+  `shapeiso_fixes.json` corrige códigos: Guangdong y Ningxia en China, y la
+  unidad sin nombre de Macao en el nivel de condado.
+
 ### Añadido — pipeline
 
 - `wgj finalize` corta en los 180° los polígonos que cruzan el antimeridiano

@@ -1,0 +1,20 @@
+{
+  "$comment": [
+    "Corrections to upstream `shapeName` values, applied by `wgj finalize`.",
+    "Keyed by ISO3, then level, then the feature's `src_shape_id` (the geoBoundaries",
+    "id). Every entry is a documented upstream error: a missing name, or a name",
+    "that is not the unit's.",
+    "",
+    "CHN ADM1: geoBoundaries names Guangdong 'Guangzhou Province' (its capital)",
+    "and doubles Ningxia's name. CHN ADM2: Macao comes with no name at all."
+  ],
+  "CHN": {
+    "ADM1": {
+      "43563684B64666899633249": "Ningxia Hui Autonomous Region",
+      "43563684B38891657012300": "Guangdong Province"
+    },
+    "ADM2": {
+      "17275852B34966799109471": "Macao"
+    }
+  }
+}

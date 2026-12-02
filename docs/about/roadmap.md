@@ -161,6 +161,56 @@ Also outstanding for this continent:
       Africa's 52 district and metropolitan municipalities, Kenya's
       sub-counties, Mali's cercles and Guinea's prefectures
 
+## Done — Asia
+
+**51 territories, 106 datasets, 12,399 features.** The same pipeline and
+sources: outlines from Natural Earth, first-level and municipal tiers from
+geoBoundaries under permissive licences only, read from the same pinned
+commit. One licence joined the allow-list: the Singapore Open Data Licence
+(`SG-ODL-1.0`), for Singapore's planning areas.
+
+Twenty territories have both a first level and a municipal tier:
+Afghanistan, Armenia, Bangladesh, Brunei, Bhutan, China, Georgia, Iraq,
+Israel, Jordan, South Korea, Lebanon, Myanmar, Nepal, Pakistan, the
+Philippines, North Korea, Palestine, Syria and Vietnam. India and
+Turkmenistan have a first level only; Qatar's municipalities are its first
+level. Hong Kong and Macao publish their outline only.
+
+Taiwan is published as `TWN`, as ISO 3166 lists it; China's first level from
+geoBoundaries also includes it, Hong Kong and Macao, as ISO 3166-2 does.
+Cyprus is Natural Earth's Cyprus, Northern Cyprus and the UN buffer zone
+dissolved into one, and Kazakhstan includes Baikonur. Kashmir, Palestine, the
+Golan Heights, Abkhazia, South Ossetia and the South China Sea follow Natural
+Earth's default view. All of them are in
+[Disputed boundaries](disputed-boundaries.md).
+
+### Coverage gaps
+
+**Twenty-six territories have no first-level divisions here** because their
+geoBoundaries ADM1 is ODbL (Bahrain, Cambodia, Cyprus, Indonesia, Iran,
+Japan, Kazakhstan, Kuwait, Kyrgyzstan, Laos, Malaysia, the Maldives,
+Mongolia, Oman, Saudi Arabia, Singapore, Sri Lanka, Taiwan, Tajikistan,
+Thailand, Timor-Leste, the United Arab Emirates, Uzbekistan, Yemen,
+Azerbaijan) or CC-BY-SA (Türkiye). Twelve of them have a permissively
+licensed municipal tier, published without an ADM1 above it.
+
+**Fourteen territories have no municipal tier here** because it is copyleft
+or not under a licence: Azerbaijan, Cyprus, India, Iran, Japan, Kazakhstan,
+Kuwait, Kyrgyzstan, Saudi Arabia, Taiwan, Tajikistan, Türkiye and
+Turkmenistan, plus Oman, whose wilayats are redistributed by direct
+permission, which is not a licence.
+
+Also outstanding for this continent:
+
+- [ ] Newer vintages where a reform has happened since: Vietnam (2025: 34
+      provinces, no districts), Indonesia (2022: four new provinces in
+      Papua), Nepal (2015: 77 districts) and China's county-level divisions
+      (2,391 upstream against about 2,850)
+- [ ] India's districts and Japan's municipalities from a permissive source
+- [ ] Intermediate levels the pipeline does not build yet, among them the
+      Philippines' 87 provinces, Bangladesh's 64 districts, Myanmar's
+      districts and Cambodia's districts
+
 ## Next — from data repository to platform
 
 The Americas proved the pipeline. The next releases turn the repository into
@@ -228,7 +278,8 @@ server involved — they fetch static files. See
 
 ## Next — the other continents
 
-One PR each, reusing the pipeline: Asia, Oceania.
+Oceania, reusing the pipeline. The pipeline already cuts polygons at the
+antimeridian for it.
 
 ## Later — global coverage
 
@@ -285,6 +336,12 @@ Tracked, not hidden.
 | Local government areas share their ISO region's code (Brikama and Kanifing are both in GM-W; Janjanbureh and Kuntaur in GM-M), so four are keyed by name | GMB ADM1 | Correct ISO codes; documented in `shapeiso_fixes.json` |
 | Upstream first-level codes were missing or malformed and are corrected in `shapeiso_fixes.json` | CIV (none), ZAF (no `ZA-` prefix), ZWE (not ISO), CAF, BEN, SDN | Fixed |
 | Western Sahara: Natural Earth draws the area west of the Moroccan berm inside Morocco | MAR ADM0, ESH ADM0 | Documented in [Disputed boundaries](disputed-boundaries.md) |
+| 26 territories have no permissively licensed ADM1 | Asia | Awaiting a permissive source |
+| 365 name-keyed ids carry a numeric suffix, mostly Cambodian communes and Mongolian sums that share a name in different provinces, whose first level is not published | KHM 204, MNG 62, CHN 34, PHL 32, VNM 12, THA 10, BGD 4, LAO 3, NPL 2, MDV 1, YEM 1 | Stable per data version; may renumber on an upstream refresh — pin a version |
+| 10 municipal units overlap no ADM1 parent | CHN ADM2 (5), VNM ADM2 (5) | Kept in `unassigned` parts |
+| Upstream first-level codes and names were missing or wrong: China's provinces all carry `CHN` and Guangdong is named "Guangzhou Province"; Macao's county-level unit has no name; Côn Đảo is a 64th Vietnamese province sharing Bà Rịa–Vũng Tàu's code | CHN, VNM | Fixed in `shapeiso_fixes.json` and `name_fixes.json` |
+| Taiwan, Hong Kong and Macao are both territories of their own and units of China's first level | TWN, HKG, MAC, CHN ADM1 | By design, as ISO 3166-1 and 3166-2 list them; see [Disputed boundaries](disputed-boundaries.md) |
+| Municipal tier assignment unverified for 21 territories | ARM, BGD, CHN, GEO, IDN, KHM, KOR, LKA, MDV, MMR, MYS, NPL, PAK, PHL, PRK, PSE, SGP, SYR, TLS, UZB, VNM | Marked `verify` and shipped as `review` |
 | Legacy files still at the repository root | `comunas.geojson` and friends | Deprecated; stay through 1.x, removed in v2.0.0 |
 
 ## Not planned

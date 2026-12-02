@@ -14,6 +14,7 @@ docs/reference/properties.md:
                   unique `shapeISO` when there is one; otherwise a name-based
                   key (`{adm1ISO}.{slug}` below the first level, `{slug}` at
                   it). Manual keys live in wgj/tables/id_overrides.json.
+- `shapeName`     Upstream errors corrected from wgj/tables/name_fixes.json.
 - `shapeISO`      Upstream errors corrected from wgj/tables/shapeiso_fixes.json;
                   an opaque geoBoundaries id (equal to `src_shape_id`) is
                   cleared to "" rather than passed off as a code.
@@ -46,7 +47,7 @@ from wgj.antimeridian import split_geometry
 from wgj.geojson_io import load, serialise
 from wgj.levels import LEVELS
 from wgj.paths import rel
-from wgj.registry import countries, id_overrides, shapeiso_fixes
+from wgj.registry import countries, id_overrides, name_fixes, shapeiso_fixes
 from wgj.text import slug
 
 STANDARD = ("shapeName", "shapeISO", "shapeGroup", "shapeType")
@@ -168,6 +169,7 @@ class Country:
         self.dir = d
         self.iso3 = d.name
         self.fixes = shapeiso_fixes().get(self.iso3, {})
+        self.names = name_fixes().get(self.iso3, {})
         self.overrides = id_overrides().get(self.iso3, {})
         self.warnings: list[str] = []
         self.outputs: dict[Path, bytes] = {}
@@ -210,8 +212,12 @@ class Country:
 
         # Fixes first, on every copy, so idents and codes agree.
         level_fixes = self.fixes.get(level, {})
+        level_names = self.names.get(level, {})
         for f in [*(combined or []), *(f for fs in parts.values() for f in fs)]:
             apply_fixes(f["properties"], level_fixes)
+            name = level_names.get(f["properties"].get("src_shape_id", ""))
+            if name:
+                f["properties"]["shapeName"] = name
 
         # Which ADM1 does each feature belong to? The split part's file name
         # is the parent's key; the combined file may lack the field.

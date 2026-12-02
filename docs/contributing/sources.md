@@ -39,13 +39,17 @@ else:
 | `OGL-Canada-2.0` | Canada |
 | `OGL-UK-3.0` | United Kingdom (Office for National Statistics) |
 | `DL-DE-BY-2.0` | Germany (Federal Agency for Cartography and Geodesy) |
+| `SG-ODL-1.0` | Singapore (data.gov.sg) — not an SPDX licence; this project's own id |
 
 Every entry requires attribution and nothing more: no share-alike, no
 non-commercial clause. `ODC-By-1.0` is the Open Data Commons licence that is
 **not** ODbL; the fetch filter tells them apart by name. Two permissive
 government licences found in Europe are not on the list because they are not
 SPDX licences and their terms could not be checked when Europe was built:
-swisstopo's (Switzerland) and INE's (Spain's provinces).
+swisstopo's (Switzerland) and INE's (Spain's provinces). In Asia, the Korea
+Open Government Licence Type 1 is not on it either: no published level needs
+it yet. "Direct permission" from a publisher (Oman, Solomon Islands, Vanuatu,
+Tuvalu) is not a licence and is refused.
 
 ## Green — use freely
 
