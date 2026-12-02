@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "WSM",
+  "iso_a2": "WS",
+  "m49_region": "Polynesia",
+  "name": {
+    "en": "Samoa",
+    "es": "Samoa"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "review",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "mixed",
+    "licenses": [
+      "CC-BY-4.0",
+      "public-domain"
+    ]
+  },
+  "notes": "Districts (ADM1) are copyleft (CC-BY-SA) and not published, so the electoral districts have no ADM1 above them.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/WSM/WSM_ADM0.geojson",
+      "bytes": 3557,
+      "sha256": "2f17a482897d241a751b584e3d837e60f9cad4c9d9a85226e68c79e2fe6c9225",
+      "features": 1,
+      "bbox": [
+        -172.782582,
+        -14.05283,
+        -171.437693,
+        -13.462823
+      ],
+      "geometry_types": {
+        "MultiPolygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/WSM/preview/WSM_ADM0.preview.geojson",
+      "preview_bytes": 486,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    },
+    {
+      "level": "ADM2",
+      "path": "data/earth/WSM/WSM_ADM2.geojson",
+      "bytes": 64631,
+      "sha256": "9473bfe0c8aed50b6a74738e9aa6a336568eb8e05e25b345125c2a2af49bdf36",
+      "features": 43,
+      "bbox": [
+        -172.802764,
+        -14.048691,
+        -171.423996,
+        -13.440336
+      ],
+      "geometry_types": {
+        "MultiPolygon": 4,
+        "Polygon": 39
+      },
+      "properties": [
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/WSM/preview/WSM_ADM2.preview.geojson",
+      "preview_bytes": 15206,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-4.0",
+      "src_provider": "Pacific Data Hub, SPC Statistics for Development Division (SDD)",
+      "src_year": "2011"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "KIR",
+  "iso_a2": "KI",
+  "m49_region": "Micronesia",
+  "name": {
+    "en": "Kiribati",
+    "es": "Kiribati"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "ok",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "public-domain"
+  },
+  "notes": "geoBoundaries' subdivisions for Kiribati are copyleft (ODbL); only the Natural Earth outline is published. The outline crosses the antimeridian and is cut at 180°.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/KIR/KIR_ADM0.geojson",
+      "bytes": 15520,
+      "sha256": "b40eed06a8e9ee4767ece8f17eef900f864c3d9fb05949f0d4e67c5a47825042",
+      "features": 1,
+      "bbox": [
+        -174.543406,
+        -11.461114,
+        176.850922,
+        4.72309
+      ],
+      "geometry_types": {
+        "MultiPolygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/KIR/preview/KIR_ADM0.preview.geojson",
+      "preview_bytes": 967,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "MHL",
+  "iso_a2": "MH",
+  "m49_region": "Micronesia",
+  "name": {
+    "en": "Marshall Islands",
+    "es": "Islas Marshall"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "ok",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "public-domain"
+  },
+  "notes": "geoBoundaries' municipalities are copyleft (ODbL); only the Natural Earth outline is published.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/MHL/MHL_ADM0.geojson",
+      "bytes": 4765,
+      "sha256": "e486983aada468db8b257946a5073ead1bd463629fa1e84c633cd6868ff0e7e5",
+      "features": 1,
+      "bbox": [
+        165.282237,
+        4.573798,
+        172.029796,
+        14.6105
+      ],
+      "geometry_types": {
+        "MultiPolygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/MHL/preview/MHL_ADM0.preview.geojson",
+      "preview_bytes": 516,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    }
+  ]
+}

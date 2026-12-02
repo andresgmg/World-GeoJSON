@@ -30,6 +30,7 @@ CONTINENTS: dict[str, set[str]] = {
         "Southern Asia",
         "Western Asia",
     },
+    "oceania": {"Australia and New Zealand", "Melanesia", "Micronesia", "Polynesia"},
 }
 
 

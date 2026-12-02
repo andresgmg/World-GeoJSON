@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "NCL",
+  "iso_a2": "NC",
+  "m49_region": "Melanesia",
+  "name": {
+    "en": "New Caledonia",
+    "es": "Nueva Caledonia"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "ok",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "public-domain"
+  },
+  "notes": "A French sui generis collectivity; geoBoundaries publishes ADM0 only.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/NCL/NCL_ADM0.geojson",
+      "bytes": 23608,
+      "sha256": "d7dd5fbeaecb723031a89d83fbf934e4264e20fc736f93d99096d02aa459e44c",
+      "features": 1,
+      "bbox": [
+        163.615733,
+        -22.670668,
+        171.343765,
+        -19.623712
+      ],
+      "geometry_types": {
+        "MultiPolygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/NCL/preview/NCL_ADM0.preview.geojson",
+      "preview_bytes": 1339,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    }
+  ]
+}

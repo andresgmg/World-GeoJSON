@@ -1,7 +1,7 @@
 # World GeoJSON
 
 Límites administrativos en GeoJSON, abiertos y versionados — hoy América,
-Europa, África y Asia, creciendo hacia todos los países del mundo y, con el tiempo, hacia la Luna y
+Europa, África, Asia y Oceanía, creciendo hacia todos los países del mundo y, con el tiempo, hacia la Luna y
 Marte.
 
 Todos los datos son GeoJSON según [RFC 7946](https://www.rfc-editor.org/rfc/rfc7946)
@@ -82,8 +82,8 @@ lo evita.
 
 ## Estado actual
 
-**217 territorios, 423 datasets, 95.793 features: América (55), Europa (51),
-África (60) y Asia (51).**
+**243 territorios, 469 datasets, 97.184 features: América (55), Europa (51),
+África (60), Asia (51) y Oceanía (26).**
 
 Contornos de país desde Natural Earth, divisiones de primer nivel y municipales
 desde geoBoundaries, y Chile desde la *División Política Administrativa* 2023 de
@@ -92,7 +92,7 @@ quedan excluidas, y por eso algunos países aún no tienen divisiones de primer
 nivel. En Europa, África y Asia son la mayoría de los países cuyos datos de
 geoBoundaries vienen de OpenStreetMap.
 
-Oceanía viene en el próximo release. La
+Todas las regiones M49 de la ONU están cubiertas. La
 [Hoja de ruta](about/roadmap.md) tiene la secuencia y los huecos conocidos.
 
 --8<-- "abbreviations.md"

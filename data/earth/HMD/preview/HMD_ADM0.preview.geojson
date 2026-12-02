@@ -1,0 +1,3 @@
+{"type":"FeatureCollection","bbox":[73.3289,-53.1892,73.7351,-53.0168],"features":[
+{"type":"Feature","id":"HMD:ADM0:HMD","properties":{"shapeName":"Heard I. and McDonald Islands","shapeISO":"HMD","shapeType":"ADM0"},"geometry":{"type":"Polygon","coordinates":[[[73.7351,-53.1124],[73.5642,-53.0168],[73.3289,-53.0251],[73.4734,-53.1892],[73.7351,-53.1124]]]}}
+]}

@@ -1,7 +1,7 @@
 # World GeoJSON
 
 Open, versioned GeoJSON administrative boundaries — the Americas, Europe,
-Africa and Asia today, growing toward every country on Earth, and eventually to the Moon and
+Africa, Asia and Oceania today, growing toward every country on Earth, and eventually to the Moon and
 Mars.
 
 Every dataset here is plain [RFC 7946](https://www.rfc-editor.org/rfc/rfc7946)
@@ -79,8 +79,8 @@ without written rules produces a pile of mutually incompatible files. The
 
 ## Current status
 
-**217 territories, 423 datasets, 95,793 features: the Americas (55), Europe
-(51), Africa (60) and Asia (51).**
+**243 territories, 469 datasets, 97,184 features: the Americas (55), Europe
+(51), Africa (60), Asia (51) and Oceania (26).**
 
 Country outlines from Natural Earth, first-level and municipal divisions from
 geoBoundaries, and Chile from IDE Chile's *División Política Administrativa*
@@ -89,7 +89,7 @@ which is why some countries have no first-level divisions yet. In Europe,
 Africa and Asia that is most of the countries whose geoBoundaries data comes from
 OpenStreetMap.
 
-Oceania follows in the next release.
+Every UN M49 region is now covered.
 [Roadmap](about/roadmap.md) has the sequence and the known gaps.
 
 --8<-- "abbreviations.md"

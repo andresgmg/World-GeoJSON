@@ -1,0 +1,265 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "FSM",
+  "iso_a2": "FM",
+  "m49_region": "Micronesia",
+  "name": {
+    "en": "Micronesia",
+    "es": "Micronesia"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "review",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "mixed",
+    "licenses": [
+      "CC-BY-3.0-IGO",
+      "public-domain"
+    ]
+  },
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/FSM/FSM_ADM0.geojson",
+      "bytes": 5815,
+      "sha256": "15a2bbe039620a9fa3b65e458a0b592650d54c878f57453aa8d53042d87c24b4",
+      "features": 1,
+      "bbox": [
+        138.063813,
+        0.918158,
+        163.04656,
+        9.77558
+      ],
+      "geometry_types": {
+        "MultiPolygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/FSM/preview/FSM_ADM0.preview.geojson",
+      "preview_bytes": 602,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    },
+    {
+      "level": "ADM1",
+      "path": "data/earth/FSM/FSM_ADM1.geojson",
+      "bytes": 43254,
+      "sha256": "38941d958e7a7631e40d7c917379fa11838754ff991b52ba44c44dae516b07fe",
+      "features": 4,
+      "bbox": [
+        137.48608,
+        1.032167,
+        163.035443,
+        10.090335
+      ],
+      "geometry_types": {
+        "MultiPolygon": 4
+      },
+      "properties": [
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/FSM/preview/FSM_ADM1.preview.geojson",
+      "preview_bytes": 2631,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-3.0-IGO",
+      "src_provider": "OCHA ROP, Federated States of Micronesia Division of Statistics, 2010 Census of Population and Housing and Secretariat of the Pacific Community, Statistics for Development Division",
+      "src_year": "2019"
+    },
+    {
+      "level": "ADM2",
+      "path": "data/earth/FSM/FSM_ADM2.geojson",
+      "bytes": 75191,
+      "sha256": "09bf5206fe19aa3195c41fd8573a1628c5105f8ccce93d0a03f8307e0d3385fb",
+      "features": 75,
+      "bbox": [
+        137.48608,
+        1.032167,
+        163.03544,
+        10.090335
+      ],
+      "geometry_types": {
+        "MultiPolygon": 18,
+        "Polygon": 57
+      },
+      "properties": [
+        "adm1ISO",
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/FSM/preview/FSM_ADM2.preview.geojson",
+      "preview_bytes": 21182,
+      "split_by": "ADM1",
+      "parts": [
+        {
+          "path": "data/earth/FSM/ADM2/FM-KSA.geojson",
+          "bytes": 6994,
+          "sha256": "86bc32e4472ad8a319db16e614a2b60ba0c075521a264871d86e82926f9ca88e",
+          "features": 4,
+          "bbox": [
+            162.900765,
+            5.258925,
+            163.03544,
+            5.369995
+          ],
+          "geometry_types": {
+            "MultiPolygon": 1,
+            "Polygon": 3
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "FM-KSA"
+        },
+        {
+          "path": "data/earth/FSM/ADM2/FM-PNI.geojson",
+          "bytes": 21636,
+          "sha256": "de6c9cb5e38eeb3e0b6bd70a69cf055a44a4820574434076d45b29bb055e258c",
+          "features": 11,
+          "bbox": [
+            154.79492,
+            1.032167,
+            160.715443,
+            7.623431
+          ],
+          "geometry_types": {
+            "MultiPolygon": 9,
+            "Polygon": 2
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "FM-PNI"
+        },
+        {
+          "path": "data/earth/FSM/ADM2/FM-TRK.geojson",
+          "bytes": 27810,
+          "sha256": "3aac94f3bff259f93f6a6bce80ab5544b9624612afeff841e6154f352ce8ef0f",
+          "features": 40,
+          "bbox": [
+            149.193075,
+            5.28309,
+            153.822393,
+            8.985965
+          ],
+          "geometry_types": {
+            "MultiPolygon": 5,
+            "Polygon": 35
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "FM-TRK"
+        },
+        {
+          "path": "data/earth/FSM/ADM2/FM-YAP.geojson",
+          "bytes": 18677,
+          "sha256": "d078c05df628cab05ec30902256c55ebf0fe8cdc633432f3efd8aacbe642934b",
+          "features": 19,
+          "bbox": [
+            137.48608,
+            7.238724,
+            147.040178,
+            10.090335
+          ],
+          "geometry_types": {
+            "MultiPolygon": 3,
+            "Polygon": 16
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "FM-YAP"
+        },
+        {
+          "path": "data/earth/FSM/ADM2/unassigned.geojson",
+          "bytes": 436,
+          "sha256": "ec9dce340f6ee5966840be2b5ca6c339926ab76d98e297ef6307dc34582249ac",
+          "features": 1,
+          "bbox": [
+            143.074848,
+            6.681759,
+            143.078388,
+            6.684021
+          ],
+          "geometry_types": {
+            "Polygon": 1
+          },
+          "properties": [
+            "adm1ISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "unassigned"
+        }
+      ],
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-3.0-IGO",
+      "src_provider": "OCHA ROP, Federated States of Micronesia Division of Statistics, 2010 Census of Population and Housing and Secretariat of the Pacific Community, Statistics for Development Division",
+      "src_year": "2019",
+      "unassigned": 1
+    }
+  ]
+}

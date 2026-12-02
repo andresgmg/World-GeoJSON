@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "ASM",
+  "iso_a2": "AS",
+  "m49_region": "Polynesia",
+  "name": {
+    "en": "American Samoa",
+    "es": "Samoa Americana"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "review",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "public-domain"
+  },
+  "notes": "An unincorporated territory of the United States. geoBoundaries has its counties (ADM3) only, published without an ADM1 above them.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/ASM/ASM_ADM0.geojson",
+      "bytes": 1819,
+      "sha256": "aca90a29c4707eb76f2530337ffb43afa72968fe536c109f99bbd25014f36e5c",
+      "features": 1,
+      "bbox": [
+        -171.086537,
+        -14.532892,
+        -168.160471,
+        -11.051365
+      ],
+      "geometry_types": {
+        "MultiPolygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/ASM/preview/ASM_ADM0.preview.geojson",
+      "preview_bytes": 359,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    },
+    {
+      "level": "ADM3",
+      "path": "data/earth/ASM/ASM_ADM3.geojson",
+      "bytes": 21703,
+      "sha256": "dc66f37e82870588cda633298b14f9293e486e54cf8aacb85c8578ae0243fb2f",
+      "features": 16,
+      "bbox": [
+        -171.089874,
+        -14.547906,
+        -168.1433,
+        -11.046934
+      ],
+      "geometry_types": {
+        "MultiPolygon": 4,
+        "Polygon": 12
+      },
+      "properties": [
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/ASM/preview/ASM_ADM3.preview.geojson",
+      "preview_bytes": 5017,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "United States Census Bureau, MAF/TIGER",
+      "src_year": "2021"
+    }
+  ]
+}

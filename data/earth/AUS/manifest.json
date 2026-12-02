@@ -1,0 +1,376 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "AUS",
+  "iso_a2": "AU",
+  "m49_region": "Australia and New Zealand",
+  "name": {
+    "en": "Australia",
+    "es": "Australia"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "review",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "mixed",
+    "licenses": [
+      "CC-BY-4.0",
+      "public-domain"
+    ]
+  },
+  "notes": "Christmas Island, the Cocos (Keeling) Islands, Norfolk Island and Heard Island and McDonald Islands are territories of their own (CXR, CCK, NFK, HMD). Natural Earth draws the Coral Sea Islands and Ashmore and Cartier Islands as units of their own; they are not published.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/AUS/AUS_ADM0.geojson",
+      "bytes": 324224,
+      "sha256": "1b6938618c62e0f6292a0fe9735830b9be5f6765ff9b8cd82a04343e3ef64b63",
+      "features": 1,
+      "bbox": [
+        112.919444,
+        -54.750421,
+        159.106456,
+        -9.240167
+      ],
+      "geometry_types": {
+        "MultiPolygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/AUS/preview/AUS_ADM0.preview.geojson",
+      "preview_bytes": 14107,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    },
+    {
+      "level": "ADM1",
+      "path": "data/earth/AUS/AUS_ADM1.geojson",
+      "bytes": 3117286,
+      "sha256": "f0cdccb199bbdddbbc01c3a0c9fdf1020203052692935a14d86680bd00359a24",
+      "features": 9,
+      "bbox": [
+        96.816958,
+        -43.740365,
+        167.996855,
+        -9.219923
+      ],
+      "geometry_types": {
+        "MultiPolygon": 8,
+        "Polygon": 1
+      },
+      "properties": [
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/AUS/preview/AUS_ADM1.preview.geojson",
+      "preview_bytes": 135407,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-4.0",
+      "src_provider": "Australian Bureau of Statistics",
+      "src_year": "2021"
+    },
+    {
+      "level": "ADM2",
+      "path": "data/earth/AUS/AUS_ADM2.geojson",
+      "bytes": 7701950,
+      "sha256": "51b796b02eb05248a6a62026fe28f9115a8aa5d4acbde982f366cfb2d5a96e5e",
+      "features": 547,
+      "bbox": [
+        96.816958,
+        -43.740365,
+        167.996855,
+        -9.219923
+      ],
+      "geometry_types": {
+        "MultiPolygon": 111,
+        "Polygon": 436
+      },
+      "properties": [
+        "adm1ISO",
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/AUS/preview/AUS_ADM2.preview.geojson",
+      "preview_bytes": 527466,
+      "split_by": "ADM1",
+      "parts": [
+        {
+          "path": "data/earth/AUS/ADM2/AU-ACT.geojson",
+          "bytes": 14015,
+          "sha256": "9aa7a69e2c362823c3706d577d520c8f6739d61543e745d843858f9ce12c2a8b",
+          "features": 1,
+          "bbox": [
+            148.762796,
+            -35.920517,
+            149.399293,
+            -35.124403
+          ],
+          "geometry_types": {
+            "Polygon": 1
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "AU-ACT"
+        },
+        {
+          "path": "data/earth/AUS/ADM2/AU-NSW.geojson",
+          "bytes": 1962857,
+          "sha256": "22257862b5fff1503f02fb17c4fc8ab5ededaefab32da66c5ded1b3541af8d76",
+          "features": 129,
+          "bbox": [
+            140.999272,
+            -37.505147,
+            159.10543,
+            -28.156879
+          ],
+          "geometry_types": {
+            "MultiPolygon": 14,
+            "Polygon": 115
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "AU-NSW"
+        },
+        {
+          "path": "data/earth/AUS/ADM2/AU-NT.geojson",
+          "bytes": 590167,
+          "sha256": "27c129885b57aa7d4564d1e05518a62f476721ee0dc2117e43de33b0381b0d85",
+          "features": 19,
+          "bbox": [
+            129.000448,
+            -25.998599,
+            137.999061,
+            -10.906486
+          ],
+          "geometry_types": {
+            "MultiPolygon": 9,
+            "Polygon": 10
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "AU-NT"
+        },
+        {
+          "path": "data/earth/AUS/ADM2/AU-QLD.geojson",
+          "bytes": 1821610,
+          "sha256": "215a938ba04d36da800e891c9dbdde9cf563edb8a053c1e3af68da421c3c8080",
+          "features": 78,
+          "bbox": [
+            137.994654,
+            -29.179223,
+            153.552177,
+            -9.219923
+          ],
+          "geometry_types": {
+            "MultiPolygon": 30,
+            "Polygon": 48
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "AU-QLD"
+        },
+        {
+          "path": "data/earth/AUS/ADM2/AU-SA.geojson",
+          "bytes": 492324,
+          "sha256": "d416d2301aa19385bab62b180aac88684757b659227c628a35dc13d614feef50",
+          "features": 71,
+          "bbox": [
+            129.001847,
+            -38.060029,
+            141.002963,
+            -25.996378
+          ],
+          "geometry_types": {
+            "MultiPolygon": 13,
+            "Polygon": 58
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "AU-SA"
+        },
+        {
+          "path": "data/earth/AUS/ADM2/AU-TAS.geojson",
+          "bytes": 452170,
+          "sha256": "ab9c8cba6b30e713b8e8e217702504f4dc4425d8fd7c8419c577ff51f721a4a6",
+          "features": 29,
+          "bbox": [
+            143.819111,
+            -43.740365,
+            148.481874,
+            -39.20649
+          ],
+          "geometry_types": {
+            "MultiPolygon": 16,
+            "Polygon": 13
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "AU-TAS"
+        },
+        {
+          "path": "data/earth/AUS/ADM2/AU-VIC.geojson",
+          "bytes": 805477,
+          "sha256": "60f51171fd0d6351c09fc21f8640a3ac3822b5b3036a830ab5438b97a7c36062",
+          "features": 80,
+          "bbox": [
+            140.961866,
+            -39.15838,
+            149.976198,
+            -33.980636
+          ],
+          "geometry_types": {
+            "MultiPolygon": 4,
+            "Polygon": 76
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "AU-VIC"
+        },
+        {
+          "path": "data/earth/AUS/ADM2/AU-WA.geojson",
+          "bytes": 1550215,
+          "sha256": "f04880ff84acc68a1064ee091de13a229b3ceb02b27afa16da0f147732866d2c",
+          "features": 137,
+          "bbox": [
+            112.921135,
+            -35.191079,
+            129.001928,
+            -13.688774
+          ],
+          "geometry_types": {
+            "MultiPolygon": 23,
+            "Polygon": 114
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "AU-WA"
+        },
+        {
+          "path": "data/earth/AUS/ADM2/other-territories.geojson",
+          "bytes": 13872,
+          "sha256": "c2593d519e74be10c1d65c1b8bd8c94bc80f9dcf84563bfdacffa8c0946bd4dc",
+          "features": 3,
+          "bbox": [
+            96.816958,
+            -35.200843,
+            167.996855,
+            -10.412343
+          ],
+          "geometry_types": {
+            "MultiPolygon": 2,
+            "Polygon": 1
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "other-territories"
+        }
+      ],
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-4.0",
+      "src_provider": "Australian Bureau of Statistics",
+      "src_year": "2022"
+    }
+  ]
+}

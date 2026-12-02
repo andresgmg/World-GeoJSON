@@ -1,0 +1,720 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "PNG",
+  "iso_a2": "PG",
+  "m49_region": "Melanesia",
+  "name": {
+    "en": "Papua New Guinea",
+    "es": "Papúa Nueva Guinea"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "review",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "mixed",
+    "licenses": [
+      "CC-BY-3.0-IGO",
+      "public-domain"
+    ]
+  },
+  "notes": "The districts (ADM2) are an intermediate level this pipeline does not build yet.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/PNG/PNG_ADM0.geojson",
+      "bytes": 109868,
+      "sha256": "04a781997b847e0b16c947a567dfb8b386baa3453917d5f4cd7d313b6715452d",
+      "features": 1,
+      "bbox": [
+        140.849211,
+        -11.636326,
+        155.96754,
+        -1.346368
+      ],
+      "geometry_types": {
+        "MultiPolygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/PNG/preview/PNG_ADM0.preview.geojson",
+      "preview_bytes": 5215,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    },
+    {
+      "level": "ADM1",
+      "path": "data/earth/PNG/PNG_ADM1.geojson",
+      "bytes": 1175999,
+      "sha256": "bdd598c5b7e5bc1b43f5dff0922325dd86d8c0b216d51121b9e9b4547b8d9106",
+      "features": 22,
+      "bbox": [
+        140.840641,
+        -11.656135,
+        159.481793,
+        -0.757596
+      ],
+      "geometry_types": {
+        "MultiPolygon": 15,
+        "Polygon": 7
+      },
+      "properties": [
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/PNG/preview/PNG_ADM1.preview.geojson",
+      "preview_bytes": 60208,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-3.0-IGO",
+      "src_provider": "Papua New Guinea National Statistics Office, OCHA ROAP",
+      "src_year": "2019"
+    },
+    {
+      "level": "ADM3",
+      "path": "data/earth/PNG/PNG_ADM3.geojson",
+      "bytes": 1766948,
+      "sha256": "5c4e2fba892cf4af8899a15ab67905af0a61d051d387c32b1309f878862bc698",
+      "features": 326,
+      "bbox": [
+        140.840641,
+        -11.656135,
+        159.481793,
+        -0.757596
+      ],
+      "geometry_types": {
+        "MultiPolygon": 89,
+        "Polygon": 237
+      },
+      "properties": [
+        "adm1ISO",
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/PNG/preview/PNG_ADM3.preview.geojson",
+      "preview_bytes": 180485,
+      "split_by": "ADM1",
+      "parts": [
+        {
+          "path": "data/earth/PNG/ADM3/PG-CPK.geojson",
+          "bytes": 51589,
+          "sha256": "35657174a3a740cbf3748faabd445665ad62ad94e61e91d2e6b9933da5d5846d",
+          "features": 20,
+          "bbox": [
+            144.417706,
+            -6.873143,
+            145.351089,
+            -5.773599
+          ],
+          "geometry_types": {
+            "Polygon": 20
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "PG-CPK"
+        },
+        {
+          "path": "data/earth/PNG/ADM3/PG-CPM.geojson",
+          "bytes": 81003,
+          "sha256": "5a307b10c01a998c821f390dfa1a7f3eb7bc131c848cab5f04317f586a53b884",
+          "features": 13,
+          "bbox": [
+            146.385811,
+            -10.408506,
+            149.667712,
+            -7.765509
+          ],
+          "geometry_types": {
+            "MultiPolygon": 5,
+            "Polygon": 8
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "PG-CPM"
+        },
+        {
+          "path": "data/earth/PNG/ADM3/PG-EBR.geojson",
+          "bytes": 68392,
+          "sha256": "bf673842323f46c02267c33c9a9b84182d065250b593445c3bc83af7a0e43b12",
+          "features": 18,
+          "bbox": [
+            150.600948,
+            -6.074028,
+            152.496971,
+            -4.086842
+          ],
+          "geometry_types": {
+            "MultiPolygon": 7,
+            "Polygon": 11
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "PG-EBR"
+        },
+        {
+          "path": "data/earth/PNG/ADM3/PG-EHG.geojson",
+          "bytes": 37524,
+          "sha256": "7e4ba1edbaf59ef416ee78e1ec7c9876a1ea92a7b83d32b1412bf56b92cf430f",
+          "features": 24,
+          "bbox": [
+            144.984421,
+            -7.143985,
+            146.13969,
+            -5.847257
+          ],
+          "geometry_types": {
+            "Polygon": 24
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "PG-EHG"
+        },
+        {
+          "path": "data/earth/PNG/ADM3/PG-EPW.geojson",
+          "bytes": 75134,
+          "sha256": "9d87b1b7729ab1218909f80308c1ac67b55de755746fd01b8facfc67ed987347",
+          "features": 15,
+          "bbox": [
+            142.751079,
+            -5.977772,
+            144.251202,
+            -5.007224
+          ],
+          "geometry_types": {
+            "Polygon": 15
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "PG-EPW"
+        },
+        {
+          "path": "data/earth/PNG/ADM3/PG-ESW.geojson",
+          "bytes": 67372,
+          "sha256": "57c03833b36dbf09382ce4276265089f906a0fd4c5cb5f8b1a80d90c667bc36c",
+          "features": 26,
+          "bbox": [
+            141.342739,
+            -5.155766,
+            144.833855,
+            -3.190287
+          ],
+          "geometry_types": {
+            "MultiPolygon": 4,
+            "Polygon": 22
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "PG-ESW"
+        },
+        {
+          "path": "data/earth/PNG/ADM3/PG-GPK.geojson",
+          "bytes": 190262,
+          "sha256": "dd5adc71dce9a777c4268309976eac2a5a71d5f4be6ed0d5357afe7cbd4df7cc",
+          "features": 10,
+          "bbox": [
+            143.001094,
+            -8.588959,
+            146.648864,
+            -6.705573
+          ],
+          "geometry_types": {
+            "MultiPolygon": 6,
+            "Polygon": 4
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "PG-GPK"
+        },
+        {
+          "path": "data/earth/PNG/ADM3/PG-HLA.geojson",
+          "bytes": 13919,
+          "sha256": "218d5214192539df63a89c7e302e5674390e4556e4cf5bda8d1d2f2544ad295f",
+          "features": 12,
+          "bbox": [
+            142.065031,
+            -6.37149,
+            143.433842,
+            -4.952039
+          ],
+          "geometry_types": {
+            "Polygon": 12
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "PG-HLA"
+        },
+        {
+          "path": "data/earth/PNG/ADM3/PG-JWK.geojson",
+          "bytes": 22415,
+          "sha256": "938c5f3c16223733869724b20b68f5d28750e4fddc84a8b50e75859bcfcb5aa2",
+          "features": 6,
+          "bbox": [
+            144.27695,
+            -6.403053,
+            145.029104,
+            -5.231985
+          ],
+          "geometry_types": {
+            "Polygon": 6
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "PG-JWK"
+        },
+        {
+          "path": "data/earth/PNG/ADM3/PG-MBA.geojson",
+          "bytes": 220481,
+          "sha256": "6989dddf1a5abbd9c00015c269cc9b60c7a8d527905b0b723eee1d748fe6aa25",
+          "features": 16,
+          "bbox": [
+            148.971929,
+            -11.656135,
+            154.398839,
+            -8.301921
+          ],
+          "geometry_types": {
+            "MultiPolygon": 12,
+            "Polygon": 4
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "PG-MBA"
+        },
+        {
+          "path": "data/earth/PNG/ADM3/PG-MPL.geojson",
+          "bytes": 117889,
+          "sha256": "c821e82ff0d2252569c3bc8150a701568f2a701e72f2a1d62e54f95ee5bf582e",
+          "features": 33,
+          "bbox": [
+            145.711462,
+            -8.040231,
+            148.116742,
+            -5.281617
+          ],
+          "geometry_types": {
+            "MultiPolygon": 6,
+            "Polygon": 27
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "PG-MPL"
+        },
+        {
+          "path": "data/earth/PNG/ADM3/PG-MPM.geojson",
+          "bytes": 102237,
+          "sha256": "ba9e9dc160f53d110dc282dca65092a7752f7a3e03f06f633280769bce4598e7",
+          "features": 19,
+          "bbox": [
+            143.972524,
+            -5.998635,
+            147.219305,
+            -3.991533
+          ],
+          "geometry_types": {
+            "MultiPolygon": 6,
+            "Polygon": 13
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "PG-MPM"
+        },
+        {
+          "path": "data/earth/PNG/ADM3/PG-MRL.geojson",
+          "bytes": 58754,
+          "sha256": "e5fbdab88a03b121323dc14433eaa0b0cc95dab7ab18ba57c7b1c0b560d48b93",
+          "features": 12,
+          "bbox": [
+            142.824814,
+            -2.575818,
+            148.206175,
+            -0.757596
+          ],
+          "geometry_types": {
+            "MultiPolygon": 9,
+            "Polygon": 3
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "PG-MRL"
+        },
+        {
+          "path": "data/earth/PNG/ADM3/PG-NCD.geojson",
+          "bytes": 7643,
+          "sha256": "81f6fbb54b4de6ee7e78e72179b763f768a3c1c9c1bf12e6085af40ddfa941fb",
+          "features": 1,
+          "bbox": [
+            147.041072,
+            -9.54097,
+            147.296835,
+            -9.351941
+          ],
+          "geometry_types": {
+            "MultiPolygon": 1
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "PG-NCD"
+        },
+        {
+          "path": "data/earth/PNG/ADM3/PG-NIK.geojson",
+          "bytes": 122166,
+          "sha256": "fd710ed28fd4a5a5ee2d0cec6d8206fe74cda7074160ddd8d536a64600e639b5",
+          "features": 9,
+          "bbox": [
+            149.505068,
+            -4.848463,
+            153.742023,
+            -1.314505
+          ],
+          "geometry_types": {
+            "MultiPolygon": 8,
+            "Polygon": 1
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "PG-NIK"
+        },
+        {
+          "path": "data/earth/PNG/ADM3/PG-NPP.geojson",
+          "bytes": 63870,
+          "sha256": "814bcdb5276ef15e3d6241700ed222b80327ed5c301b10d8ce2b16a98ae14592",
+          "features": 9,
+          "bbox": [
+            147.001083,
+            -9.976964,
+            149.440771,
+            -7.998562
+          ],
+          "geometry_types": {
+            "MultiPolygon": 3,
+            "Polygon": 6
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "PG-NPP"
+        },
+        {
+          "path": "data/earth/PNG/ADM3/PG-NSB.geojson",
+          "bytes": 57804,
+          "sha256": "006cca484ef38e8b2d7bcd42599f2b9ca4a539704d167fad81fa630641566304",
+          "features": 12,
+          "bbox": [
+            154.050649,
+            -6.878184,
+            159.481793,
+            -3.16333
+          ],
+          "geometry_types": {
+            "MultiPolygon": 9,
+            "Polygon": 3
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "PG-NSB"
+        },
+        {
+          "path": "data/earth/PNG/ADM3/PG-SAN.geojson",
+          "bytes": 53048,
+          "sha256": "89698a4956b7a36ac8cff8dc79b8069ce5d0d7c4166f0b0e796395cb3f7e958f",
+          "features": 17,
+          "bbox": [
+            141.001067,
+            -5.375434,
+            143.0844,
+            -2.604706
+          ],
+          "geometry_types": {
+            "MultiPolygon": 1,
+            "Polygon": 16
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "PG-SAN"
+        },
+        {
+          "path": "data/earth/PNG/ADM3/PG-SHM.geojson",
+          "bytes": 47347,
+          "sha256": "e12e4e2059e88c9459a288a14336606482f8f87975b3b15eeebd1add48ec3afb",
+          "features": 20,
+          "bbox": [
+            142.631215,
+            -6.818013,
+            144.713147,
+            -5.900071
+          ],
+          "geometry_types": {
+            "Polygon": 20
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "PG-SHM"
+        },
+        {
+          "path": "data/earth/PNG/ADM3/PG-WBK.geojson",
+          "bytes": 117973,
+          "sha256": "7a19be888d811eb99c312ee86860a2acede94df5648f1f66caed7a70a033c4a1",
+          "features": 11,
+          "bbox": [
+            148.309436,
+            -6.328774,
+            151.700819,
+            -4.543272
+          ],
+          "geometry_types": {
+            "MultiPolygon": 7,
+            "Polygon": 4
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "PG-WBK"
+        },
+        {
+          "path": "data/earth/PNG/ADM3/PG-WHM.geojson",
+          "bytes": 165264,
+          "sha256": "99346cd6ad91970cdb7f504bbe30f51fc3a823cf3e873c4565a6f1200283fc99",
+          "features": 14,
+          "bbox": [
+            140.840641,
+            -9.330799,
+            143.926536,
+            -4.998647
+          ],
+          "geometry_types": {
+            "MultiPolygon": 5,
+            "Polygon": 9
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "PG-WHM"
+        },
+        {
+          "path": "data/earth/PNG/ADM3/PG-WPD.geojson",
+          "bytes": 26808,
+          "sha256": "939c522da34de91999980517043cca10b399a0da6a5d177f1e2c82232af8f9f7",
+          "features": 9,
+          "bbox": [
+            143.78581,
+            -6.245195,
+            144.518727,
+            -5.212685
+          ],
+          "geometry_types": {
+            "Polygon": 9
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "PG-WPD"
+        }
+      ],
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-3.0-IGO",
+      "src_provider": "Papua New Guinea National Statistics Office, OCHA ROAP",
+      "src_year": "2019"
+    }
+  ]
+}

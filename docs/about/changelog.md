@@ -6,6 +6,24 @@ data in [Versioning & stability](versioning.md).
 
 ## Unreleased
 
+### Added — Oceania
+
+- **26 territories, 46 datasets, 1,391 features**, bringing the repository
+  to 243 territories, 469 datasets and 97,184 features: every UN M49 region.
+  Six territories have both tiers; Niue and Nauru a first level only; six a
+  municipal tier without an ADM1 above it; twelve the outline only.
+  Christmas Island, the Cocos (Keeling) Islands and Tokelau ship nothing.
+- Fiji, Kiribati, New Zealand and the US Minor Outlying Islands cross the
+  antimeridian; upstream already cut them at 180°.
+- `name_fixes.json` repairs ten double-encoded New Zealand names
+  (`Ōtorohanga`, `Kaipātiki`…).
+
+### Fixed — pipeline
+
+- `wgj build` no longer leaves an empty directory behind for a territory it
+  produced nothing for (Tokelau), which `wgj manifest` then turned into an
+  invalid manifest.
+
 ### Added — Asia
 
 - **51 territories, 106 datasets, 12,399 features**, bringing the repository

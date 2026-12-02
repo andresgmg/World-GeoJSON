@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "PCN",
+  "iso_a2": "PN",
+  "m49_region": "Polynesia",
+  "name": {
+    "en": "Pitcairn Islands",
+    "es": "Islas Pitcairn"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "ok",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "public-domain"
+  },
+  "notes": "British Overseas Territory; geoBoundaries publishes ADM0 only.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/PCN/PCN_ADM0.geojson",
+      "bytes": 1142,
+      "sha256": "07b7ce9cc2734913ac6602d6fd61e209d0631e4ab756cbac7287f0b3f0700f73",
+      "features": 1,
+      "bbox": [
+        -130.753082,
+        -25.077081,
+        -124.77892,
+        -23.924412
+      ],
+      "geometry_types": {
+        "MultiPolygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/PCN/preview/PCN_ADM0.preview.geojson",
+      "preview_bytes": 385,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    }
+  ]
+}

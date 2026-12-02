@@ -1,0 +1,3 @@
+{"type":"FeatureCollection","bbox":[-170.8312,-14.3671,-170.591,-14.2524],"features":[
+{"type":"Feature","id":"ASM:ADM0:ASM","properties":{"shapeName":"American Samoa","shapeISO":"ASM","shapeType":"ADM0"},"geometry":{"type":"Polygon","coordinates":[[[-170.591,-14.2648],[-170.6614,-14.2524],[-170.8312,-14.3194],[-170.7555,-14.3671],[-170.591,-14.2648]]]}}
+]}

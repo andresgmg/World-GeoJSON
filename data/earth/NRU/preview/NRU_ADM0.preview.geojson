@@ -1,0 +1,3 @@
+{"type":"FeatureCollection","bbox":[166.9134,-0.5475,166.9583,-0.4904],"features":[
+{"type":"Feature","id":"NRU:ADM0:NRU","properties":{"shapeName":"Nauru","shapeISO":"NRU","shapeType":"ADM0"},"geometry":{"type":"Polygon","coordinates":[[[166.9388,-0.4904],[166.9134,-0.5002],[166.9164,-0.5475],[166.9583,-0.5177],[166.9388,-0.4904]]]}}
+]}

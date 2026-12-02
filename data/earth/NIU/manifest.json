@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "NIU",
+  "iso_a2": "NU",
+  "m49_region": "Polynesia",
+  "name": {
+    "en": "Niue",
+    "es": "Niue"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "ok",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "mixed",
+    "licenses": [
+      "CC-BY-4.0",
+      "public-domain"
+    ]
+  },
+  "notes": "Self-governing in free association with New Zealand; its first level is its 14 villages.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/NIU/NIU_ADM0.geojson",
+      "bytes": 1170,
+      "sha256": "efcefec235cfb30908cb47f4c262258a5fbd37b49bfa28c9869092f9c967f3a3",
+      "features": 1,
+      "bbox": [
+        -169.950429,
+        -19.142755,
+        -169.782908,
+        -18.964044
+      ],
+      "geometry_types": {
+        "Polygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/NIU/preview/NIU_ADM0.preview.geojson",
+      "preview_bytes": 352,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    },
+    {
+      "level": "ADM1",
+      "path": "data/earth/NIU/NIU_ADM1.geojson",
+      "bytes": 11773,
+      "sha256": "1b1dadc338eccc32bf2ae86cd0fc629c0636f8f02ebeb73f558fb90ba2948dbb",
+      "features": 14,
+      "bbox": [
+        -169.949769,
+        -19.155431,
+        -169.773682,
+        -18.95248
+      ],
+      "geometry_types": {
+        "Polygon": 14
+      },
+      "properties": [
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/NIU/preview/NIU_ADM1.preview.geojson",
+      "preview_bytes": 4363,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-4.0",
+      "src_provider": "Pacific Data Hub",
+      "src_year": "2020"
+    }
+  ]
+}

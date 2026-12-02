@@ -111,6 +111,10 @@ def main(argv: list[str] | None = None) -> int:
             else:
                 print("  nothing produced")
                 failed.append(iso3)
+                # Tokelau: geoBoundaries' builder made the directory, but
+                # with no Natural Earth outline nothing was written into it.
+                if fresh:
+                    shutil.rmtree(earth() / iso3, ignore_errors=True)
         except SystemExit:
             if fresh:
                 shutil.rmtree(earth() / iso3, ignore_errors=True)

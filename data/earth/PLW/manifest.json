@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "PLW",
+  "iso_a2": "PW",
+  "m49_region": "Micronesia",
+  "name": {
+    "en": "Palau",
+    "es": "Palaos"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "ok",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "public-domain"
+  },
+  "notes": "The states, Palau's local governments, are copyleft (ODbL); only the Natural Earth outline is published. geoBoundaries' ADM2 (77 units) is below them.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/PLW/PLW_ADM0.geojson",
+      "bytes": 3910,
+      "sha256": "ea47eaa7830af1493e1fab84b9f26c7e53a5187d34b8968c1d58287b8596c65a",
+      "features": 1,
+      "bbox": [
+        131.131114,
+        2.949042,
+        134.727343,
+        8.096618
+      ],
+      "geometry_types": {
+        "MultiPolygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/PLW/preview/PLW_ADM0.preview.geojson",
+      "preview_bytes": 401,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    }
+  ]
+}

@@ -1,0 +1,421 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "SLB",
+  "iso_a2": "SB",
+  "m49_region": "Melanesia",
+  "name": {
+    "en": "Solomon Islands",
+    "es": "Islas Salomón"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "review",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "mixed",
+    "licenses": [
+      "CC-BY-3.0-IGO",
+      "public-domain"
+    ]
+  },
+  "notes": "The wards (ADM3) are redistributed by direct permission, which is not a licence on the allow-list; the constituencies are published as the municipal tier.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/SLB/SLB_ADM0.geojson",
+      "bytes": 50402,
+      "sha256": "630f74a0227552e2d0af068528532db4daad59d774e5d662c034eb1f5985e57d",
+      "features": 1,
+      "bbox": [
+        155.507986,
+        -12.290623,
+        168.825857,
+        -6.599867
+      ],
+      "geometry_types": {
+        "MultiPolygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/SLB/preview/SLB_ADM0.preview.geojson",
+      "preview_bytes": 2797,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    },
+    {
+      "level": "ADM1",
+      "path": "data/earth/SLB/SLB_ADM1.geojson",
+      "bytes": 53341,
+      "sha256": "6141ce0d4b08b10cf1a10794fba5a60da9354eab5b746acba8329527b5d668e4",
+      "features": 10,
+      "bbox": [
+        155.507986,
+        -12.290623,
+        168.825857,
+        -6.599867
+      ],
+      "geometry_types": {
+        "MultiPolygon": 8,
+        "Polygon": 2
+      },
+      "properties": [
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/SLB/preview/SLB_ADM1.preview.geojson",
+      "preview_bytes": 4419,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth",
+      "src_year": "2021"
+    },
+    {
+      "level": "ADM2",
+      "path": "data/earth/SLB/SLB_ADM2.geojson",
+      "bytes": 531470,
+      "sha256": "34c3467fb2e5c3e89f41f94a4cf7d929f8420cd7a56c9b39b4c6070cd320d98f",
+      "features": 50,
+      "bbox": [
+        155.512275,
+        -12.307936,
+        169.852553,
+        -5.092126
+      ],
+      "geometry_types": {
+        "MultiPolygon": 35,
+        "Polygon": 15
+      },
+      "properties": [
+        "adm1ISO",
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/SLB/preview/SLB_ADM2.preview.geojson",
+      "preview_bytes": 35848,
+      "split_by": "ADM1",
+      "parts": [
+        {
+          "path": "data/earth/SLB/ADM2/SB-CE.geojson",
+          "bytes": 39990,
+          "sha256": "39fbaa6ab81236873ddf0ecd67137f12587fea2bf52e1dd1b667a51a50ecb854",
+          "features": 2,
+          "bbox": [
+            158.728984,
+            -9.198047,
+            160.412359,
+            -8.846846
+          ],
+          "geometry_types": {
+            "MultiPolygon": 2
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "SB-CE"
+        },
+        {
+          "path": "data/earth/SLB/ADM2/SB-CH.geojson",
+          "bytes": 50290,
+          "sha256": "641eabcb44c490d5390e9cbd499ec0aaf12e95212f55306c605c28d5063930b2",
+          "features": 3,
+          "bbox": [
+            156.384998,
+            -7.496679,
+            157.826232,
+            -6.588974
+          ],
+          "geometry_types": {
+            "MultiPolygon": 3
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "SB-CH"
+        },
+        {
+          "path": "data/earth/SLB/ADM2/SB-CT.geojson",
+          "bytes": 1839,
+          "sha256": "201585389aab3b207536f72f02f15774f0efc111b0bfc70145339f40535bf1fb",
+          "features": 2,
+          "bbox": [
+            159.948157,
+            -9.458317,
+            160.022749,
+            -9.415989
+          ],
+          "geometry_types": {
+            "Polygon": 2
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "SB-CT"
+        },
+        {
+          "path": "data/earth/SLB/ADM2/SB-GU.geojson",
+          "bytes": 40522,
+          "sha256": "e9c0f91a190c18867e336365e802e63ee10e5899a60f8c85b970abeab4e93cd6",
+          "features": 9,
+          "bbox": [
+            159.584578,
+            -9.946066,
+            160.887353,
+            -9.250122
+          ],
+          "geometry_types": {
+            "MultiPolygon": 1,
+            "Polygon": 8
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "SB-GU"
+        },
+        {
+          "path": "data/earth/SLB/ADM2/SB-IS.geojson",
+          "bytes": 89172,
+          "sha256": "642422ddbf1771844cdeee7f3bd1f10192d0558ccb0e7995c76aa9ef5dc713dd",
+          "features": 3,
+          "bbox": [
+            158.019595,
+            -8.578789,
+            159.923296,
+            -7.359406
+          ],
+          "geometry_types": {
+            "MultiPolygon": 3
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "SB-IS"
+        },
+        {
+          "path": "data/earth/SLB/ADM2/SB-MK.geojson",
+          "bytes": 37197,
+          "sha256": "f12715f4b672c94ec14d11f911f6c58a315693509d514022808561396af1df91",
+          "features": 3,
+          "bbox": [
+            161.266973,
+            -10.90078,
+            162.486989,
+            -10.127456
+          ],
+          "geometry_types": {
+            "MultiPolygon": 3
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "SB-MK"
+        },
+        {
+          "path": "data/earth/SLB/ADM2/SB-ML.geojson",
+          "bytes": 71819,
+          "sha256": "3113f47a1f51f0618eeb39ad0e7a1bdbfad70f22dec2ecc3efa94d5037135fef",
+          "features": 14,
+          "bbox": [
+            160.558602,
+            -10.303757,
+            162.006847,
+            -7.904029
+          ],
+          "geometry_types": {
+            "MultiPolygon": 9,
+            "Polygon": 5
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "SB-ML"
+        },
+        {
+          "path": "data/earth/SLB/ADM2/SB-RB.geojson",
+          "bytes": 9284,
+          "sha256": "6e16aa52d58bf2b13b606e160d8c6c635d550c39afa58f12897335dc900ad060",
+          "features": 1,
+          "bbox": [
+            159.75252,
+            -11.881397,
+            160.657413,
+            -11.273269
+          ],
+          "geometry_types": {
+            "MultiPolygon": 1
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "SB-RB"
+        },
+        {
+          "path": "data/earth/SLB/ADM2/SB-TE.geojson",
+          "bytes": 26009,
+          "sha256": "1cae876442948965c31cf3fbd7fb3f98b9cbefb34864b1a27a6104fd02837747",
+          "features": 2,
+          "bbox": [
+            165.750007,
+            -12.307936,
+            169.852553,
+            -9.762455
+          ],
+          "geometry_types": {
+            "MultiPolygon": 2
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "SB-TE"
+        },
+        {
+          "path": "data/earth/SLB/ADM2/SB-WE.geojson",
+          "bytes": 157035,
+          "sha256": "5f05b5c859c5e2f6189f3944591d3171bb3806322fad755de2a466de0a7ec48d",
+          "features": 9,
+          "bbox": [
+            155.512275,
+            -8.832453,
+            158.255185,
+            -6.671573
+          ],
+          "geometry_types": {
+            "MultiPolygon": 9
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "SB-WE"
+        },
+        {
+          "path": "data/earth/SLB/ADM2/unassigned.geojson",
+          "bytes": 9247,
+          "sha256": "4b7da43f22cf6a21f588ed12ab7a1d562b83fe8271702f6d1a544f8ee109742c",
+          "features": 2,
+          "bbox": [
+            159.190017,
+            -10.325094,
+            166.380885,
+            -5.092126
+          ],
+          "geometry_types": {
+            "MultiPolygon": 2
+          },
+          "properties": [
+            "adm1ISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "unassigned"
+        }
+      ],
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-3.0-IGO",
+      "src_provider": "Solomon Islands National Statistics Office (SINSO), OCHA ROAP",
+      "src_year": "2018",
+      "unassigned": 2
+    }
+  ]
+}

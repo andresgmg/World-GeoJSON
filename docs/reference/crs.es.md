@@ -97,8 +97,11 @@ rango −180…180.
 El pipeline lo hace: `wgj finalize` corta en trozos a cada lado todo polígono
 que pasa de los 180°, o que salta de unos +180° a −180° entre dos vértices, y
 `wgj validate` falla ante cualquier longitud fuera de −180…180. Natural Earth y
-geoBoundaries ya entregan cortada la mayoría de los archivos, así que el paso
-no cambia ninguno de los datos publicados antes de Oceanía.
+geoBoundaries ya entregan sus archivos cortados, así que el paso no ha
+cambiado ningún archivo publicado hasta ahora, incluidos los de Oceanía.
+Además de Estados Unidos y Rusia, los archivos que abarcan los 180° son los
+de Fiyi, Kiribati, Nueva Zelanda (las islas Chatham) y las Islas
+Ultramarinas Menores de EE. UU.
 
 Esto no es hipotético:
 

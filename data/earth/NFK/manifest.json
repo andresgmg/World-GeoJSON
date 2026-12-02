@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "NFK",
+  "iso_a2": "NF",
+  "m49_region": "Australia and New Zealand",
+  "name": {
+    "en": "Norfolk Island",
+    "es": "Isla Norfolk"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "ok",
+  "source": {
+    "name": "Natural Earth 10m Admin 0",
+    "url": "https://www.naturalearthdata.com/",
+    "retrieved": "2026-12-02",
+    "license": "public-domain"
+  },
+  "notes": "An Australian external territory; geoBoundaries has no dataset for it.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/NFK/NFK_ADM0.geojson",
+      "bytes": 901,
+      "sha256": "14c1aa97f1f729375a4caada161355979ee5c42aa24c580e444c66613a8b618e",
+      "features": 1,
+      "bbox": [
+        167.91212,
+        -29.080011,
+        167.996349,
+        -28.997491
+      ],
+      "geometry_types": {
+        "Polygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/NFK/preview/NFK_ADM0.preview.geojson",
+      "preview_bytes": 353,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    }
+  ]
+}

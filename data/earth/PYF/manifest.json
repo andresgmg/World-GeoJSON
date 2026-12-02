@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "PYF",
+  "iso_a2": "PF",
+  "m49_region": "Polynesia",
+  "name": {
+    "en": "French Polynesia",
+    "es": "Polinesia Francesa"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "ok",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "public-domain"
+  },
+  "notes": "A French overseas collectivity; geoBoundaries publishes ADM0 only.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/PYF/PYF_ADM0.geojson",
+      "bytes": 25968,
+      "sha256": "238ccc630539d845bc3d7af1bbffa32e0283f4fb8057d7d16d08b884d3f1131e",
+      "features": 1,
+      "bbox": [
+        -154.536977,
+        -27.641209,
+        -134.942983,
+        -7.950128
+      ],
+      "geometry_types": {
+        "MultiPolygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/PYF/preview/PYF_ADM0.preview.geojson",
+      "preview_bytes": 1478,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "VUT",
+  "iso_a2": "VU",
+  "m49_region": "Melanesia",
+  "name": {
+    "en": "Vanuatu",
+    "es": "Vanuatu"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "review",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "mixed",
+    "licenses": [
+      "CC-BY-3.0-IGO",
+      "public-domain"
+    ]
+  },
+  "notes": "Provinces (ADM1) are copyleft (ODbL) and not published, so the area councils have no ADM1 above them.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/VUT/VUT_ADM0.geojson",
+      "bytes": 24440,
+      "sha256": "eec8fc54a7d3ffe3c23a518370db8ae20e48ed91094442acfc5403daf7faf838",
+      "features": 1,
+      "bbox": [
+        166.520518,
+        -20.253106,
+        169.898936,
+        -13.064874
+      ],
+      "geometry_types": {
+        "MultiPolygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/VUT/preview/VUT_ADM0.preview.geojson",
+      "preview_bytes": 1631,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    },
+    {
+      "level": "ADM2",
+      "path": "data/earth/VUT/VUT_ADM2.geojson",
+      "bytes": 265454,
+      "sha256": "053e4553e4157d5b0d123a17cdad536142ad66290d38d00d2e2b96af61220dc7",
+      "features": 65,
+      "bbox": [
+        166.541564,
+        -20.252274,
+        170.238284,
+        -13.503098
+      ],
+      "geometry_types": {
+        "MultiPolygon": 22,
+        "Polygon": 43
+      },
+      "properties": [
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/VUT/preview/VUT_ADM2.preview.geojson",
+      "preview_bytes": 26612,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-3.0-IGO",
+      "src_provider": "Secretarial of the Pacific Community (SPC), Statistics for Development Division, OCHA ROP",
+      "src_year": "2019"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "WLF",
+  "iso_a2": "WF",
+  "m49_region": "Polynesia",
+  "name": {
+    "en": "Wallis and Futuna",
+    "es": "Wallis y Futuna"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "ok",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "public-domain"
+  },
+  "notes": "A French overseas collectivity; geoBoundaries publishes ADM0 only.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/WLF/WLF_ADM0.geojson",
+      "bytes": 1243,
+      "sha256": "18268299edb049426dd9ee8b97feb12ba99e7423c86d58e61bcc6e2c225cba16",
+      "features": 1,
+      "bbox": [
+        -178.18574,
+        -14.319431,
+        -176.1256,
+        -13.208917
+      ],
+      "geometry_types": {
+        "MultiPolygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/WLF/preview/WLF_ADM0.preview.geojson",
+      "preview_bytes": 352,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    }
+  ]
+}

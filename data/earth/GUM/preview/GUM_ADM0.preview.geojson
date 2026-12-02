@@ -1,0 +1,3 @@
+{"type":"FeatureCollection","bbox":[144.6545,13.4392,144.907,13.6402],"features":[
+{"type":"Feature","id":"GUM:ADM0:GUM","properties":{"shapeName":"Guam","shapeISO":"GUM","shapeType":"ADM0"},"geometry":{"type":"Polygon","coordinates":[[[144.8864,13.6402],[144.6545,13.4392],[144.8083,13.4458],[144.907,13.5167],[144.8864,13.6402]]]}}
+]}
