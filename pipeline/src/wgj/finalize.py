@@ -21,7 +21,9 @@ docs/reference/properties.md:
 - `adm1ISO`       On every feature below ADM1 when the country publishes an
                   ADM1 (taken from the split parts, whose file name is the
                   parent's key).
-- `parentISO`     The parent's key at the previous published level.
+- `parentISO`     The parent's key at the previous published level, skipping
+                  the registry's intermediate levels (they and the municipal
+                  tier below them point at ADM1).
 - `parentID`      The parent's feature id. Omitted for `unassigned` features
                   and where no parent level is published.
 - `bbox`          Recomputed from the coordinates (mapshaper wrote the
@@ -47,7 +49,7 @@ from wgj.antimeridian import split_geometry
 from wgj.geojson_io import load, serialise
 from wgj.levels import LEVELS
 from wgj.paths import rel
-from wgj.registry import countries, id_overrides, name_fixes, shapeiso_fixes
+from wgj.registry import countries, id_overrides, intermediate_levels, name_fixes, shapeiso_fixes
 from wgj.text import slug
 
 STANDARD = ("shapeName", "shapeISO", "shapeGroup", "shapeType")
@@ -171,6 +173,7 @@ class Country:
         self.fixes = shapeiso_fixes().get(self.iso3, {})
         self.names = name_fixes().get(self.iso3, {})
         self.overrides = id_overrides().get(self.iso3, {})
+        self.intermediate = set(intermediate_levels(countries().get(self.iso3, {})))
         self.warnings: list[str] = []
         self.outputs: dict[Path, bytes] = {}
 
@@ -186,8 +189,13 @@ class Country:
     def finalize(self) -> None:
         present = self.levels()
         keys_by_level: dict[str, set[str]] = {}
-        for n, level in enumerate(present):
-            parent_level = present[n - 1] if n else None
+        # A level's parent is the nearest published level above it that is
+        # not an intermediate one: intermediate levels hang off ADM1, and so
+        # does the municipal tier below them (wgj.registry.intermediate_levels).
+        chain = [lvl for lvl in present if lvl not in self.intermediate]
+        for level in present:
+            above = [lvl for lvl in chain if LEVELS.index(lvl) < LEVELS.index(level)]
+            parent_level = above[-1] if above else None
             keys_by_level[level] = self._finalize_level(
                 level, parent_level, "ADM1" in present, keys_by_level
             )

@@ -26,7 +26,7 @@ from pathlib import Path
 
 from wgj.licensing import spdx
 from wgj.paths import CACHE, REPO
-from wgj.registry import CONTINENTS, countries, resolve_targets
+from wgj.registry import CONTINENTS, countries, intermediate_levels, resolve_targets
 from wgj.sources.geoboundaries import (
     GB_CATALOGUE_FILE,
     GB_META_FILE,
@@ -97,6 +97,7 @@ def plan(iso3s: set[str]) -> tuple[list[dict], list[dict]]:
         levels = {"ADM1"}
         if entry.get("municipal_level"):
             levels.add(entry["municipal_level"])
+        levels.update(intermediate_levels(entry))
         wanted_levels[iso3] = levels
 
     for rec in geoboundaries_catalogue():

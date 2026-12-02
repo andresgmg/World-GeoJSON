@@ -6,6 +6,16 @@ data in [Versioning & stability](versioning.md).
 
 ## Unreleased
 
+### Added — pipeline
+
+- **Intermediate levels.** `countries.json` takes an `intermediate_levels` map
+  (level → local term) for the tiers between ADM1 and the municipal tier.
+  `wgj fetch` and `wgj build` take them; `wgj build --intermediate` builds only
+  them against the committed ADM1, leaving every other file untouched. Each is
+  one whole-country file whose features point at their ADM1; the municipal
+  tier keeps ADM1 as its parent. `index.json` lists their terms as
+  `terms.adm2`/`adm3`/`adm4`.
+
 ### Changed
 
 - The `geoworld` clients (Python and JavaScript) default to data `1.3.0`.

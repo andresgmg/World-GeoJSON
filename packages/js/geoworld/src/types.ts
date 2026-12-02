@@ -78,6 +78,8 @@ export interface Dataset {
 export interface Terms {
   adm1?: Localised;
   adm2?: Localised;
+  adm3?: Localised;
+  adm4?: Localised;
   municipal?: Localised;
 }
 

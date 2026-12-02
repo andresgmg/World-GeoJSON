@@ -44,7 +44,9 @@ publishes their communes.
 
 ## The municipal level is split by ADM1, when an ADM1 exists
 
-The deepest level this project publishes is the **municipal tier**. Wherever
+The deepest level this project publishes is the **municipal tier**.
+(Intermediate levels above it are small and always ship as one
+whole-country file.) Wherever
 the country also has an ADM1 in this repository, that tier is split into one
 file per ADM1 parent:
 

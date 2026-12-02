@@ -75,7 +75,7 @@ La entrada de Chile, con los datasets abreviados:
 | `license`, `licenses` | Consolidado de `datasets[].license`: el valor único, o `"mixed"`, y los valores distintos ordenados |
 | `levels` | Los niveles publicados, en orden |
 | `municipal_level` | Qué nivel es el tier municipal, o `null` si no se publica ninguno |
-| `terms` | Nombres locales de los niveles en ambos idiomas — `adm1`, `adm2` donde exista, `municipal` — desde `pipeline/src/wgj/tables/countries.json`. Presente cuando el registro los define |
+| `terms` | Nombres locales de los niveles en ambos idiomas — `adm1`, `adm2`/`adm3`/`adm4` por cada nivel intermedio publicado (y las provincias de Chile), `municipal` — desde `pipeline/src/wgj/tables/countries.json`. Presente cuando el registro los define |
 | `crs`, `source`, `notes` | Como en el manifiesto; `notes` solo donde el manifiesto lo tiene |
 | `datasets` | El array `datasets` del manifiesto, **tal cual** — rutas, `bytes`, `sha256`, `features`, `bbox`, `properties`, previews y `parts` de los niveles partidos, exactamente como describe [Formato del manifiesto](manifest.md#por-dataset-datasets) |
 

@@ -53,6 +53,18 @@ def countries() -> dict[str, dict[str, Any]]:
     return _load("countries.json")
 
 
+def intermediate_levels(entry: dict[str, Any]) -> list[str]:
+    """The levels between ADM1 and the municipal tier that are built, in order.
+
+    They come from the entry's `intermediate_levels` map (level -> local
+    term). Each is published as one whole-country file whose features point
+    at their ADM1, never at each other: geoBoundaries ships no parent
+    reference, and the municipal tier keeps ADM1 as its parent too. Chile's
+    provinces are not listed here — IDE Chile links its communes to them.
+    """
+    return sorted(entry.get("intermediate_levels") or {})
+
+
 @cache
 def iso3166_2() -> dict[str, Any]:
     return _load("iso3166_2.json")

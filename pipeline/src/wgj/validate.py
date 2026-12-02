@@ -269,6 +269,22 @@ def check_registry(report: Report) -> None:
     doc = raw_registry("countries.json")
     for error in list(validator("countries.schema.json").iter_errors(doc))[:10]:
         report.err(f"wgj/tables/countries.json: {_describe(error)}")
+    for iso3, entry in doc.items():
+        levels = entry.get("intermediate_levels") if isinstance(entry, dict) else None
+        if not levels:
+            continue
+        if entry.get("source") != "geoboundaries":
+            report.err(
+                f"wgj/tables/countries.json: {iso3} intermediate_levels needs source geoboundaries"
+            )
+        muni = entry.get("municipal_level")
+        top = int(muni[-1]) if muni else 6
+        for level in levels:
+            if not 1 < int(level[-1]) < top:
+                report.err(
+                    f"wgj/tables/countries.json: {iso3} intermediate level {level} "
+                    f"is not between ADM1 and the municipal tier ({muni})"
+                )
 
 
 def validate(dirs: list[Path], checksums: bool = False) -> Report:
