@@ -39,20 +39,23 @@ hierarchy fields, corrected `shapeISO` values, the global index and the
 schemas. No tag existed before it, so nothing was ever pinned to the 0.x
 files; their `shapeISO` and part-file changes are listed in the
 [Changelog](changelog.md) as breaking against the unreleased `main`.
-**`v1.1.0`** added Europe and the ADM5 level, **`v1.2.0`** Africa, and
-**`v1.3.0`**, the latest, adds Asia and Oceania — all minor releases. Every
+**`v1.1.0`** added Europe and the ADM5 level, **`v1.2.0`** Africa,
+**`v1.3.0`** Asia and Oceania, and **`v1.4.0`**, the latest, adds the
+intermediate levels — all minor releases. Every
 data file published in 1.0.0 is byte-identical in 1.1.0 (only previews were
 re-serialised by the pipeline rewrite); every one published in 1.1.0 is
 byte-identical in 1.2.0, but for France's manifest, whose note changed, and
-the index; and every one published in 1.2.0 is byte-identical in 1.3.0, but
-for the index.
+the index; every one published in 1.2.0 is byte-identical in 1.3.0, but
+for the index; and every one published in 1.3.0 is byte-identical in 1.4.0,
+but for the index and the manifests of the 28 territories that gained a
+level.
 
 **Pin a tag in production** — the raw URL with the tag in place of `main`, or
 jsDelivr's `@tag` form:
 
 ```
-https://raw.githubusercontent.com/andresgmg/World-GeoJSON/v1.3.0/<path>
-https://cdn.jsdelivr.net/gh/andresgmg/World-GeoJSON@v1.3.0/<path>
+https://raw.githubusercontent.com/andresgmg/World-GeoJSON/v1.4.0/<path>
+https://cdn.jsdelivr.net/gh/andresgmg/World-GeoJSON@v1.4.0/<path>
 ```
 
 `main` follows the default branch, so an upstream boundary correction reaches
