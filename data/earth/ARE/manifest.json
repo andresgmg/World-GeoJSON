@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "ARE",
+  "iso_a2": "AE",
+  "m49_region": "Western Asia",
+  "name": {
+    "en": "United Arab Emirates",
+    "es": "Emiratos Árabes Unidos"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "ok",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "public-domain"
+  },
+  "notes": "geoBoundaries' emirates are copyleft (ODbL); only the Natural Earth outline is published.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/ARE/ARE_ADM0.geojson",
+      "bytes": 16871,
+      "sha256": "2bd6a240b5b0ef372d819f3cfec1f80c5870698c2a7a64603129575edc71ddc4",
+      "features": 1,
+      "bbox": [
+        51.569347,
+        22.620946,
+        56.383637,
+        26.074792
+      ],
+      "geometry_types": {
+        "MultiPolygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/ARE/preview/ARE_ADM0.preview.geojson",
+      "preview_bytes": 949,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    }
+  ]
+}

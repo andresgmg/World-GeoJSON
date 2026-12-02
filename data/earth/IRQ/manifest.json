@@ -1,0 +1,599 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "IRQ",
+  "iso_a2": "IQ",
+  "m49_region": "Western Asia",
+  "name": {
+    "en": "Iraq",
+    "es": "Irak"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "ok",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "mixed",
+    "licenses": [
+      "CC-BY-3.0-IGO",
+      "public-domain"
+    ]
+  },
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/IRQ/IRQ_ADM0.geojson",
+      "bytes": 17395,
+      "sha256": "5aa93c971821afd53d24d726e278b7ad3e73d4f368f4f2e221920a9a4dd215df",
+      "features": 1,
+      "bbox": [
+        38.774511,
+        29.063137,
+        48.559255,
+        37.375498
+      ],
+      "geometry_types": {
+        "Polygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/IRQ/preview/IRQ_ADM0.preview.geojson",
+      "preview_bytes": 970,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    },
+    {
+      "level": "ADM1",
+      "path": "data/earth/IRQ/IRQ_ADM1.geojson",
+      "bytes": 91807,
+      "sha256": "3556c0e758f2702cbf93ba4b8e90c7851425a796b504a73b290cc048e6981902",
+      "features": 18,
+      "bbox": [
+        38.794905,
+        28.99913,
+        48.607229,
+        37.333557
+      ],
+      "geometry_types": {
+        "Polygon": 18
+      },
+      "properties": [
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/IRQ/preview/IRQ_ADM1.preview.geojson",
+      "preview_bytes": 8379,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "geoBoundaries, Wikimedia Commons",
+      "src_year": "2022"
+    },
+    {
+      "level": "ADM2",
+      "path": "data/earth/IRQ/IRQ_ADM2.geojson",
+      "bytes": 413614,
+      "sha256": "90a58177e3762d37c968c7616d339f829440485876ee38bc6306d0a778b889ac",
+      "features": 101,
+      "bbox": [
+        38.794836,
+        29.069527,
+        48.623795,
+        37.377264
+      ],
+      "geometry_types": {
+        "Polygon": 101
+      },
+      "properties": [
+        "adm1ISO",
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/IRQ/preview/IRQ_ADM2.preview.geojson",
+      "preview_bytes": 44082,
+      "split_by": "ADM1",
+      "parts": [
+        {
+          "path": "data/earth/IRQ/ADM2/IQ-AN.geojson",
+          "bytes": 30777,
+          "sha256": "e2e82edec23950a68407d7c7be93550011c2289ae42df06d4bcaeb9edd6824ef",
+          "features": 7,
+          "bbox": [
+            38.794836,
+            31.196345,
+            44.171753,
+            35.156632
+          ],
+          "geometry_types": {
+            "Polygon": 7
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "IQ-AN"
+        },
+        {
+          "path": "data/earth/IRQ/ADM2/IQ-AR.geojson",
+          "bytes": 24083,
+          "sha256": "a8ebf88be61e415368f2054156b4115c49e3db9bfa94ed570355a19ae0bfb6b1",
+          "features": 6,
+          "bbox": [
+            43.358841,
+            35.432311,
+            45.078502,
+            37.320324
+          ],
+          "geometry_types": {
+            "Polygon": 6
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "IQ-AR"
+        },
+        {
+          "path": "data/earth/IRQ/ADM2/IQ-BA.geojson",
+          "bytes": 22848,
+          "sha256": "af096e90ef9782253ed436466373e79f455635c39083303e2505d3c909d4796f",
+          "features": 7,
+          "bbox": [
+            46.531704,
+            29.104146,
+            48.623795,
+            31.305281
+          ],
+          "geometry_types": {
+            "Polygon": 7
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "IQ-BA"
+        },
+        {
+          "path": "data/earth/IRQ/ADM2/IQ-BB.geojson",
+          "bytes": 20976,
+          "sha256": "26bbbe7cddbc55c8bfe7b18880f2f50e8a97483747a622354ddba66b8f9a3b41",
+          "features": 6,
+          "bbox": [
+            43.84661,
+            32.104757,
+            45.214016,
+            33.259466
+          ],
+          "geometry_types": {
+            "Polygon": 6
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "IQ-BB"
+        },
+        {
+          "path": "data/earth/IRQ/ADM2/IQ-BG.geojson",
+          "bytes": 11051,
+          "sha256": "8abbe447a5a95ccb38b02d62393c9a77b8aca32f0615874acf4cf0cdb66fd82f",
+          "features": 4,
+          "bbox": [
+            44.242051,
+            32.98768,
+            44.588636,
+            33.621415
+          ],
+          "geometry_types": {
+            "Polygon": 4
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "IQ-BG"
+        },
+        {
+          "path": "data/earth/IRQ/ADM2/IQ-DA.geojson",
+          "bytes": 17069,
+          "sha256": "0830bfbde6c0cedb46e89b1a44c294f297871b3123d1af6489dd2700b867fc3b",
+          "features": 4,
+          "bbox": [
+            42.361133,
+            36.711253,
+            44.106467,
+            37.377264
+          ],
+          "geometry_types": {
+            "Polygon": 4
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "IQ-DA"
+        },
+        {
+          "path": "data/earth/IRQ/ADM2/IQ-DI.geojson",
+          "bytes": 32041,
+          "sha256": "89781a3cb804ca22a7a83f64f3b3a4e714bde14e0ce15ebd48850dc52fff5bb1",
+          "features": 7,
+          "bbox": [
+            44.298031,
+            32.999412,
+            46.004242,
+            35.094016
+          ],
+          "geometry_types": {
+            "Polygon": 7
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "IQ-DI"
+        },
+        {
+          "path": "data/earth/IRQ/ADM2/IQ-DQ.geojson",
+          "bytes": 23211,
+          "sha256": "d26523308cf484d9fa583ff62611e79616d46c9d867b3a326d2297bf3a5f2339",
+          "features": 5,
+          "bbox": [
+            45.664327,
+            30.572939,
+            47.170273,
+            32.017068
+          ],
+          "geometry_types": {
+            "Polygon": 5
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "IQ-DQ"
+        },
+        {
+          "path": "data/earth/IRQ/ADM2/IQ-KA.geojson",
+          "bytes": 4822,
+          "sha256": "b9984b11fdae0535de4d4a71f13f73c032651134b0491a895e14e084a9fb1233",
+          "features": 2,
+          "bbox": [
+            43.192386,
+            32.152485,
+            44.268063,
+            32.843288
+          ],
+          "geometry_types": {
+            "Polygon": 2
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "IQ-KA"
+        },
+        {
+          "path": "data/earth/IRQ/ADM2/IQ-KI.geojson",
+          "bytes": 19098,
+          "sha256": "a2c52f1a2a70d9fd5642578a5a5509c481b1c8e47470735b43ebd3f3ca6c9fd6",
+          "features": 4,
+          "bbox": [
+            43.303111,
+            34.693894,
+            44.808517,
+            35.882029
+          ],
+          "geometry_types": {
+            "Polygon": 4
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "IQ-KI"
+        },
+        {
+          "path": "data/earth/IRQ/ADM2/IQ-MA.geojson",
+          "bytes": 23872,
+          "sha256": "1dbe4ee64043757e049b56ae39cb3a9a0807582f152d8b2f443d6e92a50a5aed",
+          "features": 6,
+          "bbox": [
+            46.315974,
+            31.146733,
+            47.864928,
+            32.85107
+          ],
+          "geometry_types": {
+            "Polygon": 6
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "IQ-MA"
+        },
+        {
+          "path": "data/earth/IRQ/ADM2/IQ-MU.geojson",
+          "bytes": 16320,
+          "sha256": "d5b9f73f5f38bd3403453b441debe83c451de8a470f48d0751322255906fcbad",
+          "features": 4,
+          "bbox": [
+            43.848014,
+            29.069527,
+            46.644677,
+            31.741287
+          ],
+          "geometry_types": {
+            "Polygon": 4
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "IQ-MU"
+        },
+        {
+          "path": "data/earth/IRQ/ADM2/IQ-NA.geojson",
+          "bytes": 12568,
+          "sha256": "357f055ff58d9117086b77b4df4d4300d3e0ccd3916c1a93921512e481fea833",
+          "features": 3,
+          "bbox": [
+            41.898779,
+            29.848744,
+            44.743326,
+            32.353405
+          ],
+          "geometry_types": {
+            "Polygon": 3
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "IQ-NA"
+        },
+        {
+          "path": "data/earth/IRQ/ADM2/IQ-NI.geojson",
+          "bytes": 45906,
+          "sha256": "b3756e218e90ce689febba6ed48eab244862be7259afa4b5f44f238e41111b21",
+          "features": 9,
+          "bbox": [
+            41.218991,
+            34.935699,
+            44.321095,
+            37.049612
+          ],
+          "geometry_types": {
+            "Polygon": 9
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "IQ-NI"
+        },
+        {
+          "path": "data/earth/IRQ/ADM2/IQ-QA.geojson",
+          "bytes": 16319,
+          "sha256": "2b7691a445ec2569f93553f693b138399b90e66e8240d47474e5a27ee415c1b5",
+          "features": 4,
+          "bbox": [
+            44.409554,
+            31.289127,
+            45.804071,
+            32.407895
+          ],
+          "geometry_types": {
+            "Polygon": 4
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "IQ-QA"
+        },
+        {
+          "path": "data/earth/IRQ/ADM2/IQ-SD.geojson",
+          "bytes": 30458,
+          "sha256": "c223236dfe86de02ece591af6c99ea2e81b7835a612ad67ca16aa274cd0e488f",
+          "features": 8,
+          "bbox": [
+            42.526077,
+            33.177938,
+            44.976242,
+            35.682374
+          ],
+          "geometry_types": {
+            "Polygon": 8
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "IQ-SD"
+        },
+        {
+          "path": "data/earth/IRQ/ADM2/IQ-SU.geojson",
+          "bytes": 43860,
+          "sha256": "640b2bb86178628c6c3e6d293e2c5821e997aa4d7d5901eaeefd2064ac0d3c5d",
+          "features": 10,
+          "bbox": [
+            44.555616,
+            34.537223,
+            46.34873,
+            36.523592
+          ],
+          "geometry_types": {
+            "Polygon": 10
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "IQ-SU"
+        },
+        {
+          "path": "data/earth/IRQ/ADM2/IQ-WA.geojson",
+          "bytes": 19878,
+          "sha256": "2dfca09454030d67dff5217d1006a0c24efa98a16bfd2f23248da30193412d9a",
+          "features": 5,
+          "bbox": [
+            44.526182,
+            31.938546,
+            46.598267,
+            33.479318
+          ],
+          "geometry_types": {
+            "Polygon": 5
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "IQ-WA"
+        }
+      ],
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-3.0-IGO",
+      "src_provider": "Iraq Central Statistics Office, OCHA Iraq",
+      "src_year": "2021"
+    }
+  ]
+}

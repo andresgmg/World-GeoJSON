@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "MYS",
+  "iso_a2": "MY",
+  "m49_region": "South-eastern Asia",
+  "name": {
+    "en": "Malaysia",
+    "es": "Malasia"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "review",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "mixed",
+    "licenses": [
+      "CC-BY-3.0",
+      "public-domain"
+    ]
+  },
+  "notes": "States (ADM1) are copyleft (ODbL) and not published, so the districts have no ADM1 above them.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/MYS/MYS_ADM0.geojson",
+      "bytes": 55388,
+      "sha256": "4a3ff2445f0df1e71f5f1edd654dd04e04313dd6e1d9faa70e0090ec4aa97592",
+      "features": 1,
+      "bbox": [
+        99.645228,
+        0.85137,
+        119.278087,
+        7.35578
+      ],
+      "geometry_types": {
+        "MultiPolygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/MYS/preview/MYS_ADM0.preview.geojson",
+      "preview_bytes": 2533,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    },
+    {
+      "level": "ADM2",
+      "path": "data/earth/MYS/MYS_ADM2.geojson",
+      "bytes": 799680,
+      "sha256": "c11cdf6fb69be8eff0673f23ee41f12b0ed34d5f6aa6f9c496ca6624e88d1056",
+      "features": 159,
+      "bbox": [
+        99.638767,
+        0.855364,
+        119.268296,
+        7.362467
+      ],
+      "geometry_types": {
+        "MultiPolygon": 22,
+        "Polygon": 137
+      },
+      "properties": [
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/MYS/preview/MYS_ADM2.preview.geojson",
+      "preview_bytes": 75211,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-3.0",
+      "src_provider": "geoBoundaries, citypopulation.de",
+      "src_year": "2020"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+{"type":"FeatureCollection","bbox":[103.6476,1.2685,103.9608,1.4486],"features":[
+{"type":"Feature","id":"SGP:ADM0:SGP","properties":{"shapeName":"Singapore","shapeISO":"SGP","shapeType":"ADM0"},"geometry":{"type":"Polygon","coordinates":[[[103.9608,1.3911],[103.8049,1.4486],[103.6476,1.3084],[103.8441,1.2685],[103.9608,1.3911]]]}}
+]}

@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "QAT",
+  "iso_a2": "QA",
+  "m49_region": "Western Asia",
+  "name": {
+    "en": "Qatar",
+    "es": "Catar"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "ok",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "mixed",
+    "licenses": [
+      "CC-BY-4.0",
+      "public-domain"
+    ]
+  },
+  "notes": "The municipalities are the first level; the zones (ADM2) are an intermediate level this pipeline does not build yet.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/QAT/QAT_ADM0.geojson",
+      "bytes": 5417,
+      "sha256": "70f5e046eec8e273994d511a822fd946e555aab6c7d0f5df952b4b295bddfd38",
+      "features": 1,
+      "bbox": [
+        50.750987,
+        24.559872,
+        51.616547,
+        26.160102
+      ],
+      "geometry_types": {
+        "Polygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/QAT/preview/QAT_ADM0.preview.geojson",
+      "preview_bytes": 472,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    },
+    {
+      "level": "ADM1",
+      "path": "data/earth/QAT/QAT_ADM1.geojson",
+      "bytes": 50294,
+      "sha256": "51afeac0c3af8e2c121a2d3e0d9a87fb3e66f29f6f12ae264998c3a30b4f9800",
+      "features": 8,
+      "bbox": [
+        50.74999,
+        24.470753,
+        51.662041,
+        26.182381
+      ],
+      "geometry_types": {
+        "MultiPolygon": 3,
+        "Polygon": 5
+      },
+      "properties": [
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/QAT/preview/QAT_ADM1.preview.geojson",
+      "preview_bytes": 4685,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-4.0",
+      "src_provider": "geoBoundaries, Qatar Open Data Portal",
+      "src_year": "2015"
+    }
+  ]
+}

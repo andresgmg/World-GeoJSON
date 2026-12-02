@@ -1,0 +1,504 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "MMR",
+  "iso_a2": "MM",
+  "m49_region": "South-eastern Asia",
+  "name": {
+    "en": "Myanmar",
+    "es": "Myanmar"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "review",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "mixed",
+    "licenses": [
+      "CC-BY-4.0",
+      "public-domain"
+    ]
+  },
+  "notes": "Upstream is the Myanmar Information Management Unit. The districts (ADM2) are an intermediate level this pipeline does not build yet.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/MMR/MMR_ADM0.geojson",
+      "bytes": 99835,
+      "sha256": "acf5c44b73ef28b66bdc0d40821712d952fa793145c7330e351e949f7ff084e3",
+      "features": 1,
+      "bbox": [
+        92.174973,
+        9.790717,
+        101.173855,
+        28.538466
+      ],
+      "geometry_types": {
+        "MultiPolygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/MMR/preview/MMR_ADM0.preview.geojson",
+      "preview_bytes": 4469,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    },
+    {
+      "level": "ADM1",
+      "path": "data/earth/MMR/MMR_ADM1.geojson",
+      "bytes": 1076701,
+      "sha256": "d4e2936ae85753fd47377636f7eebef1a84c16bbdc9cadd563c059cfcfcaa85e",
+      "features": 14,
+      "bbox": [
+        92.172747,
+        9.671714,
+        101.169892,
+        28.545539
+      ],
+      "geometry_types": {
+        "MultiPolygon": 6,
+        "Polygon": 8
+      },
+      "properties": [
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/MMR/preview/MMR_ADM1.preview.geojson",
+      "preview_bytes": 52323,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-4.0",
+      "src_provider": "Myanmar Analytics Project, geoBoundaries",
+      "src_year": "2019"
+    },
+    {
+      "level": "ADM3",
+      "path": "data/earth/MMR/MMR_ADM3.geojson",
+      "bytes": 3028820,
+      "sha256": "d1f3361ef4c84f3535cc7c2918511cb2e85eb962d593d925e535f89c1b0a9d4e",
+      "features": 330,
+      "bbox": [
+        92.172747,
+        9.671714,
+        101.169892,
+        28.545539
+      ],
+      "geometry_types": {
+        "MultiPolygon": 31,
+        "Polygon": 299
+      },
+      "properties": [
+        "adm1ISO",
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/MMR/preview/MMR_ADM3.preview.geojson",
+      "preview_bytes": 218730,
+      "split_by": "ADM1",
+      "parts": [
+        {
+          "path": "data/earth/MMR/ADM3/MM-01.geojson",
+          "bytes": 346322,
+          "sha256": "3999d11f526f657555b1d0061e087d50a7ea665ce9cfd60bf8781f8374fe819f",
+          "features": 37,
+          "bbox": [
+            93.946188,
+            21.575958,
+            97.066904,
+            27.372047
+          ],
+          "geometry_types": {
+            "Polygon": 37
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "MM-01"
+        },
+        {
+          "path": "data/earth/MMR/ADM3/MM-02.geojson",
+          "bytes": 253288,
+          "sha256": "ac16b8ee9d345a3104b461c4aea5397490939cf40c7a72ce112a0a83eeae3125",
+          "features": 28,
+          "bbox": [
+            94.685551,
+            16.821684,
+            97.224184,
+            19.493269
+          ],
+          "geometry_types": {
+            "Polygon": 28
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "MM-02"
+        },
+        {
+          "path": "data/earth/MMR/ADM3/MM-03.geojson",
+          "bytes": 182083,
+          "sha256": "38a5fcdf8344afa3e6425d1b771c8bdfc441f4b94996dc1fbc0822f67cc28962",
+          "features": 25,
+          "bbox": [
+            93.845509,
+            18.832045,
+            95.85919,
+            22.771279
+          ],
+          "geometry_types": {
+            "Polygon": 25
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "MM-03"
+        },
+        {
+          "path": "data/earth/MMR/ADM3/MM-04.geojson",
+          "bytes": 212298,
+          "sha256": "7ed20c03846c52391d86584f9d390fe86cf484cb43f3ee6faf9121b20a5afb1b",
+          "features": 36,
+          "bbox": [
+            94.829729,
+            19.416956,
+            96.895983,
+            23.683809
+          ],
+          "geometry_types": {
+            "Polygon": 36
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "MM-04"
+        },
+        {
+          "path": "data/earth/MMR/ADM3/MM-05.geojson",
+          "bytes": 312769,
+          "sha256": "8503c993ac0585b2af65a25f657e552cb1d90baa2df017e1d18cd9cc832bb663",
+          "features": 10,
+          "bbox": [
+            97.434444,
+            9.671714,
+            99.665318,
+            15.104854
+          ],
+          "geometry_types": {
+            "MultiPolygon": 6,
+            "Polygon": 4
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "MM-05"
+        },
+        {
+          "path": "data/earth/MMR/ADM3/MM-06.geojson",
+          "bytes": 110625,
+          "sha256": "4a0e9749007fa2f0cabc892cb97c0b453006c4f9e4f49ed3a638202e3f3ab604",
+          "features": 45,
+          "bbox": [
+            93.350413,
+            14.044258,
+            96.837464,
+            17.796958
+          ],
+          "geometry_types": {
+            "MultiPolygon": 3,
+            "Polygon": 42
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "MM-06"
+        },
+        {
+          "path": "data/earth/MMR/ADM3/MM-07.geojson",
+          "bytes": 272705,
+          "sha256": "4b9589eb8bb27f7f6ac15e5f370581d222ca0022b8a695aaaa3ad2882eac464a",
+          "features": 26,
+          "bbox": [
+            94.19115,
+            15.669813,
+            96.080777,
+            18.51085
+          ],
+          "geometry_types": {
+            "MultiPolygon": 6,
+            "Polygon": 20
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "MM-07"
+        },
+        {
+          "path": "data/earth/MMR/ADM3/MM-11.geojson",
+          "bytes": 242883,
+          "sha256": "b179c0db066607bc166659b80cf9e6b4405e9cbc6c9ee4d0c3e935ad011ddbc7",
+          "features": 18,
+          "bbox": [
+            95.806172,
+            23.633245,
+            98.781361,
+            28.545539
+          ],
+          "geometry_types": {
+            "Polygon": 18
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "MM-11"
+        },
+        {
+          "path": "data/earth/MMR/ADM3/MM-12.geojson",
+          "bytes": 53626,
+          "sha256": "fee43047228ebad9b10d15dc0dea5c07f8e504e7516558e795c5a04cb0220313",
+          "features": 7,
+          "bbox": [
+            96.81978,
+            18.491449,
+            97.888791,
+            19.996687
+          ],
+          "geometry_types": {
+            "Polygon": 7
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "MM-12"
+        },
+        {
+          "path": "data/earth/MMR/ADM3/MM-13.geojson",
+          "bytes": 99204,
+          "sha256": "329e7f64ae1272edefd5e1d4dcea563c329f074eb63ba47e9c65d8dcb6678efd",
+          "features": 7,
+          "bbox": [
+            96.391605,
+            15.220626,
+            98.9217,
+            19.509061
+          ],
+          "geometry_types": {
+            "MultiPolygon": 1,
+            "Polygon": 6
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "MM-13"
+        },
+        {
+          "path": "data/earth/MMR/ADM3/MM-14.geojson",
+          "bytes": 105186,
+          "sha256": "cf82a44fb4c12ccdbb6a10160ced9a9da2151acb3505f62de7a686235881625d",
+          "features": 9,
+          "bbox": [
+            92.602104,
+            20.639895,
+            94.153026,
+            24.105977
+          ],
+          "geometry_types": {
+            "Polygon": 9
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "MM-14"
+        },
+        {
+          "path": "data/earth/MMR/ADM3/MM-15.geojson",
+          "bytes": 68462,
+          "sha256": "b82433d8aac14ed1f85733269d3979e601e7887967cdbf2df20ce434d4fec036",
+          "features": 10,
+          "bbox": [
+            96.868285,
+            14.87755,
+            98.235019,
+            17.71776
+          ],
+          "geometry_types": {
+            "MultiPolygon": 4,
+            "Polygon": 6
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "MM-15"
+        },
+        {
+          "path": "data/earth/MMR/ADM3/MM-16.geojson",
+          "bytes": 238771,
+          "sha256": "6a65dde155b0f77351de7e7223e404ab0a71a2be67b2fdf5fddbbb6271b6aa5e",
+          "features": 17,
+          "bbox": [
+            92.172747,
+            17.336133,
+            94.90184,
+            21.479633
+          ],
+          "geometry_types": {
+            "MultiPolygon": 11,
+            "Polygon": 6
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "MM-16"
+        },
+        {
+          "path": "data/earth/MMR/ADM3/MM-17.geojson",
+          "bytes": 531772,
+          "sha256": "d42b803a39f41088fa01cdee95dbc77cb92fa089fa4c8065f828bbdd749d17ce",
+          "features": 55,
+          "bbox": [
+            96.151069,
+            19.299322,
+            101.169892,
+            24.159067
+          ],
+          "geometry_types": {
+            "Polygon": 55
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "MM-17"
+        }
+      ],
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-4.0",
+      "src_provider": "The Myanmar Analytics Project, USAID",
+      "src_year": "2019"
+    }
+  ]
+}

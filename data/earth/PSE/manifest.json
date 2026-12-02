@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "PSE",
+  "iso_a2": "PS",
+  "m49_region": "Western Asia",
+  "name": {
+    "en": "Palestine",
+    "es": "Palestina"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "review",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "mixed",
+    "licenses": [
+      "CC-BY-4.0",
+      "public-domain"
+    ]
+  },
+  "notes": "The first level is the West Bank and the Gaza Strip. Natural Earth's default view draws East Jerusalem inside Israel's outline. See Disputed boundaries.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/PSE/PSE_ADM0.geojson",
+      "bytes": 5173,
+      "sha256": "04cc6fd1881e58092c04ab1a2f075c7c7eb0af46b513893f55d691f04b54b2d0",
+      "features": 1,
+      "bbox": [
+        34.200269,
+        31.211449,
+        35.572536,
+        32.54264
+      ],
+      "geometry_types": {
+        "MultiPolygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/PSE/preview/PSE_ADM0.preview.geojson",
+      "preview_bytes": 474,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    },
+    {
+      "level": "ADM1",
+      "path": "data/earth/PSE/PSE_ADM1.geojson",
+      "bytes": 23402,
+      "sha256": "dad9abfe5d1525c3ce7805c5c747a6056abc85970e0253fd546f53bbef2c8e05",
+      "features": 2,
+      "bbox": [
+        34.218665,
+        31.224385,
+        35.57279,
+        32.552146
+      ],
+      "geometry_types": {
+        "Polygon": 2
+      },
+      "properties": [
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/PSE/preview/PSE_ADM1.preview.geojson",
+      "preview_bytes": 1412,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-4.0",
+      "src_provider": "geoBoundaries, Open Data Watch",
+      "src_year": "2021"
+    },
+    {
+      "level": "ADM2",
+      "path": "data/earth/PSE/PSE_ADM2.geojson",
+      "bytes": 84109,
+      "sha256": "0014535c0e0d85716d0ffb2841b34190f05613df51e4a872e45bf222d70f6a75",
+      "features": 16,
+      "bbox": [
+        34.218665,
+        31.224385,
+        35.57279,
+        32.552146
+      ],
+      "geometry_types": {
+        "Polygon": 16
+      },
+      "properties": [
+        "adm1ISO",
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/PSE/preview/PSE_ADM2.preview.geojson",
+      "preview_bytes": 7183,
+      "split_by": "ADM1",
+      "parts": [
+        {
+          "path": "data/earth/PSE/ADM2/PS-GZZ.geojson",
+          "bytes": 8043,
+          "sha256": "4e05aadc7885d6fc162c990844649396a0314974c87b4ded7f613aabe6e088a8",
+          "features": 5,
+          "bbox": [
+            34.218665,
+            31.224385,
+            34.567952,
+            31.594913
+          ],
+          "geometry_types": {
+            "Polygon": 5
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "PS-GZZ"
+        },
+        {
+          "path": "data/earth/PSE/ADM2/PS-WBK.geojson",
+          "bytes": 76157,
+          "sha256": "4b41861b30e915dce8dacae86a7f22769875ab06ab281fc1c3166f844fd7695a",
+          "features": 11,
+          "bbox": [
+            34.881258,
+            31.342325,
+            35.57279,
+            32.552146
+          ],
+          "geometry_types": {
+            "Polygon": 11
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "PS-WBK"
+        }
+      ],
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-4.0",
+      "src_provider": "Open Data Watch",
+      "src_year": "2017"
+    }
+  ]
+}

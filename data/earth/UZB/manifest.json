@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "UZB",
+  "iso_a2": "UZ",
+  "m49_region": "Central Asia",
+  "name": {
+    "en": "Uzbekistan",
+    "es": "Uzbekistán"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "review",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "mixed",
+    "licenses": [
+      "CC-BY-3.0-IGO",
+      "public-domain"
+    ]
+  },
+  "notes": "Regions (ADM1) are copyleft (ODbL) and not published, so the districts have no ADM1 above them.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/UZB/UZB_ADM0.geojson",
+      "bytes": 30652,
+      "sha256": "7fed0194faaa04dffedf57b8f7fe95ef96c63d2dd0c49afd64775b9d30761150",
+      "features": 1,
+      "bbox": [
+        55.975839,
+        37.185147,
+        73.148641,
+        45.558719
+      ],
+      "geometry_types": {
+        "MultiPolygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/UZB/preview/UZB_ADM0.preview.geojson",
+      "preview_bytes": 1513,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    },
+    {
+      "level": "ADM2",
+      "path": "data/earth/UZB/UZB_ADM2.geojson",
+      "bytes": 419771,
+      "sha256": "81ad47001573b959395b06ff4b59dbf84ed247f498bc9b60263857058c30acd0",
+      "features": 199,
+      "bbox": [
+        55.996635,
+        37.184329,
+        73.13227,
+        45.60519
+      ],
+      "geometry_types": {
+        "MultiPolygon": 8,
+        "Polygon": 191
+      },
+      "properties": [
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/UZB/preview/UZB_ADM2.preview.geojson",
+      "preview_bytes": 71927,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-3.0-IGO",
+      "src_provider": "OCHA ROCCA",
+      "src_year": "2020"
+    }
+  ]
+}

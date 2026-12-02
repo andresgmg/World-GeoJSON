@@ -1,0 +1,500 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "SYR",
+  "iso_a2": "SY",
+  "m49_region": "Western Asia",
+  "name": {
+    "en": "Syria",
+    "es": "Siria"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "review",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "mixed",
+    "licenses": [
+      "CC-BY-3.0-IGO",
+      "public-domain"
+    ]
+  },
+  "notes": "The subdistricts (ADM3) are below the municipal tier. Natural Earth's default view draws the Golan Heights inside Israel's outline. See Disputed boundaries.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/SYR/SYR_ADM0.geojson",
+      "bytes": 12629,
+      "sha256": "6bb54fc831ed0296b88d92440b0b18010d5debc923bc833d7a9a43a2dcffed2a",
+      "features": 1,
+      "bbox": [
+        35.723399,
+        32.313042,
+        42.377186,
+        37.324906
+      ],
+      "geometry_types": {
+        "Polygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/SYR/preview/SYR_ADM0.preview.geojson",
+      "preview_bytes": 779,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    },
+    {
+      "level": "ADM1",
+      "path": "data/earth/SYR/SYR_ADM1.geojson",
+      "bytes": 134809,
+      "sha256": "0fa921593af36106a3abe8c6b5c60592a798aff7e887957113b6c736b669c03a",
+      "features": 14,
+      "bbox": [
+        35.613939,
+        32.316442,
+        42.385042,
+        37.319139
+      ],
+      "geometry_types": {
+        "MultiPolygon": 1,
+        "Polygon": 13
+      },
+      "properties": [
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/SYR/preview/SYR_ADM1.preview.geojson",
+      "preview_bytes": 8817,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-3.0-IGO",
+      "src_provider": "United Nations Cartographic Section (UNCS) and United Nations Office for the Coordination of Humanitarian Affairs (UNOCHA), OCHA ROSC",
+      "src_year": "2017"
+    },
+    {
+      "level": "ADM2",
+      "path": "data/earth/SYR/SYR_ADM2.geojson",
+      "bytes": 301621,
+      "sha256": "90a01f5ee29a033f3cd18e001b5c0c928ce8c349fddfd29ee0a94601abe4fe4b",
+      "features": 61,
+      "bbox": [
+        35.613939,
+        32.316442,
+        42.385042,
+        37.319139
+      ],
+      "geometry_types": {
+        "MultiPolygon": 2,
+        "Polygon": 59
+      },
+      "properties": [
+        "adm1ISO",
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/SYR/preview/SYR_ADM2.preview.geojson",
+      "preview_bytes": 28520,
+      "split_by": "ADM1",
+      "parts": [
+        {
+          "path": "data/earth/SYR/ADM2/SYR-DI.geojson",
+          "bytes": 2638,
+          "sha256": "c9e57d6423623eb8f90b0b2de1370c43a5ffd6c705c04165854d51b2101dabed",
+          "features": 1,
+          "bbox": [
+            36.19715,
+            33.45861,
+            36.355926,
+            33.571453
+          ],
+          "geometry_types": {
+            "Polygon": 1
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "SYR-DI"
+        },
+        {
+          "path": "data/earth/SYR/ADM2/SYR-DR.geojson",
+          "bytes": 13657,
+          "sha256": "ea476c6ad1f8713554affa03725943a7583c4bdd3c5a95758f5a1a3af8d84f29",
+          "features": 3,
+          "bbox": [
+            35.746851,
+            32.361685,
+            36.57234,
+            33.296683
+          ],
+          "geometry_types": {
+            "Polygon": 3
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "SYR-DR"
+        },
+        {
+          "path": "data/earth/SYR/ADM2/SYR-DY.geojson",
+          "bytes": 10954,
+          "sha256": "fb50ea9234f6cbcae72e299e255cea5d946145a3b2f47531fb628da45ffb8759",
+          "features": 3,
+          "bbox": [
+            39.244928,
+            34.067998,
+            41.288594,
+            36.338228
+          ],
+          "geometry_types": {
+            "Polygon": 3
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "SYR-DY"
+        },
+        {
+          "path": "data/earth/SYR/ADM2/SYR-HA.geojson",
+          "bytes": 12896,
+          "sha256": "b0d354161dccc1a2cf9bceb9373389fd8013fe8f1344eacea73ac30e63e2dc18",
+          "features": 4,
+          "bbox": [
+            39.503977,
+            35.493901,
+            42.385042,
+            37.319139
+          ],
+          "geometry_types": {
+            "Polygon": 4
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "SYR-HA"
+        },
+        {
+          "path": "data/earth/SYR/ADM2/SYR-HI.geojson",
+          "bytes": 40149,
+          "sha256": "043b43604b6fc7bfec5e7776644c25d536dac14b2f62c6b62e3a4ef31fac652a",
+          "features": 6,
+          "bbox": [
+            36.115858,
+            33.531509,
+            40.265004,
+            35.398867
+          ],
+          "geometry_types": {
+            "Polygon": 6
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "SYR-HI"
+        },
+        {
+          "path": "data/earth/SYR/ADM2/SYR-HL.geojson",
+          "bytes": 40132,
+          "sha256": "fb43436bd9f6d9fdec28b02c2e789109dacd5d1966bbc84de93a936bee7f47cc",
+          "features": 8,
+          "bbox": [
+            36.55289,
+            35.380944,
+            38.72015,
+            36.913492
+          ],
+          "geometry_types": {
+            "Polygon": 8
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "SYR-HL"
+        },
+        {
+          "path": "data/earth/SYR/ADM2/SYR-HM.geojson",
+          "bytes": 45079,
+          "sha256": "0f1c02841832284e2dbb8493d0455ba0607214e0a10ffb1b87bf09e78f6acb57",
+          "features": 5,
+          "bbox": [
+            36.137042,
+            34.854859,
+            38.450018,
+            35.762105
+          ],
+          "geometry_types": {
+            "Polygon": 5
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "SYR-HM"
+        },
+        {
+          "path": "data/earth/SYR/ADM2/SYR-ID.geojson",
+          "bytes": 31170,
+          "sha256": "6be00385485d7493f8274d322c9af03b9368afdb0f163181fed0572ed7ba933d",
+          "features": 5,
+          "bbox": [
+            36.147608,
+            35.378181,
+            37.202167,
+            36.338766
+          ],
+          "geometry_types": {
+            "Polygon": 5
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "SYR-ID"
+        },
+        {
+          "path": "data/earth/SYR/ADM2/SYR-LA.geojson",
+          "bytes": 15940,
+          "sha256": "8fb770b84cdb64bf5c22cc758fbcfcc2e5163bfdc5339e95d6f3f447d9ed6b19",
+          "features": 4,
+          "bbox": [
+            35.727236,
+            35.220992,
+            36.259177,
+            35.940889
+          ],
+          "geometry_types": {
+            "Polygon": 4
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "SYR-LA"
+        },
+        {
+          "path": "data/earth/SYR/ADM2/SYR-QU.geojson",
+          "bytes": 7915,
+          "sha256": "1760fa9536b920e13a330bac59a4262ff2b5b7354f7b8bc351a85510a5279233",
+          "features": 2,
+          "bbox": [
+            35.613939,
+            32.677816,
+            35.997285,
+            33.358002
+          ],
+          "geometry_types": {
+            "Polygon": 2
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "SYR-QU"
+        },
+        {
+          "path": "data/earth/SYR/ADM2/SYR-RA.geojson",
+          "bytes": 22227,
+          "sha256": "7a53b4c1e0f0c5974b378f35aa9e8b884cd2b12e1e8546a859d9a9321aff7f86",
+          "features": 3,
+          "bbox": [
+            38.058226,
+            35.277968,
+            39.898897,
+            36.769803
+          ],
+          "geometry_types": {
+            "Polygon": 3
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "SYR-RA"
+        },
+        {
+          "path": "data/earth/SYR/ADM2/SYR-RD.geojson",
+          "bytes": 31315,
+          "sha256": "3c476b144f17d316a09c5afae3b5f94b3e16aea320daac5f20e331ffd449371f",
+          "features": 9,
+          "bbox": [
+            35.815529,
+            32.66404,
+            39.125332,
+            34.24151
+          ],
+          "geometry_types": {
+            "MultiPolygon": 1,
+            "Polygon": 8
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "SYR-RD"
+        },
+        {
+          "path": "data/earth/SYR/ADM2/SYR-SU.geojson",
+          "bytes": 10339,
+          "sha256": "c544f781646d4e9b258e8d7656f9037cadaeccd46c6b7e93a96753c2b5a8dc81",
+          "features": 3,
+          "bbox": [
+            36.357994,
+            32.316442,
+            37.464327,
+            33.194064
+          ],
+          "geometry_types": {
+            "Polygon": 3
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "SYR-SU"
+        },
+        {
+          "path": "data/earth/SYR/ADM2/SYR-TA.geojson",
+          "bytes": 18386,
+          "sha256": "da63dcb6448fa993265a2b9ea0b24751f933de1fcbe46345857ba1ca69be0612",
+          "features": 5,
+          "bbox": [
+            35.855246,
+            34.627729,
+            36.329709,
+            35.271057
+          ],
+          "geometry_types": {
+            "MultiPolygon": 1,
+            "Polygon": 4
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "SYR-TA"
+        }
+      ],
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-3.0-IGO",
+      "src_provider": "United Nations Cartographic Section (UNCS) and United Nations Office for the Coordination of Humanitarian Affairs (UNOCHA), OCHA ROSC",
+      "src_year": "2017"
+    }
+  ]
+}

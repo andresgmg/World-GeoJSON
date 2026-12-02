@@ -1,0 +1,420 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "ARM",
+  "iso_a2": "AM",
+  "m49_region": "Western Asia",
+  "name": {
+    "en": "Armenia",
+    "es": "Armenia"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "review",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "mixed",
+    "licenses": [
+      "CC-BY-2.5",
+      "CC-BY-3.0-IGO",
+      "public-domain"
+    ]
+  },
+  "notes": "Unit count of the communities (39) not yet checked against the post-2016 consolidation.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/ARM/ARM_ADM0.geojson",
+      "bytes": 9141,
+      "sha256": "fa10d59371f41ff5e8aeacf5aa9862a9b9920186f4279fa003aee7df3d57db8a",
+      "features": 1,
+      "bbox": [
+        43.436294,
+        38.863701,
+        46.602612,
+        41.290452
+      ],
+      "geometry_types": {
+        "MultiPolygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/ARM/preview/ARM_ADM0.preview.geojson",
+      "preview_bytes": 637,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    },
+    {
+      "level": "ADM1",
+      "path": "data/earth/ARM/ARM_ADM1.geojson",
+      "bytes": 65065,
+      "sha256": "d43cee206f1c761077b645626a0755ec4b9b66aa3c70dd482234754a543920a6",
+      "features": 11,
+      "bbox": [
+        43.463646,
+        38.848086,
+        46.637496,
+        41.298235
+      ],
+      "geometry_types": {
+        "MultiPolygon": 1,
+        "Polygon": 10
+      },
+      "properties": [
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/ARM/preview/ARM_ADM1.preview.geojson",
+      "preview_bytes": 5287,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-2.5",
+      "src_provider": "geoBoundaries, Wikimedia",
+      "src_year": "2005"
+    },
+    {
+      "level": "ADM2",
+      "path": "data/earth/ARM/ARM_ADM2.geojson",
+      "bytes": 147629,
+      "sha256": "7c3b62c2da4c6e761ae3de0fcfc1933837563a2fd2d2463850a32ea1e663dc99",
+      "features": 39,
+      "bbox": [
+        43.448122,
+        38.840846,
+        46.634713,
+        41.301682
+      ],
+      "geometry_types": {
+        "Polygon": 39
+      },
+      "properties": [
+        "adm1ISO",
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/ARM/preview/ARM_ADM2.preview.geojson",
+      "preview_bytes": 17200,
+      "split_by": "ADM1",
+      "parts": [
+        {
+          "path": "data/earth/ARM/ADM2/AM-AG.geojson",
+          "bytes": 10379,
+          "sha256": "35f5d71265047377ac63d5aa0a64f948a4f2b524900f925caf0008bc2f08b150",
+          "features": 4,
+          "bbox": [
+            43.590774,
+            40.185409,
+            44.547213,
+            40.755349
+          ],
+          "geometry_types": {
+            "Polygon": 4
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "AM-AG"
+        },
+        {
+          "path": "data/earth/ARM/ADM2/AM-AR.geojson",
+          "bytes": 9466,
+          "sha256": "d7d0f263cac549587ae300be3e556e8e81f7856efe4c3a360059f4a1b6ec4ce7",
+          "features": 3,
+          "bbox": [
+            44.319849,
+            39.714621,
+            45.125707,
+            40.17222
+          ],
+          "geometry_types": {
+            "Polygon": 3
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "AM-AR"
+        },
+        {
+          "path": "data/earth/ARM/ADM2/AM-AV.geojson",
+          "bytes": 9508,
+          "sha256": "3c87d8e745298735b3b7af44e4acc06411ceef90ec36c7d14d158e6f3ec7b06a",
+          "features": 3,
+          "bbox": [
+            43.64965,
+            40.018627,
+            44.413002,
+            40.288718
+          ],
+          "geometry_types": {
+            "Polygon": 3
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "AM-AV"
+        },
+        {
+          "path": "data/earth/ARM/ADM2/AM-ER.geojson",
+          "bytes": 2105,
+          "sha256": "00314f1f3d0aff193b51db9381e93ad9b77456dfb1d512386a17e1748142c3e3",
+          "features": 1,
+          "bbox": [
+            44.403631,
+            40.073862,
+            44.621408,
+            40.254122
+          ],
+          "geometry_types": {
+            "Polygon": 1
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "AM-ER"
+        },
+        {
+          "path": "data/earth/ARM/ADM2/AM-GR.geojson",
+          "bytes": 22710,
+          "sha256": "f819f51fe1f4e3127abd2280d525a45b3bd26bf883413324de8921957f346051",
+          "features": 5,
+          "bbox": [
+            44.779621,
+            39.870804,
+            45.982119,
+            40.743155
+          ],
+          "geometry_types": {
+            "Polygon": 5
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "AM-GR"
+        },
+        {
+          "path": "data/earth/ARM/ADM2/AM-KT.geojson",
+          "bytes": 6958,
+          "sha256": "5ef839a41f397ebb0197d3a236de4d9987798f8f313538773217beaf850e1732",
+          "features": 3,
+          "bbox": [
+            44.394138,
+            40.09653,
+            45.025038,
+            40.715609
+          ],
+          "geometry_types": {
+            "Polygon": 3
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "AM-KT"
+        },
+        {
+          "path": "data/earth/ARM/ADM2/AM-LO.geojson",
+          "bytes": 19689,
+          "sha256": "3215f284218837d9b37873ca418cbbeedd89d9a172e494a0090a80cda76f6c67",
+          "features": 5,
+          "bbox": [
+            43.951272,
+            40.673075,
+            44.946412,
+            41.248107
+          ],
+          "geometry_types": {
+            "Polygon": 5
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "AM-LO"
+        },
+        {
+          "path": "data/earth/ARM/ADM2/AM-SH.geojson",
+          "bytes": 16269,
+          "sha256": "3ce51756d60d0b92ee7c2d85029ac4159b710596f8fd40349bacf891f1c2ddf9",
+          "features": 5,
+          "bbox": [
+            43.448122,
+            40.419064,
+            44.185744,
+            41.176344
+          ],
+          "geometry_types": {
+            "Polygon": 5
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "AM-SH"
+        },
+        {
+          "path": "data/earth/ARM/ADM2/AM-SU.geojson",
+          "bytes": 24122,
+          "sha256": "f8035efc7d236bcd071b0f2623baccec67eced8e70f824335680cc0939a4b6b5",
+          "features": 4,
+          "bbox": [
+            45.692856,
+            38.840846,
+            46.634713,
+            39.864427
+          ],
+          "geometry_types": {
+            "Polygon": 4
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "AM-SU"
+        },
+        {
+          "path": "data/earth/ARM/ADM2/AM-TV.geojson",
+          "bytes": 18170,
+          "sha256": "1281125f81ae98056d7ded2e89747128f77e742631028ca65e18db62dd0c750b",
+          "features": 4,
+          "bbox": [
+            44.725062,
+            40.63875,
+            45.608731,
+            41.301682
+          ],
+          "geometry_types": {
+            "Polygon": 4
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "AM-TV"
+        },
+        {
+          "path": "data/earth/ARM/ADM2/AM-VD.geojson",
+          "bytes": 9159,
+          "sha256": "a8a90dac6b67893ec18d833d31ce7f3c7e845ffb58db5cd075a83e09cbb663c5",
+          "features": 2,
+          "bbox": [
+            45.070345,
+            39.490578,
+            45.815332,
+            40.015465
+          ],
+          "geometry_types": {
+            "Polygon": 2
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "AM-VD"
+        }
+      ],
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-3.0-IGO",
+      "src_provider": "Government of Armenia, OCHA ROCCA",
+      "src_year": "2020"
+    }
+  ]
+}

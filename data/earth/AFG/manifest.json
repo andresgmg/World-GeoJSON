@@ -1,0 +1,1011 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "AFG",
+  "iso_a2": "AF",
+  "m49_region": "Southern Asia",
+  "name": {
+    "en": "Afghanistan",
+    "es": "Afganistán"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "ok",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "public-domain"
+  },
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/AFG/AFG_ADM0.geojson",
+      "bytes": 32817,
+      "sha256": "d56ebe7f9afe2223ae1fb5188c423b44193d48c1d86c49cbe2c5ad137c0846a3",
+      "features": 1,
+      "bbox": [
+        60.486778,
+        29.386605,
+        74.892307,
+        38.473673
+      ],
+      "geometry_types": {
+        "Polygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/AFG/preview/AFG_ADM0.preview.geojson",
+      "preview_bytes": 1602,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    },
+    {
+      "level": "ADM1",
+      "path": "data/earth/AFG/AFG_ADM1.geojson",
+      "bytes": 98283,
+      "sha256": "a22de4f725d4aab84d5b8151842e7e7267c445bee5112cb103fd96b0b4a5c8ba",
+      "features": 34,
+      "bbox": [
+        60.567605,
+        29.351278,
+        74.891782,
+        38.497534
+      ],
+      "geometry_types": {
+        "Polygon": 34
+      },
+      "properties": [
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/AFG/preview/AFG_ADM1.preview.geojson",
+      "preview_bytes": 12765,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Wikimedia, geoBoundaries",
+      "src_year": "2007"
+    },
+    {
+      "level": "ADM2",
+      "path": "data/earth/AFG/AFG_ADM2.geojson",
+      "bytes": 2474166,
+      "sha256": "b320d22420592b58f7ea7a80c21dae1743d03db51b43447530916d785e48bf5f",
+      "features": 398,
+      "bbox": [
+        60.472083,
+        29.377065,
+        74.889451,
+        38.490252
+      ],
+      "geometry_types": {
+        "Polygon": 398
+      },
+      "properties": [
+        "adm1ISO",
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/AFG/preview/AFG_ADM2.preview.geojson",
+      "preview_bytes": 210955,
+      "split_by": "ADM1",
+      "parts": [
+        {
+          "path": "data/earth/AFG/ADM2/AF-BAL.geojson",
+          "bytes": 83551,
+          "sha256": "cdb5b6a63d54d6b44d4627fd6a019e80008514ab758367d9ee3fbb738b7d17cf",
+          "features": 16,
+          "bbox": [
+            66.252016,
+            35.669052,
+            68.204696,
+            37.398422
+          ],
+          "geometry_types": {
+            "Polygon": 16
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "AF-BAL"
+        },
+        {
+          "path": "data/earth/AFG/ADM2/AF-BAM.geojson",
+          "bytes": 72543,
+          "sha256": "5a3bf1bccf74767c319087abebfb06a1440fc573329e43adff38665e576d2527",
+          "features": 7,
+          "bbox": [
+            66.276622,
+            33.909475,
+            68.272538,
+            35.481447
+          ],
+          "geometry_types": {
+            "Polygon": 7
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "AF-BAM"
+        },
+        {
+          "path": "data/earth/AFG/ADM2/AF-BDG.geojson",
+          "bytes": 71622,
+          "sha256": "1d5934d7f7ef10129354424a4308ce352b8248c2148acda8b404af466bc5c140",
+          "features": 7,
+          "bbox": [
+            62.666682,
+            34.513005,
+            65.069627,
+            36.036692
+          ],
+          "geometry_types": {
+            "Polygon": 7
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "AF-BDG"
+        },
+        {
+          "path": "data/earth/AFG/ADM2/AF-BDN.geojson",
+          "bytes": 222567,
+          "sha256": "19578f5aadfe02089f515683e8d82acdd810c0caa2bb784aca0ae93d93d4ad7f",
+          "features": 28,
+          "bbox": [
+            69.990096,
+            35.441069,
+            74.889451,
+            38.490252
+          ],
+          "geometry_types": {
+            "Polygon": 28
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "AF-BDN"
+        },
+        {
+          "path": "data/earth/AFG/ADM2/AF-BGL.geojson",
+          "bytes": 83721,
+          "sha256": "28129d8154e6a4df7144d67090b5473e8591a9745867461aed7f119c8f734d7a",
+          "features": 15,
+          "bbox": [
+            68.003899,
+            35.004005,
+            69.969426,
+            36.57446
+          ],
+          "geometry_types": {
+            "Polygon": 15
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "AF-BGL"
+        },
+        {
+          "path": "data/earth/AFG/ADM2/AF-DAY.geojson",
+          "bytes": 100936,
+          "sha256": "e31204f31091625f27bd4cc4f37e8c1151a1f2710bd1a4cca788edb5c8d97f6a",
+          "features": 9,
+          "bbox": [
+            65.228407,
+            32.924472,
+            67.419113,
+            34.369903
+          ],
+          "geometry_types": {
+            "Polygon": 9
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "AF-DAY"
+        },
+        {
+          "path": "data/earth/AFG/ADM2/AF-FRA.geojson",
+          "bytes": 110941,
+          "sha256": "8dc58a26e63881e1d5a6fd30d68722e0b0359caf07d842a6310d09626a6dadfd",
+          "features": 11,
+          "bbox": [
+            60.581758,
+            31.389022,
+            64.747405,
+            33.584946
+          ],
+          "geometry_types": {
+            "Polygon": 11
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "AF-FRA"
+        },
+        {
+          "path": "data/earth/AFG/ADM2/AF-FYB.geojson",
+          "bytes": 102717,
+          "sha256": "30a68016722c2f1f17cfc215e93201aac57bc808f0a515c57e294227a5835323",
+          "features": 14,
+          "bbox": [
+            63.889131,
+            35.16341,
+            65.812998,
+            37.251145
+          ],
+          "geometry_types": {
+            "Polygon": 14
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "AF-FYB"
+        },
+        {
+          "path": "data/earth/AFG/ADM2/AF-GHA.geojson",
+          "bytes": 104802,
+          "sha256": "9480782d09861f1505e13b266c90954c81307a8dd187df8255884638a3db7ce2",
+          "features": 21,
+          "bbox": [
+            66.82031,
+            31.923888,
+            68.827788,
+            34.232568
+          ],
+          "geometry_types": {
+            "Polygon": 21
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "AF-GHA"
+        },
+        {
+          "path": "data/earth/AFG/ADM2/AF-GHO.geojson",
+          "bytes": 131433,
+          "sha256": "5131175867bd10366df1654ffde446d6eff75c20c0f3bbc61889762b2abd91c2",
+          "features": 10,
+          "bbox": [
+            63.192451,
+            33.123151,
+            66.734594,
+            35.280826
+          ],
+          "geometry_types": {
+            "Polygon": 10
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "AF-GHO"
+        },
+        {
+          "path": "data/earth/AFG/ADM2/AF-HEL.geojson",
+          "bytes": 99361,
+          "sha256": "4fb61ac9ed18eb1b16b118ac960b67ee044a4fb4119c4f115ca87a537626ecca",
+          "features": 13,
+          "bbox": [
+            62.552666,
+            29.377065,
+            65.375948,
+            33.373741
+          ],
+          "geometry_types": {
+            "Polygon": 13
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "AF-HEL"
+        },
+        {
+          "path": "data/earth/AFG/ADM2/AF-HER.geojson",
+          "bytes": 150630,
+          "sha256": "e1d18a3f9a96437bde5255fcc3fd3a46be8a4b6dc9fa86f8bb46de828839fa1d",
+          "features": 16,
+          "bbox": [
+            60.472083,
+            32.849898,
+            64.482614,
+            35.625431
+          ],
+          "geometry_types": {
+            "Polygon": 16
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "AF-HER"
+        },
+        {
+          "path": "data/earth/AFG/ADM2/AF-JOW.geojson",
+          "bytes": 46715,
+          "sha256": "768b51714a6e615cf5c3a25e902f2c2fe959360c3c5f008e2017eaba96212216",
+          "features": 11,
+          "bbox": [
+            65.160945,
+            35.905557,
+            66.575763,
+            37.550924
+          ],
+          "geometry_types": {
+            "Polygon": 11
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "AF-JOW"
+        },
+        {
+          "path": "data/earth/AFG/ADM2/AF-KAB.geojson",
+          "bytes": 54246,
+          "sha256": "75d41a15396813de2eaa34e50dfb56c6f436274cd978187c14e56c57c8a5d9cb",
+          "features": 15,
+          "bbox": [
+            68.832852,
+            34.145592,
+            69.945471,
+            34.906419
+          ],
+          "geometry_types": {
+            "Polygon": 15
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "AF-KAB"
+        },
+        {
+          "path": "data/earth/AFG/ADM2/AF-KAN.geojson",
+          "bytes": 121415,
+          "sha256": "20e500c06f1d22c2012447029f46a115dcd2d99f705240c46941c116719c5432",
+          "features": 16,
+          "bbox": [
+            64.50311,
+            29.534649,
+            67.796524,
+            32.586708
+          ],
+          "geometry_types": {
+            "Polygon": 16
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "AF-KAN"
+        },
+        {
+          "path": "data/earth/AFG/ADM2/AF-KAP.geojson",
+          "bytes": 24274,
+          "sha256": "2f8a4f8aaffa6b30a4438c5f212824ffd17854b3f7ca6814c164d99739b5b864",
+          "features": 8,
+          "bbox": [
+            69.274793,
+            34.634674,
+            69.926237,
+            35.368476
+          ],
+          "geometry_types": {
+            "Polygon": 8
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "AF-KAP"
+        },
+        {
+          "path": "data/earth/AFG/ADM2/AF-KDZ.geojson",
+          "bytes": 37990,
+          "sha256": "926ac92a2c279e48a72506aae19ce22a9f6be24a20ea8ad06eaf9f09a32955da",
+          "features": 7,
+          "bbox": [
+            68.020569,
+            36.303793,
+            69.348223,
+            37.334516
+          ],
+          "geometry_types": {
+            "Polygon": 7
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "AF-KDZ"
+        },
+        {
+          "path": "data/earth/AFG/ADM2/AF-KHO.geojson",
+          "bytes": 43101,
+          "sha256": "dc59f5472c12c6b874fea0868752ad8ade8f8f8dc6cdbd18ba0501e4e81bc1fb",
+          "features": 13,
+          "bbox": [
+            69.345712,
+            33.01609,
+            70.328622,
+            33.737732
+          ],
+          "geometry_types": {
+            "Polygon": 13
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "AF-KHO"
+        },
+        {
+          "path": "data/earth/AFG/ADM2/AF-KNR.geojson",
+          "bytes": 50606,
+          "sha256": "c9a932dfe9209a03f64c36acb98e26d04c51996fc405a937debb8e07b94a18be",
+          "features": 15,
+          "bbox": [
+            70.575999,
+            34.525231,
+            71.68062,
+            35.482062
+          ],
+          "geometry_types": {
+            "Polygon": 15
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "AF-KNR"
+        },
+        {
+          "path": "data/earth/AFG/ADM2/AF-LAG.geojson",
+          "bytes": 23987,
+          "sha256": "c5924abc0f2948c10081db6befb70990dfa15d464b634e20ba1f1d41d7a5ba6c",
+          "features": 5,
+          "bbox": [
+            69.806311,
+            34.395638,
+            70.626483,
+            35.218576
+          ],
+          "geometry_types": {
+            "Polygon": 5
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "AF-LAG"
+        },
+        {
+          "path": "data/earth/AFG/ADM2/AF-LOG.geojson",
+          "bytes": 31347,
+          "sha256": "777cbdd631d01eb6393f96b491dc7854613427c88d4ceb3f8366ce72b4b6af7d",
+          "features": 7,
+          "bbox": [
+            68.713028,
+            33.595836,
+            69.884188,
+            34.368136
+          ],
+          "geometry_types": {
+            "Polygon": 7
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "AF-LOG"
+        },
+        {
+          "path": "data/earth/AFG/ADM2/AF-NAN.geojson",
+          "bytes": 67101,
+          "sha256": "fc87f30b5c167d3d711ff8b649591e34a215d75a0fd30879433e3b09c205bb31",
+          "features": 22,
+          "bbox": [
+            69.478282,
+            33.939158,
+            71.176138,
+            34.805847
+          ],
+          "geometry_types": {
+            "Polygon": 22
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "AF-NAN"
+        },
+        {
+          "path": "data/earth/AFG/ADM2/AF-NIM.geojson",
+          "bytes": 38669,
+          "sha256": "437034dc5c040f0d07308f3ccca27229085002d61defb069948fe4182e312535",
+          "features": 5,
+          "bbox": [
+            60.873292,
+            29.379018,
+            63.589646,
+            32.25692
+          ],
+          "geometry_types": {
+            "Polygon": 5
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "AF-NIM"
+        },
+        {
+          "path": "data/earth/AFG/ADM2/AF-NUR.geojson",
+          "bytes": 52983,
+          "sha256": "3e39195d2c5495c05aeaf92547f483f1686ca742f6ac4124bd237a95d557d31a",
+          "features": 8,
+          "bbox": [
+            69.914035,
+            34.90483,
+            71.621139,
+            36.039173
+          ],
+          "geometry_types": {
+            "Polygon": 8
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "AF-NUR"
+        },
+        {
+          "path": "data/earth/AFG/ADM2/AF-PAN.geojson",
+          "bytes": 23457,
+          "sha256": "6477fff474faa1e496bb121a306ab44424b37e91ee29c88dfcdb1952aa7a3aad",
+          "features": 5,
+          "bbox": [
+            69.242206,
+            35.07643,
+            70.30541,
+            35.903434
+          ],
+          "geometry_types": {
+            "Polygon": 5
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "AF-PAN"
+        },
+        {
+          "path": "data/earth/AFG/ADM2/AF-PAR.geojson",
+          "bytes": 45023,
+          "sha256": "988b94e78be134a5ed9b4da78691c9cd3f544aef26a352517813d99b076d75ae",
+          "features": 11,
+          "bbox": [
+            68.189787,
+            34.58526,
+            69.623001,
+            35.426602
+          ],
+          "geometry_types": {
+            "Polygon": 11
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "AF-PAR"
+        },
+        {
+          "path": "data/earth/AFG/ADM2/AF-PIA.geojson",
+          "bytes": 47324,
+          "sha256": "4228697d6bb80924f8ec5db1d5efdfa49de61f385746bd7a6bf6c7033a3258bc",
+          "features": 11,
+          "bbox": [
+            68.767419,
+            33.150641,
+            70.010917,
+            34.085515
+          ],
+          "geometry_types": {
+            "Polygon": 11
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "AF-PIA"
+        },
+        {
+          "path": "data/earth/AFG/ADM2/AF-PKA.geojson",
+          "bytes": 60344,
+          "sha256": "aaaf3bf490059e3c835a7e88123147ca02ed0b7b58ca1ceefed80f1ff4822f5a",
+          "features": 19,
+          "bbox": [
+            67.811256,
+            31.594587,
+            69.547282,
+            33.417032
+          ],
+          "geometry_types": {
+            "Polygon": 19
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "AF-PKA"
+        },
+        {
+          "path": "data/earth/AFG/ADM2/AF-SAM.geojson",
+          "bytes": 47519,
+          "sha256": "87e6f66324805e6341936a29956c0750de3aeb80feb7bfceaabf1cece0671540",
+          "features": 6,
+          "bbox": [
+            66.874869,
+            35.346681,
+            68.568788,
+            36.586215
+          ],
+          "geometry_types": {
+            "Polygon": 6
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "AF-SAM"
+        },
+        {
+          "path": "data/earth/AFG/ADM2/AF-SAR.geojson",
+          "bytes": 65228,
+          "sha256": "6b4207f6ffa6b87f2b23825ec8ab2b08df03e00e811500e8bf678fb98797766a",
+          "features": 7,
+          "bbox": [
+            65.384338,
+            34.872272,
+            67.031089,
+            36.564992
+          ],
+          "geometry_types": {
+            "Polygon": 7
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "AF-SAR"
+        },
+        {
+          "path": "data/earth/AFG/ADM2/AF-TAK.geojson",
+          "bytes": 75491,
+          "sha256": "0645fdf7ef09901d81c5548acd55e4444f823487ef3cb5cf636435f78418fa4b",
+          "features": 17,
+          "bbox": [
+            69.175522,
+            35.786603,
+            70.502149,
+            37.620485
+          ],
+          "geometry_types": {
+            "Polygon": 17
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "AF-TAK"
+        },
+        {
+          "path": "data/earth/AFG/ADM2/AF-URU.geojson",
+          "bytes": 54140,
+          "sha256": "7d2394cdb72b1d0e7f50f7fb12fff48d3f0dae2034d229486266564959200db7",
+          "features": 5,
+          "bbox": [
+            65.171132,
+            32.272322,
+            67.026695,
+            33.328555
+          ],
+          "geometry_types": {
+            "Polygon": 5
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "AF-URU"
+        },
+        {
+          "path": "data/earth/AFG/ADM2/AF-WAR.geojson",
+          "bytes": 57376,
+          "sha256": "ff44e2ac5948e468b9d2f51ffa9f043ca9dcd585d495f8494c87404384dd10d7",
+          "features": 8,
+          "bbox": [
+            67.214161,
+            33.684029,
+            68.97018,
+            34.798781
+          ],
+          "geometry_types": {
+            "Polygon": 8
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "AF-WAR"
+        },
+        {
+          "path": "data/earth/AFG/ADM2/AF-ZAB.geojson",
+          "bytes": 73997,
+          "sha256": "009fef67086a08c9b40063609b5865f99e8758645fdc4f7fac90b11e2a181cb1",
+          "features": 10,
+          "bbox": [
+            66.184183,
+            31.497735,
+            68.114164,
+            33.075619
+          ],
+          "geometry_types": {
+            "Polygon": 10
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "AF-ZAB"
+        }
+      ],
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Afghanistan Information Management Services, Esri Disaster Response Program",
+      "src_year": "2014"
+    }
+  ]
+}

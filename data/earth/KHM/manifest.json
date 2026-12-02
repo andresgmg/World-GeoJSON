@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "KHM",
+  "iso_a2": "KH",
+  "m49_region": "South-eastern Asia",
+  "name": {
+    "en": "Cambodia",
+    "es": "Camboya"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "review",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "mixed",
+    "licenses": [
+      "CC-BY-4.0",
+      "public-domain"
+    ]
+  },
+  "notes": "Provinces (ADM1) are copyleft (ODbL) and not published, so the communes have no ADM1 above them. The districts (ADM2) are permissive but are an intermediate level this pipeline does not build yet.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/KHM/KHM_ADM0.geojson",
+      "bytes": 26878,
+      "sha256": "af8bf5ebd5aebd388d3fd96a3186e5e7cbddb75f38b5eab71179683466e5ace4",
+      "features": 1,
+      "bbox": [
+        102.313424,
+        10.415774,
+        107.610516,
+        14.704582
+      ],
+      "geometry_types": {
+        "MultiPolygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/KHM/preview/KHM_ADM0.preview.geojson",
+      "preview_bytes": 1372,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    },
+    {
+      "level": "ADM3",
+      "path": "data/earth/KHM/KHM_ADM3.geojson",
+      "bytes": 2972677,
+      "sha256": "cb7a00ce777edfa6bc4f89f69788c016fb8e63f34ccc9d5b481db7d70a3a098a",
+      "features": 1633,
+      "bbox": [
+        102.333848,
+        10.356287,
+        107.627679,
+        14.690082
+      ],
+      "geometry_types": {
+        "MultiPolygon": 16,
+        "Polygon": 1617
+      },
+      "properties": [
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/KHM/preview/KHM_ADM3.preview.geojson",
+      "preview_bytes": 574400,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-4.0",
+      "src_provider": "Open Development Mekong, Open Development Cambodia",
+      "src_year": "2014"
+    }
+  ]
+}

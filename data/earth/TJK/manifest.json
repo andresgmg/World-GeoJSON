@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "TJK",
+  "iso_a2": "TJ",
+  "m49_region": "Central Asia",
+  "name": {
+    "en": "Tajikistan",
+    "es": "Tayikistán"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "ok",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "public-domain"
+  },
+  "notes": "geoBoundaries' subdivisions for Tajikistan are copyleft (ODbL); only the Natural Earth outline is published.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/TJK/TJK_ADM0.geojson",
+      "bytes": 26880,
+      "sha256": "b1a060d6ae9f8c990dc763faa9e61dfba2939722da94f61b852890fa0ab3d28f",
+      "features": 1,
+      "bbox": [
+        67.34269,
+        36.678641,
+        75.164125,
+        41.039977
+      ],
+      "geometry_types": {
+        "MultiPolygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/TJK/preview/TJK_ADM0.preview.geojson",
+      "preview_bytes": 1367,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "KGZ",
+  "iso_a2": "KG",
+  "m49_region": "Central Asia",
+  "name": {
+    "en": "Kyrgyzstan",
+    "es": "Kirguistán"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "ok",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "public-domain"
+  },
+  "notes": "geoBoundaries' subdivisions for Kyrgyzstan are copyleft (ODbL and CC-BY-SA); only the Natural Earth outline is published.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/KGZ/KGZ_ADM0.geojson",
+      "bytes": 25796,
+      "sha256": "8fcc0b7163b40382446fa665e1405380de7d6fed6a450f250f8272bf76ff8ba0",
+      "features": 1,
+      "bbox": [
+        69.226296,
+        39.189237,
+        80.257561,
+        43.261702
+      ],
+      "geometry_types": {
+        "Polygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/KGZ/preview/KGZ_ADM0.preview.geojson",
+      "preview_bytes": 1315,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    }
+  ]
+}

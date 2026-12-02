@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "IDN",
+  "iso_a2": "ID",
+  "m49_region": "South-eastern Asia",
+  "name": {
+    "en": "Indonesia",
+    "es": "Indonesia"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "review",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "mixed",
+    "licenses": [
+      "CC-BY-3.0-IGO",
+      "public-domain"
+    ]
+  },
+  "notes": "Provinces (ADM1) are copyleft (ODbL) and not published, so the regencies have no ADM1 above them. The 34 provinces predate the 2022 creation of four provinces in Papua.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/IDN/IDN_ADM0.geojson",
+      "bytes": 439906,
+      "sha256": "400a8922a784ad69b6e7697c812f666856da7139f56e67c038fd8b491e2462aa",
+      "features": 1,
+      "bbox": [
+        95.012706,
+        -10.922621,
+        140.977627,
+        5.910102
+      ],
+      "geometry_types": {
+        "MultiPolygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/IDN/preview/IDN_ADM0.preview.geojson",
+      "preview_bytes": 20343,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    },
+    {
+      "level": "ADM2",
+      "path": "data/earth/IDN/IDN_ADM2.geojson",
+      "bytes": 8296575,
+      "sha256": "8ad9b5ab56b13a9ac824e05f5279b6447fc511f9b520faa65fd68ed073b9b8d3",
+      "features": 519,
+      "bbox": [
+        95.011175,
+        -11.007615,
+        141.0194,
+        6.076883
+      ],
+      "geometry_types": {
+        "MultiPolygon": 216,
+        "Polygon": 303
+      },
+      "properties": [
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/IDN/preview/IDN_ADM2.preview.geojson",
+      "preview_bytes": 517609,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-3.0-IGO",
+      "src_provider": "Badan Pusat Statistik (BPS - Statistics Indonesia), World Food Programme, OCHA ROAP",
+      "src_year": "2020"
+    }
+  ]
+}

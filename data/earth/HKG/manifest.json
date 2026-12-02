@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "HKG",
+  "iso_a2": "HK",
+  "m49_region": "Eastern Asia",
+  "name": {
+    "en": "Hong Kong",
+    "es": "Hong Kong"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "ok",
+  "source": {
+    "name": "Natural Earth 10m Admin 0",
+    "url": "https://www.naturalearthdata.com/",
+    "retrieved": "2026-12-02",
+    "license": "public-domain"
+  },
+  "notes": "A special administrative region of China. geoBoundaries has no dataset for it; only the Natural Earth outline is published.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/HKG/HKG_ADM0.geojson",
+      "bytes": 9199,
+      "sha256": "aff8bf44580f4c893f3a2db5034e039050c5b9b528adb24a7f4b929b96ac7bbc",
+      "features": 1,
+      "bbox": [
+        113.837332,
+        22.177069,
+        114.401296,
+        22.563946
+      ],
+      "geometry_types": {
+        "MultiPolygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/HKG/preview/HKG_ADM0.preview.geojson",
+      "preview_bytes": 732,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    }
+  ]
+}

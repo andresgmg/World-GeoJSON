@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "MDV",
+  "iso_a2": "MV",
+  "m49_region": "Southern Asia",
+  "name": {
+    "en": "Maldives",
+    "es": "Maldivas"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "review",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "mixed",
+    "licenses": [
+      "CC-BY-3.0-IGO",
+      "public-domain"
+    ]
+  },
+  "notes": "geoBoundaries' ADM1 (copyleft, ODbL) and ADM2 have the same 21 units; the ADM2 is published, without an ADM1 above it.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/MDV/MDV_ADM0.geojson",
+      "bytes": 18300,
+      "sha256": "bd612fe051228460bfd6fc2e591114123eb0a0602b2c077598859c8952e7f451",
+      "features": 1,
+      "bbox": [
+        72.684825,
+        -0.688572,
+        73.753103,
+        7.092719
+      ],
+      "geometry_types": {
+        "MultiPolygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/MDV/preview/MDV_ADM0.preview.geojson",
+      "preview_bytes": 942,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    },
+    {
+      "level": "ADM2",
+      "path": "data/earth/MDV/MDV_ADM2.geojson",
+      "bytes": 74381,
+      "sha256": "a190179b2d08bb84cef8701ebc8ae26eb962ac15f39c444f66af81e8aa20fae0",
+      "features": 21,
+      "bbox": [
+        72.543579,
+        -0.709681,
+        73.772598,
+        7.114926
+      ],
+      "geometry_types": {
+        "MultiPolygon": 7,
+        "Polygon": 14
+      },
+      "properties": [
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/MDV/preview/MDV_ADM2.preview.geojson",
+      "preview_bytes": 7748,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-3.0-IGO",
+      "src_provider": "Government of the Republic of Maldives, OCHA ROAP",
+      "src_year": "2017"
+    }
+  ]
+}

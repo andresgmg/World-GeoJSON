@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "MNG",
+  "iso_a2": "MN",
+  "m49_region": "Eastern Asia",
+  "name": {
+    "en": "Mongolia",
+    "es": "Mongolia"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "ok",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "mixed",
+    "licenses": [
+      "CC-BY-3.0-IGO",
+      "public-domain"
+    ]
+  },
+  "notes": "Provinces (aimags) are copyleft (ODbL) and not published, so the sums have no ADM1 above them.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/MNG/MNG_ADM0.geojson",
+      "bytes": 33031,
+      "sha256": "0e80d80b87d08d5983fd84b51d7e52f6641984add25e6bb29c36692d65b51e62",
+      "features": 1,
+      "bbox": [
+        87.735709,
+        41.586145,
+        119.907027,
+        52.129584
+      ],
+      "geometry_types": {
+        "Polygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/MNG/preview/MNG_ADM0.preview.geojson",
+      "preview_bytes": 1618,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    },
+    {
+      "level": "ADM2",
+      "path": "data/earth/MNG/MNG_ADM2.geojson",
+      "bytes": 1417732,
+      "sha256": "5bba1799d9c5a28e4fe2e996fa88630ddfe7b51d31344b7810c354f70bda7b0c",
+      "features": 339,
+      "bbox": [
+        87.734499,
+        41.581833,
+        119.931528,
+        52.148352
+      ],
+      "geometry_types": {
+        "Polygon": 339
+      },
+      "properties": [
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/MNG/preview/MNG_ADM2.preview.geojson",
+      "preview_bytes": 153564,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-3.0-IGO",
+      "src_provider": "National Statistical Office of Mongolia, OCHA ROAP",
+      "src_year": "2021"
+    }
+  ]
+}

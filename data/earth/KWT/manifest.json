@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "KWT",
+  "iso_a2": "KW",
+  "m49_region": "Western Asia",
+  "name": {
+    "en": "Kuwait",
+    "es": "Kuwait"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "ok",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "public-domain"
+  },
+  "notes": "geoBoundaries' subdivisions for Kuwait are copyleft (ODbL); only the Natural Earth outline is published.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/KWT/KWT_ADM0.geojson",
+      "bytes": 5302,
+      "sha256": "a6d2c1032fa51d7d9cc4e89618afda41c8e504329a422a312ad5dacc321ace94",
+      "features": 1,
+      "bbox": [
+        46.532436,
+        28.533505,
+        48.432781,
+        30.098216
+      ],
+      "geometry_types": {
+        "MultiPolygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/KWT/preview/KWT_ADM0.preview.geojson",
+      "preview_bytes": 472,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    }
+  ]
+}

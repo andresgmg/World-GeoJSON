@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "YEM",
+  "iso_a2": "YE",
+  "m49_region": "Western Asia",
+  "name": {
+    "en": "Yemen",
+    "es": "Yemen"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "ok",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "mixed",
+    "licenses": [
+      "CC-BY-3.0-IGO",
+      "public-domain"
+    ]
+  },
+  "notes": "Governorates (ADM1) are copyleft (ODbL) and not published, so the districts have no ADM1 above them.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/YEM/YEM_ADM0.geojson",
+      "bytes": 22142,
+      "sha256": "889a681c2153602f628714e6ece858bb3c30d6442eaea09026cfaf4c8a701355",
+      "features": 1,
+      "bbox": [
+        42.545746,
+        12.111444,
+        54.540294,
+        18.995638
+      ],
+      "geometry_types": {
+        "MultiPolygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/YEM/preview/YEM_ADM0.preview.geojson",
+      "preview_bytes": 1194,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    },
+    {
+      "level": "ADM2",
+      "path": "data/earth/YEM/YEM_ADM2.geojson",
+      "bytes": 1010254,
+      "sha256": "f7de02c050b9f87bfe7224ec9fc56738db038c210c36eb01a2325b97c6ba407e",
+      "features": 335,
+      "bbox": [
+        41.814959,
+        12.10665,
+        54.5382,
+        19.0
+      ],
+      "geometry_types": {
+        "MultiPolygon": 29,
+        "Polygon": 306
+      },
+      "properties": [
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/YEM/preview/YEM_ADM2.preview.geojson",
+      "preview_bytes": 137313,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-3.0-IGO",
+      "src_provider": "Central Statistical Organization (CSO), OCHA Yemen",
+      "src_year": "2021"
+    }
+  ]
+}

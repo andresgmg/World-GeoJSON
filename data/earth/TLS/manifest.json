@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "TLS",
+  "iso_a2": "TL",
+  "m49_region": "South-eastern Asia",
+  "name": {
+    "en": "Timor-Leste",
+    "es": "Timor Oriental"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "review",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "mixed",
+    "licenses": [
+      "CC-BY-3.0-IGO",
+      "public-domain"
+    ]
+  },
+  "notes": "Municipalities (ADM1) are copyleft (ODbL) and not published, so the administrative posts have no ADM1 above them.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/TLS/TLS_ADM0.geojson",
+      "bytes": 6553,
+      "sha256": "118373d2289ea28386e4c937cf30b0bd571f3c0633ecbc5e711af5cc8f2b08d1",
+      "features": 1,
+      "bbox": [
+        124.03004,
+        -9.501228,
+        127.313243,
+        -8.135024
+      ],
+      "geometry_types": {
+        "MultiPolygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/TLS/preview/TLS_ADM0.preview.geojson",
+      "preview_bytes": 531,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    },
+    {
+      "level": "ADM2",
+      "path": "data/earth/TLS/TLS_ADM2.geojson",
+      "bytes": 261064,
+      "sha256": "c22c8eb5c58a715ddd0e0caef3220ab764a4ee1a0ba4bf7aab5b96785a14bdea",
+      "features": 65,
+      "bbox": [
+        124.044647,
+        -9.50465,
+        127.341873,
+        -8.12687
+      ],
+      "geometry_types": {
+        "MultiPolygon": 3,
+        "Polygon": 62
+      },
+      "properties": [
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/TLS/preview/TLS_ADM2.preview.geojson",
+      "preview_bytes": 27985,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-3.0-IGO",
+      "src_provider": "WHO, OCHA ROAP",
+      "src_year": "2020"
+    }
+  ]
+}

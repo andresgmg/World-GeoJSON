@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "OMN",
+  "iso_a2": "OM",
+  "m49_region": "Western Asia",
+  "name": {
+    "en": "Oman",
+    "es": "Omán"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "ok",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "public-domain"
+  },
+  "notes": "Governorates are copyleft (ODbL) and the wilayats are redistributed by direct permission, which is not a licence on the allow-list; only the Natural Earth outline is published.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/OMN/OMN_ADM0.geojson",
+      "bytes": 22020,
+      "sha256": "13680b5dfed17efe99b626c1a6ef1a406c60e827ee7b8d8ae08a1e748da4d13e",
+      "features": 1,
+      "bbox": [
+        51.978615,
+        16.642401,
+        59.844574,
+        26.385972
+      ],
+      "geometry_types": {
+        "MultiPolygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/OMN/preview/OMN_ADM0.preview.geojson",
+      "preview_bytes": 1212,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    }
+  ]
+}

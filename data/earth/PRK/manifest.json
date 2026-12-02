@@ -1,0 +1,426 @@
+{
+  "schema_version": 1,
+  "body": "earth",
+  "iso_a3": "PRK",
+  "iso_a2": "KP",
+  "m49_region": "Eastern Asia",
+  "name": {
+    "en": "North Korea",
+    "es": "Corea del Norte"
+  },
+  "crs": {
+    "authority": "OGC",
+    "code": "CRS84",
+    "epsg": 4326
+  },
+  "status": "review",
+  "source": {
+    "name": "geoBoundaries (gbOpen)",
+    "url": "https://www.geoboundaries.org/",
+    "retrieved": "2026-12-02",
+    "license": "mixed",
+    "licenses": [
+      "CC-BY-3.0-IGO",
+      "public-domain"
+    ]
+  },
+  "notes": "Vintage unverified; upstream is OCHA's.",
+  "datasets": [
+    {
+      "level": "ADM0",
+      "path": "data/earth/PRK/PRK_ADM0.geojson",
+      "bytes": 40372,
+      "sha256": "7c655ec500f7c49ff94d63e818de7a9751556ac20213d9411c7d1d84958476bc",
+      "features": 1,
+      "bbox": [
+        124.211316,
+        37.675605,
+        130.699962,
+        43.01027
+      ],
+      "geometry_types": {
+        "MultiPolygon": 1
+      },
+      "properties": [
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType"
+      ],
+      "preview": "data/earth/PRK/preview/PRK_ADM0.preview.geojson",
+      "preview_bytes": 1914,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "public-domain",
+      "src_provider": "Natural Earth"
+    },
+    {
+      "level": "ADM1",
+      "path": "data/earth/PRK/PRK_ADM1.geojson",
+      "bytes": 221954,
+      "sha256": "53b1de950b3b95b044c9810c4ce8f5aff8e294f21fd07fca263ebac0a9406af6",
+      "features": 11,
+      "bbox": [
+        124.188637,
+        37.673335,
+        130.674864,
+        43.011556
+      ],
+      "geometry_types": {
+        "MultiPolygon": 6,
+        "Polygon": 5
+      },
+      "properties": [
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/PRK/preview/PRK_ADM1.preview.geojson",
+      "preview_bytes": 13531,
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-3.0-IGO",
+      "src_provider": "World Food Programme, OCHA ROAP",
+      "src_year": "2018"
+    },
+    {
+      "level": "ADM2",
+      "path": "data/earth/PRK/PRK_ADM2.geojson",
+      "bytes": 478968,
+      "sha256": "f1b1f2cd8343ff222dde09fafe911803875d0cf944c7a6f49d7e94a9aae93279",
+      "features": 179,
+      "bbox": [
+        124.188637,
+        37.673335,
+        130.674864,
+        43.011556
+      ],
+      "geometry_types": {
+        "MultiPolygon": 18,
+        "Polygon": 161
+      },
+      "properties": [
+        "adm1ISO",
+        "parentID",
+        "parentISO",
+        "shapeGroup",
+        "shapeISO",
+        "shapeName",
+        "shapeType",
+        "src_shape_id"
+      ],
+      "preview": "data/earth/PRK/preview/PRK_ADM2.preview.geojson",
+      "preview_bytes": 71313,
+      "split_by": "ADM1",
+      "parts": [
+        {
+          "path": "data/earth/PRK/ADM2/KP01.geojson",
+          "bytes": 49365,
+          "sha256": "6a31a145b91f53dfa400c16338f5a27ae9b929d715b98e0aaec963cd59e0ca9f",
+          "features": 12,
+          "bbox": [
+            126.911102,
+            40.413879,
+            129.058014,
+            42.099482
+          ],
+          "geometry_types": {
+            "Polygon": 12
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "KP01"
+        },
+        {
+          "path": "data/earth/PRK/ADM2/KP02.geojson",
+          "bytes": 60650,
+          "sha256": "8d69ef8901f13bcb4f353752bf80fed29cff4dc6e7474230369f4e513f0aaf30",
+          "features": 16,
+          "bbox": [
+            128.806641,
+            40.56774,
+            130.674864,
+            43.011556
+          ],
+          "geometry_types": {
+            "MultiPolygon": 1,
+            "Polygon": 15
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "KP02"
+        },
+        {
+          "path": "data/earth/PRK/ADM2/KP03.geojson",
+          "bytes": 50575,
+          "sha256": "db6707db66bf011d0c704f7e8eccfdf6ab5fc4c852a48054786bd2187857de22",
+          "features": 20,
+          "bbox": [
+            126.669708,
+            39.204338,
+            129.168031,
+            41.178329
+          ],
+          "geometry_types": {
+            "MultiPolygon": 2,
+            "Polygon": 18
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "KP03"
+        },
+        {
+          "path": "data/earth/PRK/ADM2/KP04.geojson",
+          "bytes": 40758,
+          "sha256": "e64c02a42441957d1718dfdf80b6040cbb6b6d522343afc7933df3a979d3339d",
+          "features": 17,
+          "bbox": [
+            126.67804,
+            38.162045,
+            128.363784,
+            39.414154
+          ],
+          "geometry_types": {
+            "Polygon": 17
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "KP04"
+        },
+        {
+          "path": "data/earth/PRK/ADM2/KP05.geojson",
+          "bytes": 53360,
+          "sha256": "021a4d3e13cd87cd32e640968f82bc7902d9216a3e7019b92763494d88974751",
+          "features": 18,
+          "bbox": [
+            125.407653,
+            39.990547,
+            127.506943,
+            41.808652
+          ],
+          "geometry_types": {
+            "Polygon": 18
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "KP05"
+        },
+        {
+          "path": "data/earth/PRK/ADM2/KP06.geojson",
+          "bytes": 58258,
+          "sha256": "8b107f0786ba6f81ce2bf116abbe852c3fabe1eed840af085caa55e5d1eb3452",
+          "features": 25,
+          "bbox": [
+            124.188637,
+            39.402551,
+            126.371094,
+            40.65651
+          ],
+          "geometry_types": {
+            "MultiPolygon": 6,
+            "Polygon": 19
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "KP06"
+        },
+        {
+          "path": "data/earth/PRK/ADM2/KP07.geojson",
+          "bytes": 45111,
+          "sha256": "7c6c34653441c1ec29f883372b40f77cba4eefc2571a0686bf02e5793d85504c",
+          "features": 21,
+          "bbox": [
+            125.210662,
+            38.907768,
+            127.178589,
+            40.337494
+          ],
+          "geometry_types": {
+            "MultiPolygon": 1,
+            "Polygon": 20
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "KP07"
+        },
+        {
+          "path": "data/earth/PRK/ADM2/KP08.geojson",
+          "bytes": 43378,
+          "sha256": "21d22bcd771fd746460c8f8fe84fcf97c08424edce92397e669da573588c96fa",
+          "features": 21,
+          "bbox": [
+            125.520264,
+            37.768279,
+            127.019707,
+            39.171379
+          ],
+          "geometry_types": {
+            "Polygon": 21
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "KP08"
+        },
+        {
+          "path": "data/earth/PRK/ADM2/KP09.geojson",
+          "bytes": 59436,
+          "sha256": "8b32e78852129b4f6a769bab8968d9b292d1a2a7d2f80188cbdee5ebd7b5967a",
+          "features": 20,
+          "bbox": [
+            124.652945,
+            37.673335,
+            126.441933,
+            38.709289
+          ],
+          "geometry_types": {
+            "MultiPolygon": 7,
+            "Polygon": 13
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "KP09"
+        },
+        {
+          "path": "data/earth/PRK/ADM2/KP10.geojson",
+          "bytes": 7269,
+          "sha256": "7ff215af9a21a3243abfc0ae4d549bdeb6c7e1f28f3782b839eb6f1f9436778a",
+          "features": 3,
+          "bbox": [
+            125.574997,
+            38.893688,
+            126.389427,
+            39.283607
+          ],
+          "geometry_types": {
+            "Polygon": 3
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "KP10"
+        },
+        {
+          "path": "data/earth/PRK/ADM2/KP11.geojson",
+          "bytes": 11735,
+          "sha256": "a95c4ac4331b659eeca67b3bb02f3e2464ca1a9c7e8043d2f7e91f89472cbfb7",
+          "features": 6,
+          "bbox": [
+            125.125023,
+            38.606529,
+            125.630547,
+            39.042458
+          ],
+          "geometry_types": {
+            "MultiPolygon": 1,
+            "Polygon": 5
+          },
+          "properties": [
+            "adm1ISO",
+            "parentID",
+            "parentISO",
+            "shapeGroup",
+            "shapeISO",
+            "shapeName",
+            "shapeType",
+            "src_shape_id"
+          ],
+          "code": "KP11"
+        }
+      ],
+      "simplification": {
+        "method": "visvalingam",
+        "tolerance_m": 100
+      },
+      "license": "CC-BY-3.0-IGO",
+      "src_provider": "World Food Programme, OCHA ROAP",
+      "src_year": "2019"
+    }
+  ]
+}
