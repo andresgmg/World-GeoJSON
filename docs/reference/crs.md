@@ -93,6 +93,12 @@ your shape.
 RFC 7946 §3.1.9: geometries crossing 180° longitude **should** be cut in two at
 the antimeridian rather than using coordinates outside the −180…180 range.
 
+The pipeline does this: `wgj finalize` cuts every polygon that runs past 180°,
+or jumps from about +180° to −180° between two vertices, into pieces on either
+side, and `wgj validate` fails on any longitude outside −180…180. Natural
+Earth and geoBoundaries already deliver most files cut, so the step changes
+none of the data published before Oceania.
+
 This is not hypothetical:
 
 - **The United States** crosses it — Alaska's Aleutian Islands extend past

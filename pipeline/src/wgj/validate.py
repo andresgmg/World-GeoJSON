@@ -136,6 +136,11 @@ def check_geojson(path: Path, label: str, report: Report) -> FileFacts:
 
     if "bbox" in data:
         want = bbox_of(features)
+        if want[0] < -180 or want[2] > 180:
+            report.err(
+                f"{label}: longitudes outside -180..180 ({want[0]}, {want[2]}); "
+                "run wgj finalize to cut at the antimeridian"
+            )
         got = [round(float(v), 6) for v in data["bbox"]] if len(data["bbox"]) == 4 else None
         if got != want:
             report.err(f"{label}: bbox {data['bbox']} does not match the coordinates {want}")

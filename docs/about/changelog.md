@@ -6,6 +6,13 @@ data in [Versioning & stability](versioning.md).
 
 ## Unreleased
 
+### Added — pipeline
+
+- `wgj finalize` cuts polygons that cross the antimeridian at 180°
+  (`wgj.antimeridian`, pure Python), and `wgj validate` fails on any longitude
+  outside −180…180. No published file changes: every one was already cut
+  upstream. This prepares Oceania (Fiji, Kiribati, Tuvalu, the Chathams).
+
 ### Changed
 
 - The `geoworld` clients (Python and JavaScript) default to data `1.2.0`.

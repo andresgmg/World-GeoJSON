@@ -25,6 +25,8 @@ docs/reference/properties.md:
                   and where no parent level is published.
 - `bbox`          Recomputed from the coordinates (mapshaper wrote the
                   pre-simplification extent in a few files).
+- geometry        Polygons crossing 180° are cut there (wgj.antimeridian), so
+                  no longitude leaves −180…180; every other geometry is kept.
 
 Output is canonical — one feature per line, compact separators, coordinates
 formatted with at most six decimals — so running this twice is a no-op and CI
@@ -40,6 +42,7 @@ import argparse
 from collections import Counter
 from pathlib import Path
 
+from wgj.antimeridian import split_geometry
 from wgj.geojson_io import load, serialise
 from wgj.levels import LEVELS
 from wgj.paths import rel
@@ -283,7 +286,7 @@ class Country:
                         "properties": rebuild_props(
                             p, adm1=adm1, parent_iso=parent_iso, parent_id=parent_id
                         ),
-                        "geometry": f["geometry"],
+                        "geometry": split_geometry(f["geometry"]),
                     }
                 )
             return out

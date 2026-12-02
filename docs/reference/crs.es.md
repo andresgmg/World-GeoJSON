@@ -94,6 +94,12 @@ RFC 7946 §3.1.9: las geometrías que cruzan los 180° de longitud **deberían**
 cortarse en dos en el antimeridiano, en lugar de usar coordenadas fuera del
 rango −180…180.
 
+El pipeline lo hace: `wgj finalize` corta en trozos a cada lado todo polígono
+que pasa de los 180°, o que salta de unos +180° a −180° entre dos vértices, y
+`wgj validate` falla ante cualquier longitud fuera de −180…180. Natural Earth y
+geoBoundaries ya entregan cortada la mayoría de los archivos, así que el paso
+no cambia ninguno de los datos publicados antes de Oceanía.
+
 Esto no es hipotético:
 
 - **Estados Unidos** lo cruza — las islas Aleutianas de Alaska pasan de los

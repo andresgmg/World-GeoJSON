@@ -57,6 +57,18 @@ def test_dangling_parent_and_bad_bbox_are_errors(data_copy: Path) -> None:
     assert any("bbox" in e and "does not match" in e for e in report.errors)
 
 
+def test_a_longitude_past_180_is_an_error(data_copy: Path) -> None:
+    path = data_copy / "earth" / "DOM" / "ADM2" / "DO-01.geojson"
+    data = json.loads(path.read_text("utf-8"))
+    ring = data["features"][0]["geometry"]["coordinates"]
+    while isinstance(ring[0][0], list):
+        ring = ring[0]
+    ring[0][0] = 181.0
+    path.write_text(json.dumps(data), "utf-8")
+    report = validate.validate([path.parents[1]])
+    assert any("outside -180..180" in e for e in report.errors)
+
+
 def test_checksums_catch_a_modified_file(data_copy: Path) -> None:
     path = data_copy / "earth" / "ABW" / "ABW_ADM0.geojson"
     path.write_bytes(path.read_bytes().replace(b"Aruba", b"Arubb"))
